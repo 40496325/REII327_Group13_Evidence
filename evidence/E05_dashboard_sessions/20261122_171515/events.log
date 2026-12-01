@@ -1,0 +1,11 @@
+17:15:15.352 [warn] Crane console COM12 not available (could not open port 'COM12': PermissionError(13, 'Access is denied.', None, 5)) - continuing without it
+17:15:15.354 [info] Link connecting: checking ground station on COM9
+17:15:15.985 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+17:15:15.986 [info] Link running
+17:15:16.048 [fault] Fault raised: Wireless timeout (error code 8)
+17:15:16.113 [info] Fault cleared: Wireless timeout
+17:15:25.909 [info] Soft stop sent - speeds zeroed (the red E-stop button is the real safety stop)
+17:15:27.872 [info] Soft stop released
+17:15:29.529 [info] Soft stop sent - speeds zeroed (the red E-stop button is the real safety stop)
+17:15:30.605 [info] Soft stop released
+17:18:18.817 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

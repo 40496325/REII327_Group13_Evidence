@@ -1,0 +1,7 @@
+session,state,commands,per_pct
+14:51-15:12,Idle,20356,1.91
+14:51-15:12,Trolley only,551,0.0
+14:51-15:12,Hoist (VFD) running,987,20.67
+15:12-15:29,Idle,14299,5.14
+15:12-15:29,Trolley only,1451,4.76
+15:12-15:29,Hoist (VFD) running,1224,35.38

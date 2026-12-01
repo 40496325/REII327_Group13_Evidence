@@ -1,0 +1,38 @@
+17:19:12.371 [info] Listening to the crane console on COM12
+17:19:12.373 [warn] Crane rebooted - setting it to channel 77, power LOW
+17:19:12.374 [info] Link connecting: checking ground station on COM9
+17:19:12.374 [info] Crane load cell: load tare done
+17:19:12.375 [warn] Crane: J6.7 reads 0.000 V (outside 0.30-3.20 V) - VFD current sensor unplugged / unpowered? current shown as 0, no overcurrent trip
+17:19:12.375 [warn] Crane: J6.8 reads 0.001 V (outside 0.30-3.20 V) - sensor unplugged / unpowered?
+17:19:13.005 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+17:19:13.006 [info] Link running
+17:19:13.100 [info] Crane set over USB to channel 77, power LOW
+17:19:13.133 [fault] Fault raised: Wireless timeout (error code 8)
+17:19:13.197 [info] Fault cleared: Wireless timeout
+17:20:15.548 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+17:20:15.607 [crane] Crane applied seq=54,flags=01,trolley=0,hoist=0,magnet=0,segment=0
+17:20:46.221 [info] Soft stop released
+17:20:46.316 [crane] Crane applied seq=75,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+17:21:06.681 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+17:21:07.632 [info] Link running: ACKs are coming back
+17:21:07.632 [fault] Fault raised: Wireless timeout (error code 8)
+17:21:07.632 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+17:21:07.683 [info] Fault cleared: Wireless timeout
+17:21:21.702 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+17:21:28.918 [info] Soft stop released
+17:21:32.652 [info] Fault reset sent
+17:21:33.763 [info] Fault reset sent
+17:21:34.777 [info] Fault reset sent
+17:21:39.298 [info] Fault reset sent
+17:21:39.532 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+17:22:24.433 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+17:22:37.497 [info] Fault reset sent
+17:22:37.680 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+17:22:49.118 [info] Soft stop released
+17:23:06.351 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+17:23:11.792 [info] Fault reset sent
+17:23:12.017 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+17:23:15.930 [info] Soft stop released
+17:23:30.831 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+17:25:57.651 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+17:27:31.951 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

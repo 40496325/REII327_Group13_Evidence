@@ -1,0 +1,41 @@
+12:17:18.688 [warn] Link port_error: cannot open COM9: could not open port 'COM9': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+12:17:26.693 [info] Link connecting: checking ground station on COM9
+12:17:27.331 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+12:17:27.331 [info] Link running
+12:17:27.397 [fault] Fault raised: Wireless timeout (error code 8)
+12:17:27.451 [info] Fault cleared: Wireless timeout
+12:17:37.653 [fault] Fault raised: Encoder fault (error code 6)
+12:17:42.410 [info] Fault reset sent
+12:17:42.611 [info] Fault cleared: Encoder fault
+12:17:57.821 [fault] Fault raised: Encoder fault (error code 6)
+12:18:16.709 [info] Fault reset sent
+12:18:16.923 [info] Fault cleared: Encoder fault
+12:18:20.535 [fault] Fault raised: Encoder fault (error code 6)
+12:18:25.714 [info] Fault reset sent
+12:18:25.896 [info] Fault cleared: Encoder fault
+12:18:32.357 [fault] Fault raised: Encoder fault (error code 6)
+12:18:33.863 [info] Fault reset sent
+12:18:34.106 [info] Fault cleared: Encoder fault
+12:18:36.607 [fault] Fault raised: Encoder fault (error code 6)
+12:18:37.552 [info] Fault reset sent
+12:18:37.752 [info] Fault cleared: Encoder fault
+12:18:40.318 [fault] Fault raised: Encoder fault (error code 6)
+12:18:41.554 [info] Fault reset sent
+12:18:41.751 [info] Fault cleared: Encoder fault
+12:18:44.282 [fault] Fault raised: Encoder fault (error code 6)
+12:19:03.876 [info] Fault reset sent
+12:19:04.099 [info] Fault cleared: Encoder fault
+12:19:13.408 [fault] Fault raised: Encoder fault (error code 6)
+12:19:18.751 [info] Fault reset sent
+12:19:18.950 [info] Fault cleared: Encoder fault
+12:19:58.284 [fault] Fault raised: Encoder fault (error code 6)
+12:20:00.630 [info] Fault reset sent
+12:20:00.799 [info] Fault cleared: Encoder fault
+12:22:27.252 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+12:22:28.272 [info] Dashboard page is back - controls re-enabled
+12:27:28.290 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+12:27:29.396 [info] Dashboard page is back - controls re-enabled
+12:28:47.290 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+12:28:48.290 [info] Dashboard page is back - controls re-enabled
+12:29:29.850 [warn] Link port_error: COM9 disconnected: Write timeout
+12:29:29.851 [fault] Ground station COM9 disconnected - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again

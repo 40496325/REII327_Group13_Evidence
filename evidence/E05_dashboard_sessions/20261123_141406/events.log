@@ -1,0 +1,78 @@
+14:14:06.678 [info] Listening to the crane console on COM12
+14:14:06.680 [info] Link connecting: checking ground station on COM9
+14:14:06.739 [warn] Crane rebooted - setting it to channel 77, power LOW
+14:14:07.306 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+14:14:07.306 [info] Link running
+14:14:07.432 [info] Crane set over USB to channel 77, power LOW
+14:14:07.494 [fault] Fault raised: Wireless timeout (error code 8)
+14:14:13.225 [info] Magnet current zero sent - magnet must be released
+14:14:13.310 [info] Crane current sensor: MAGNET ZERO 1.2668 V = 0 A (saved)
+14:14:39.959 [info] Magnet current calibration with 0.150 A sent - keep that current flowing
+14:14:40.004 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:14:46.395 [info] Magnet current calibration with 0.253 A sent - keep that current flowing
+14:14:46.433 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:14:52.711 [info] Magnet current calibration with 0.347 A sent - keep that current flowing
+14:14:52.774 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:15:03.059 [info] Magnet current calibration with 0.440 A sent - keep that current flowing
+14:15:03.084 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:15:11.175 [info] Magnet current calibration with 0.550 A sent - keep that current flowing
+14:15:11.193 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:15:17.061 [info] Magnet current calibration with 0.670 A sent - keep that current flowing
+14:15:17.073 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:15:22.153 [info] Magnet current calibration with 0.760 A sent - keep that current flowing
+14:15:22.183 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:15:26.173 [info] Magnet current calibration with 0.820 A sent - keep that current flowing
+14:15:26.250 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:15:32.206 [info] Magnet current calibration with 0.920 A sent - keep that current flowing
+14:15:32.276 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:15:40.862 [info] Magnet current calibration with 1.160 A sent - keep that current flowing
+14:15:40.899 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:15:44.875 [info] Magnet current calibration with 1.230 A sent - keep that current flowing
+14:15:44.898 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:15:50.092 [info] Magnet current calibration with 1.360 A sent - keep that current flowing
+14:15:50.110 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:15:54.560 [info] Magnet current calibration with 1.450 A sent - keep that current flowing
+14:15:54.622 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:16:05.766 [info] Magnet current calibration with 1.530 A sent - keep that current flowing
+14:16:05.814 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:16:12.186 [info] Fault reset sent
+14:16:12.206 [crane] Crane applied seq=211,flags=02,trolley=0,hoist=0,magnet=0,segment=0
+14:16:12.296 [info] Fault cleared: Wireless timeout
+14:16:12.491 [crane] Crane applied seq=216,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+14:16:23.812 [info] Magnet current calibration with 1.600 A sent - keep that current flowing
+14:16:23.830 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:16:29.173 [info] Magnet current calibration with 1.690 A sent - keep that current flowing
+14:16:29.238 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:16:33.462 [info] Magnet current calibration with 1.750 A sent - keep that current flowing
+14:16:33.479 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:16:39.212 [info] Magnet current calibration with 1.870 A sent - keep that current flowing
+14:16:39.259 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:16:46.958 [info] Magnet current calibration with 1.990 A sent - keep that current flowing
+14:16:47.026 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:17:19.117 [info] Magnet current calibration with 2.100 A sent - keep that current flowing
+14:17:19.129 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:17:25.133 [info] Magnet current calibration with 2.200 A sent - keep that current flowing
+14:17:25.178 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:17:29.621 [info] Magnet current calibration with 2.350 A sent - keep that current flowing
+14:17:29.657 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:17:34.907 [info] Magnet current calibration with 2.420 A sent - keep that current flowing
+14:17:34.952 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:17:39.048 [info] Magnet current calibration with 2.560 A sent - keep that current flowing
+14:17:39.081 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:17:41.811 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+14:17:42.280 [fault] Fault raised: Wireless timeout (error code 8)
+14:17:45.040 [info] Magnet current calibration with 2.650 A sent - keep that current flowing
+14:17:45.060 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:17:50.288 [info] Magnet current calibration with 2.730 A sent - keep that current flowing
+14:17:50.355 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:17:53.806 [info] Magnet current calibration with 2.820 A sent - keep that current flowing
+14:17:53.852 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:17:54.517 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+14:17:58.818 [info] Magnet current calibration with 2.920 A sent - keep that current flowing
+14:17:58.847 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:18:04.893 [info] Magnet current calibration with 3.010 A sent - keep that current flowing
+14:18:04.910 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:18:09.131 [info] Magnet current calibration with 3.110 A sent - keep that current flowing
+14:18:09.153 [warn] Crane current sensor: MAGNET,CAL,engage the magnet first (MAGNET ON) and wait for a reading
+14:18:10.272 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+14:18:19.487 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

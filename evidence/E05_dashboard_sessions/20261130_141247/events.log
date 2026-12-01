@@ -1,0 +1,69 @@
+14:12:47.939 [info] Link connecting: checking ground station on COM9
+14:12:48.570 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+14:12:48.570 [info] Link running
+14:12:48.634 [fault] Fault raised: Wireless timeout (error code 8)
+14:13:21.671 [info] Fault reset sent
+14:13:21.777 [info] Fault cleared: Wireless timeout
+14:13:31.235 [fault] Fault raised: VFD overcurrent (error code 1)
+14:13:35.935 [info] Fault reset sent
+14:13:36.145 [info] Fault cleared: VFD overcurrent
+14:14:13.080 [fault] Fault raised: VFD overcurrent (error code 1)
+14:14:19.238 [info] Fault reset sent
+14:14:19.373 [info] Fault cleared: VFD overcurrent
+14:15:52.973 [fault] Fault raised: VFD overcurrent (error code 1)
+14:15:55.882 [info] Fault reset sent
+14:15:56.013 [info] Fault cleared: VFD overcurrent
+14:16:15.425 [fault] Fault raised: VFD overcurrent (error code 1)
+14:16:22.026 [info] Fault reset sent
+14:16:22.203 [info] Fault cleared: VFD overcurrent
+14:18:05.053 [fault] Fault raised: VFD overcurrent (error code 1)
+14:18:07.787 [info] Fault reset sent
+14:18:07.933 [info] Fault cleared: VFD overcurrent
+14:18:37.668 [fault] Fault raised: VFD overcurrent (error code 1)
+14:18:39.511 [info] Fault reset sent
+14:18:39.666 [info] Fault cleared: VFD overcurrent
+14:23:42.004 [info] Fault reset sent
+14:24:02.626 [fault] Fault raised: Magnet fault (error code 5)
+14:24:05.948 [info] Fault cleared: Magnet fault
+14:24:07.031 [fault] Fault raised: Magnet fault (error code 5)
+14:24:09.146 [info] Fault cleared: Magnet fault
+14:24:13.466 [fault] Fault raised: Magnet fault (error code 5)
+14:25:52.386 [info] Fault cleared: Magnet fault
+14:26:17.866 [fault] Fault raised: Magnet fault (error code 5)
+14:26:34.106 [info] Fault cleared: Magnet fault
+14:27:56.469 [fault] Fault raised: Magnet fault (error code 5)
+14:28:17.762 [info] Fault cleared: Magnet fault
+14:28:21.585 [fault] Fault raised: Magnet fault (error code 5)
+14:28:23.558 [info] Fault cleared: Magnet fault
+14:30:13.866 [fault] Fault raised: VFD overcurrent (error code 1)
+14:30:15.481 [info] Fault reset sent
+14:30:15.626 [info] Fault cleared: VFD overcurrent
+14:32:05.465 [fault] Fault raised: VFD overcurrent (error code 1)
+14:32:07.371 [info] Fault reset sent
+14:32:07.506 [info] Fault cleared: VFD overcurrent
+14:32:12.706 [fault] Fault raised: VFD overcurrent (error code 1)
+14:32:16.909 [info] Fault reset sent
+14:32:17.072 [info] Fault cleared: VFD overcurrent
+14:32:29.626 [fault] Fault raised: VFD overcurrent (error code 1)
+14:32:32.846 [info] Fault reset sent
+14:32:32.991 [info] Fault cleared: VFD overcurrent
+14:32:36.806 [fault] Fault raised: VFD overcurrent (error code 1)
+14:32:40.069 [info] Fault reset sent
+14:32:40.226 [info] Fault cleared: VFD overcurrent
+14:32:44.995 [fault] Fault raised: VFD overcurrent (error code 1)
+14:32:47.614 [info] Fault reset sent
+14:32:47.746 [info] Fault cleared: VFD overcurrent
+14:33:03.385 [fault] Fault raised: VFD overcurrent (error code 1)
+14:33:07.042 [info] Fault reset sent
+14:33:07.186 [info] Fault cleared: VFD overcurrent
+14:33:12.146 [fault] Fault raised: VFD overcurrent (error code 1)
+14:33:12.409 [info] Fault reset sent
+14:33:12.706 [info] Fault cleared: VFD overcurrent
+14:33:16.760 [fault] Fault raised: VFD overcurrent (error code 1)
+14:33:17.445 [info] Fault reset sent
+14:33:19.681 [info] Fault reset sent
+14:33:19.826 [info] Fault cleared: VFD overcurrent
+14:33:21.906 [fault] Fault raised: VFD overcurrent (error code 1)
+14:33:52.185 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+14:33:52.834 [warn] Link lost: 20 commands in a row without an ACK - check the crane
+14:33:52.834 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again

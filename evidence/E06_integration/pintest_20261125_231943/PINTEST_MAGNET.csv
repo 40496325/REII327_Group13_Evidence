@@ -1,0 +1,3 @@
+time,state,engaged,duty,pwm,logic_j3_6,sensor_v,zero_v,current_a,valid,sensor_fault,status,fault,threshold_a,v_per_a,release_i_high,over_current
+2026-11-25T23:25:03.853,OFF,0,10.0,15000Hz,0,1.2588,1.2669,0.16,1,0,0,0,7.50,-0.0499,0,0
+2026-11-25T23:25:44.168,OFF,0,10.0,15000Hz,0,1.2585,1.2669,0.17,1,0,0,0,7.50,-0.0499,0,0

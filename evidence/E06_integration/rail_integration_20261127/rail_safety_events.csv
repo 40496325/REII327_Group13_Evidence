@@ -1,0 +1,11 @@
+session,time,event,motion_before,observed,result
+20261127_142437,15:01:44.6,E-stop,trolley and hoist idle,"latched (health 11 = link OK + E-stop + brake), Reset accepted 15:05:01 after twist-out",PASS
+20261127_142437,15:12:29.7,E-stop,idle,latched; session closed,PASS
+20261127_151243,15:12:44.2,E-stop at connect,idle,latched at connect; Reset accepted 15:12:58 after twist-out (REII-15),PASS
+20261127_151243,15:18:38.2,E-stop,idle,"latched, Reset 15:18:46",PASS
+20261127_151243,15:18:58.8,E-stop while driving,trolley -100 % (391 mm/s) + hoist -60 % (48 mm/s),"hoist 0 mm/s in the next frame (<= 65 ms), brake clamped, VFD off; trolley ENA 0 % but coasted 319 mm, at rest after 1.85 s (pos) / 2.18 s (speed < 5 mm/s)",hoist PASS / trolley FAIL vs 1.5 s
+20261127_151243,15:20:28.3,E-stop,idle,latched; Reset 15:20:37,PASS
+20261127_151243,15:21:07.9,E-stop while hoisting,hoist +36 % (39 mm/s),"hoist 0 in the next frame, brake clamped, health 11",PASS
+20261127_151243,15:21:47.1,Ground station USB unplugged while hoisting,"hoist -60 % (ramping down, 40 mm/s at the last frame)","dashboard: soft stop latched at once; crane on reconnect 15:21:59.8: hoist 0, brake clamped (health 8), b7 latched, hoist travelled 23 mm after the last frame; speeds stayed 0 until the operator commanded again (re-arm interlock)",PASS
+20261127_151243,15:24:01.5,E-stop,idle,latched; Reset 15:26:19,PASS
+20261127_151243,15:27:38.7,E-stop,idle,latched,PASS

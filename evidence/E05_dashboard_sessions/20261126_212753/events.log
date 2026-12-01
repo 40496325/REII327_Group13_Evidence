@@ -1,0 +1,60 @@
+21:27:53.309 [info] Listening to the crane console on COM12
+21:27:53.314 [info] Link connecting: checking ground station on COM9
+21:27:53.951 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+21:27:53.951 [info] Link running
+21:27:54.078 [info] Crane set over USB to channel 77, power LOW
+21:27:54.143 [fault] Fault raised: Wireless timeout (error code 8)
+21:28:27.770 [info] Fault reset sent
+21:28:27.838 [crane] Crane applied seq=77,flags=02,trolley=0,hoist=0,magnet=0,segment=0
+21:28:27.926 [info] Fault cleared: Wireless timeout
+21:28:28.122 [crane] Crane applied seq=82,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+21:29:05.636 [crane] Crane applied seq=230,flags=00,trolley=0,hoist=2,magnet=0,segment=1
+21:29:05.689 [crane] Crane applied seq=231,flags=00,trolley=0,hoist=5,magnet=0,segment=2
+21:29:05.740 [crane] Crane applied seq=232,flags=00,trolley=0,hoist=9,magnet=0,segment=3
+21:29:05.805 [crane] Crane applied seq=233,flags=00,trolley=0,hoist=12,magnet=0,segment=4
+21:29:05.860 [crane] Crane applied seq=234,flags=00,trolley=0,hoist=17,magnet=0,segment=5
+21:29:05.923 [crane] Crane applied seq=235,flags=00,trolley=0,hoist=21,magnet=0,segment=6
+21:29:05.988 [crane] Crane applied seq=236,flags=00,trolley=0,hoist=25,magnet=0,segment=7
+21:29:06.040 [crane] Crane applied seq=237,flags=00,trolley=0,hoist=30,magnet=0,segment=8
+21:29:06.092 [crane] Crane applied seq=238,flags=00,trolley=0,hoist=33,magnet=0,segment=9
+21:29:06.142 [crane] Crane applied seq=239,flags=00,trolley=0,hoist=37,magnet=0,segment=10
+21:29:06.206 [crane] Crane applied seq=240,flags=00,trolley=0,hoist=40,magnet=0,segment=11
+21:29:06.257 [crane] Crane applied seq=241,flags=00,trolley=0,hoist=45,magnet=0,segment=12
+21:29:06.307 [crane] Crane applied seq=242,flags=00,trolley=0,hoist=48,magnet=0,segment=13
+21:29:06.373 [crane] Crane applied seq=243,flags=00,trolley=0,hoist=52,magnet=0,segment=14
+21:29:06.424 [crane] Crane applied seq=244,flags=00,trolley=0,hoist=55,magnet=0,segment=15
+21:29:06.477 [crane] Crane applied seq=245,flags=00,trolley=0,hoist=57,magnet=0,segment=16
+21:29:06.538 [crane] Crane applied seq=246,flags=00,trolley=0,hoist=58,magnet=0,segment=17
+21:29:06.589 [crane] Crane applied seq=247,flags=00,trolley=0,hoist=59,magnet=0,segment=18
+21:29:06.641 [crane] Crane applied seq=248,flags=00,trolley=0,hoist=59,magnet=0,segment=0
+21:29:06.691 [crane] Crane applied seq=249,flags=00,trolley=0,hoist=60,magnet=0,segment=0
+21:29:08.323 [crane] Crane applied seq=21,flags=00,trolley=0,hoist=58,magnet=0,segment=21
+21:29:08.390 [crane] Crane applied seq=22,flags=00,trolley=0,hoist=56,magnet=0,segment=22
+21:29:08.442 [crane] Crane applied seq=23,flags=00,trolley=0,hoist=51,magnet=0,segment=23
+21:29:08.506 [crane] Crane applied seq=24,flags=00,trolley=0,hoist=48,magnet=0,segment=24
+21:29:08.557 [crane] Crane applied seq=25,flags=00,trolley=0,hoist=43,magnet=0,segment=25
+21:29:08.620 [crane] Crane applied seq=26,flags=00,trolley=0,hoist=40,magnet=0,segment=26
+21:29:08.671 [crane] Crane applied seq=27,flags=00,trolley=0,hoist=35,magnet=0,segment=27
+21:29:08.724 [crane] Crane applied seq=28,flags=00,trolley=0,hoist=32,magnet=0,segment=28
+21:29:08.776 [crane] Crane applied seq=29,flags=00,trolley=0,hoist=28,magnet=0,segment=29
+21:29:08.840 [crane] Crane applied seq=30,flags=00,trolley=0,hoist=24,magnet=0,segment=30
+21:29:08.890 [crane] Crane applied seq=31,flags=00,trolley=0,hoist=20,magnet=0,segment=31
+21:29:08.956 [crane] Crane applied seq=32,flags=00,trolley=0,hoist=16,magnet=0,segment=32
+21:29:09.007 [crane] Crane applied seq=33,flags=00,trolley=0,hoist=12,magnet=0,segment=33
+21:29:09.057 [crane] Crane applied seq=34,flags=00,trolley=0,hoist=8,magnet=0,segment=34
+21:29:09.121 [crane] Crane applied seq=35,flags=00,trolley=0,hoist=5,magnet=0,segment=35
+21:29:09.174 [crane] Crane applied seq=36,flags=00,trolley=0,hoist=3,magnet=0,segment=36
+21:29:09.240 [crane] Crane applied seq=37,flags=00,trolley=0,hoist=1,magnet=0,segment=37
+21:29:09.291 [crane] Crane applied seq=38,flags=00,trolley=0,hoist=1,magnet=0,segment=38
+21:29:09.357 [crane] Crane applied seq=39,flags=00,trolley=0,hoist=0,magnet=0,segment=39
+21:29:09.422 [crane] Crane applied seq=40,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+21:29:12.923 [crane] Crane applied seq=101,flags=10,trolley=0,hoist=0,magnet=0,segment=0
+21:29:15.891 [crane] Crane applied seq=152,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+21:29:16.659 [info] Soft stop sent - speeds zeroed (the red E-stop button is the real safety stop)
+21:29:16.742 [crane] Crane applied seq=167,flags=01,trolley=0,hoist=0,magnet=0,segment=0
+21:29:18.283 [info] Soft stop released
+21:29:18.356 [crane] Crane applied seq=195,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+21:29:20.078 [info] Zero position sent
+21:29:20.189 [crane] Crane applied seq=227,flags=08,trolley=0,hoist=0,magnet=0,segment=0
+21:29:20.457 [crane] Crane applied seq=232,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+21:30:09.051 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

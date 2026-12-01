@@ -1,0 +1,18 @@
+{
+  "file": "REII-21_trials.csv",
+  "title": "Lost link: last command to brake applied",
+  "n": 10,
+  "mean_ms": 869.1,
+  "stdev_ms": 72.032,
+  "min_ms": 796.0,
+  "max_ms": 972.0,
+  "limit_ms": 1500.0,
+  "all_below_limit": true,
+  "t": -27.697,
+  "df": 9,
+  "p_one_sided": 2.5303297808470423e-10,
+  "alpha": 0.05,
+  "h0_rejected_mean_below_limit": true,
+  "confidence_pct": 95.0,
+  "enough_trials": false
+}

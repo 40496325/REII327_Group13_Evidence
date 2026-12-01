@@ -1,0 +1,117 @@
+14:24:37.115 [warn] Link port_error: cannot open COM9: could not open port 'COM9': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+14:51:55.813 [info] Link connecting: checking ground station on COM9
+14:51:56.409 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+14:51:56.409 [info] Link running
+14:51:56.991 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+14:51:56.992 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+14:52:54.121 [info] Link running: ACKs are coming back
+14:52:54.121 [fault] Fault raised: Wireless timeout (error code 8)
+14:52:54.180 [info] Fault cleared: Wireless timeout
+14:53:26.032 [fault] Fault raised: Wireless timeout (error code 8)
+14:55:36.054 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+14:55:39.274 [info] Link running: ACKs are coming back
+14:55:39.330 [info] Fault cleared: Wireless timeout
+14:55:41.246 [info] Soft stop released
+14:55:52.139 [info] Radio power change to HIGH queued
+14:55:52.245 [info] Radio power HIGH (-6 dBm): ground station set, crane unchanged (no --rig-port, so its replies stay at the old power)
+14:55:55.956 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+14:55:55.956 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+14:56:01.478 [info] Link running: ACKs are coming back
+14:56:01.479 [fault] Fault raised: Wireless timeout (error code 8)
+14:56:01.535 [info] Fault cleared: Wireless timeout
+14:56:05.397 [fault] Fault raised: Wireless timeout (error code 8)
+14:56:18.797 [info] Soft stop released
+14:56:25.538 [info] Fault reset sent
+14:56:25.715 [info] Fault cleared: Wireless timeout
+14:56:32.169 [fault] Fault raised: Wireless timeout (error code 8)
+14:56:34.608 [info] Zero position sent
+14:57:17.758 [info] Fault reset sent
+14:57:17.904 [info] Fault cleared: Wireless timeout
+14:57:27.995 [fault] Fault raised: Wireless timeout (error code 8)
+14:57:40.323 [info] Fault reset sent
+14:57:41.665 [info] Fault cleared: Wireless timeout
+14:57:41.713 [info] Fault reset sent
+14:57:45.712 [fault] Fault raised: Wireless timeout (error code 8)
+14:57:54.512 [info] Fault reset sent
+14:57:54.686 [info] Fault cleared: Wireless timeout
+14:57:57.951 [fault] Fault raised: Wireless timeout (error code 8)
+14:58:02.438 [info] Fault reset sent
+14:58:02.613 [info] Fault cleared: Wireless timeout
+14:58:08.926 [fault] Fault raised: Wireless timeout (error code 8)
+14:58:33.824 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+14:58:33.824 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+14:59:11.135 [info] Link running: ACKs are coming back
+14:59:11.188 [info] Fault cleared: Wireless timeout
+14:59:18.847 [info] Soft stop released
+14:59:23.832 [info] Fault reset sent
+15:00:11.809 [info] Zero position sent
+15:00:20.560 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:00:20.561 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+15:00:26.054 [info] Link running: ACKs are coming back
+15:00:26.055 [fault] Fault raised: Wireless timeout (error code 8)
+15:00:26.105 [info] Fault cleared: Wireless timeout
+15:01:30.020 [info] Soft stop released
+15:01:44.622 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+15:03:38.542 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:03:38.782 [info] Link running: ACKs are coming back
+15:05:01.032 [info] Fault reset sent
+15:05:01.183 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+15:05:02.911 [info] Soft stop released
+15:06:58.442 [fault] Fault raised: Wireless timeout (error code 8)
+15:07:57.903 [info] Fault reset sent
+15:07:57.985 [info] Fault cleared: Wireless timeout
+15:07:59.402 [info] Fault reset sent
+15:07:59.636 [info] Fault reset sent
+15:08:06.571 [fault] Fault raised: Wireless timeout (error code 8)
+15:08:10.975 [info] Fault reset sent
+15:08:11.079 [info] Fault cleared: Wireless timeout
+15:08:11.768 [fault] Fault raised: Wireless timeout (error code 8)
+15:08:11.802 [info] Fault cleared: Wireless timeout
+15:08:19.209 [fault] Fault raised: Wireless timeout (error code 8)
+15:08:22.120 [info] Fault reset sent
+15:08:22.345 [info] Fault cleared: Wireless timeout
+15:09:32.306 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:09:32.306 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+15:09:32.466 [info] Link running: ACKs are coming back
+15:09:36.900 [info] Fault reset sent
+15:09:40.712 [info] Fault reset sent
+15:09:41.476 [info] Soft stop released
+15:09:43.203 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:09:43.203 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+15:09:43.226 [info] Link running: ACKs are coming back
+15:09:51.134 [info] Soft stop released
+15:09:53.133 [fault] Fault raised: Wireless timeout (error code 8)
+15:10:04.333 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:10:04.333 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+15:10:04.573 [info] Link running: ACKs are coming back
+15:10:09.033 [info] Soft stop released
+15:10:12.653 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:10:12.653 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+15:10:13.253 [info] Link running: ACKs are coming back
+15:10:13.902 [info] Soft stop released
+15:10:16.276 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:10:16.276 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+15:10:16.575 [info] Link running: ACKs are coming back
+15:10:17.601 [info] Soft stop released
+15:10:58.306 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:10:58.306 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+15:10:58.707 [info] Link running: ACKs are coming back
+15:10:59.577 [info] Soft stop released
+15:11:13.825 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:11:13.826 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+15:11:14.573 [info] Link running: ACKs are coming back
+15:11:15.426 [info] Soft stop released
+15:11:17.693 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:11:17.693 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+15:11:18.213 [info] Link running: ACKs are coming back
+15:11:26.262 [info] Soft stop released
+15:11:29.310 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:11:29.311 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+15:11:29.504 [info] Link running: ACKs are coming back
+15:11:33.001 [info] Soft stop released
+15:11:44.748 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+15:11:44.748 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+15:11:44.828 [info] Link running: ACKs are coming back
+15:11:45.795 [info] Soft stop released
+15:12:14.115 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+15:12:29.791 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.

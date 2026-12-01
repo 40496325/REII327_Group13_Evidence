@@ -1,0 +1,163 @@
+PS D:\DESIGN GIT\Design-Material\Increment 4\crane_rig_IDF> $env:IDF_PATH = 'C:\esp\v6.1\esp-idf';
+PS D:\DESIGN GIT\Design-Material\Increment 4\crane_rig_IDF>  & 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf_monitor.py' -p COM12 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --make '''C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe'' ''C:\esp\v6.1\esp-idf\tools\idf.py''' --target esp32s3 'd:\DESIGN GIT\Design-Material\Increment 4\crane_rig_IDF\build\EngDes26_start.elf'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM12 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM12 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+pe HELP
+I (345) main: Scanning I2C bus (SDA=8, SCL=9)...
+I (350) main:   found device at 0x20
+I (355) main:   found device at 0x38
+I (365) main: I2C scan complete: 2 device(s) found
+I (368) main: MCP23017 at 0x20 responding with sane register defaults
+I (369) estop: E-stop on GPIO10 (J7.10), pressed = LOW, debounce 20 ms
+I (371) drive: VFD current calibration from NVS: zero 1.7528 V, -0.05582 V/A (main.c: 1.6670 V, 0.04400 V/A; DRIVE ICLEAR goes back to main.c)
+I (374) drive: hoist brake J4.8 (GPB5): LOW = APPLIED (engaged), HIGH = released - set to APPLIED at boot
+I (377) drive_spwm: ready: 10000 Hz carrier (4000 ticks @ 40 MHz), GPIO38/39/40 = A/B/C, opto inverting (pin inverted), idle IN=0, SINE duty 15-85 %, outputs IDLE
+I (380) drive: hoist drive ready: f 5-60 Hz, V/f m=0.70@50Hz (boost 0.15), ramp 25 Hz/s (stop 100 Hz/s), brake delay 50 ms, reverse dwell 500 ms, UP=A-B-C
+RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=53,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.00,vfd_v=0.000,i_zero=1.7528,v_per_a=-0.05582,i_valid=0,estop=0
+RIG,SWAY,ready,enabled=1,shaper=ZVD,accel_max=700 mm/s2 (peak 4.1 deg shaped),rope_top=400 mm (ASSUMED, main.c),L=400 mm,T=1.27 s,limit=5.0 deg
+I (392) trolley_io: side B: ENB PWM GPIO42 (J7.4) ok, encoder B GPIO4 (J7.11) ok -> two-sided speed control possible
+I (394) trolley_io: ENA PWM GPIO18 (J7.9) 5000 Hz ok, IN1/IN2 GPB1/GPB2 (J4.4/J4.5), IN3/IN4 = copy on GPB3/GPB4 (J4.6/J4.7), encoder GPIO21 (J7.12) ok, pull down (v5.3.2), filter 1000 ns
+I (396) trolley: two-sided SPEED CONTROL: daESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037f881
+--- 0x4037f881: spinlock_release at C:/esp/v6.1/esp-idf/components/esp_hw_support/include/spinlock.h:190(inlined by) vPortExitCritical at C:/esp/v6.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:515
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1548
+load:0x403c8700,len:0xdac
+load:0x403cb700,len:0x2f60
+entry 0x403c8900
+I (24) boot: ESP-IDF v6.1-dirty 2nd stage bootloader
+I (24) boot: compile time Nov 22 2026 21:24:10
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (25) boot: efuse block revision: v1.4
+I (25) boot.esp32s3: Boot SPI Speed : 80MHz
+I (25) boot.esp32s3: SPI Mode       : DIO
+I (26) boot.esp32s3: SPI Flash Size : 16MB
+I (26) boot: Enabling RNG early entropy source...
+I (26) boot: Partition Table:
+I (26) boot: ## Label            Usage          Type ST Offset   Length
+I (26) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (27) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (27) boot:  2 factory          factory app      00 00 00010000 00100000
+I (28) boot: End of partition table
+I (28) esp_image: segment 0: paddr=00010020 vaddr=3c040020 size=1769ch ( 95900) map
+I (46) esp_image: segment 1: paddr=000276c4 vaddr=3fc95900 size=03750h ( 14160) load
+I (49) esp_image: segment 2: paddr=0002ae1c vaddr=40374000 size=051fch ( 20988) load
+I (54) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=3509ch (217244) map
+I (94) esp_image: segment 4: paddr=000650c4 vaddr=403791fc size=0c648h ( 50760) load
+I (106) esp_image: segment 5: paddr=00071714 vaddr=50000000 size=00024h (    36) load
+I (114) boot: Loaded app from partition at offset 0x10000
+I (114) boot: Disabling RNG early entropy source...
+I (115) cpu_start: Multicore app
+I (124) cpu_start: Pro cpu start user code
+I (124) cpu_start: cpu freq: 160000000 Hz
+I (124) app_init: Application information:
+I (125) app_init: Project name:     EngDes26_start
+I (125) app_init: App version:      817f05b-dirty
+I (125) app_init: Compile time:     Nov 22 2026 21:22:56
+I (125) app_init: ELF file SHA256:  9c03a83a7...
+I (125) app_init: ESP-IDF:          v6.1-dirty
+I (125) efuse_init: Min chip rev:     v0.0
+I (126) efuse_init: Max chip rev:     v0.99 
+I (126) efuse_init: Chip rev:         v0.2
+I (126) heap_init: Initializing. RAM available for dynamic allocation:
+I (126) heap_init: At 3FC9AF20 len 0004E7F0 (313 KiB): RAM
+I (127) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (127) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (127) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (128) spi_flash: detected chip: generic
+I (128) spi_flash: flash io: dio
+I (129) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (129) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (130) main_task: Started on CPU0
+I (131) main_task: Calling app_main()
+I (140) main: REII crane rig (Increment 4) v5.4.0 on esp32s3
+I (141) main: 2 CPU core(s), WiFi/BLE, silicon revision v0.2
+I (141) main: 16MB flash
+I (293) console: typed commands enabled on the console port - type HELP
+I (295) main: Scanning I2C bus (SDA=8, SCL=9)...
+I (301) main:   found device at 0x20
+I (305) main:   found device at 0x38
+I (310) main:   found device at 0x51
+I (316) main: I2C scan complete: 3 device(s) found
+I (320) main: MCP23017 at 0x20 responding with sane register defaults
+I (321) estop: E-stop on GPIO10 (J7.10), pressed = LOW, debounce 20 ms
+I (323) drive: VFD current calibration from NVS: zero 1.7528 V, -0.05582 V/A (main.c: 1.6670 V, 0.04400 V/A; DRIVE ICLEAR goes back to main.c)
+I (327) drive: hoist brake J4.8 (GPB5): LOW = APPLIED (engaged), HIGH = released - set to APPLIED at boot
+I (330) drive_spwm: ready: 10000 Hz carrier (4000 ticks @ 40 MHz), GPIO38/39/40 = A/B/C, opto inverting (pin inverted), idle IN=0, SINE duty 15-85 %, outputs IDLE
+I (333) drive: hoist drive ready: f 5-60 Hz, V/f m=0.70@50Hz (boost 0.15), ramp 25 Hz/s (stop 100 Hz/s), brake delay 50 ms, reverse dwell 500 ms, UP=A-B-C
+RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=62,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.00,vfd_v=0.000,i_zero=1.7528,v_per_a=-0.05582,i_valid=0,estop=0
+RIG,SWAY,ready,enabled=1,shaper=ZVD,accel_max=700 mm/s2 (peak 4.1 deg shaped),rope_top=400 mm (ASSUMED, main.c),L=400 mm,T=1.27 s,limit=5.0 deg
+I (346) trolley_io: side B: ENB PWM GPIO42 (J7.4) ok, encoder B GPIO4 (J7.11) ok -> two-sided speed control possible
+I (348) trolley_io: ENA PWM GPIO18 (J7.9) 5000 Hz ok, IN1/IN2 GPB1/GPB2 (J4.4/J4.5), IN3/IN4 = copy on GPB3/GPB4 (J4.6/J4.7), encoder GPIO21 (J7.12) ok, pull down (v5.3.2), filter 1000 ns
+I (351) trolley: two-sided SPEED CONTROL: dashboard 100 % = 1000 mm/s, full-duty speed A 1100 / B 1100 mm/s, Kp 0.030 Ki 0.150 Ksync 0.00, skew limit 200 mm
+I (355) trolley: trolley ready: wheel 60 mm, 1050 counts/turn -> 0.1795 mm/count, rail 20000 mm (limits on, margin 200 mm, slow zone 1000 mm at <= 30 %, armed after ZERO), slew 100 %/s (stop 250 %/s), reverse after >= 300 ms and 100 ms standstill
+RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+I (365) magnet: magnet ready: PWM GPIO41 (J7.5) 15000 Hz ok, ON 99 % / release 10 % / boot 0 %, MAG_LOGIC GPA3 (J3.6) HIGH=on; current AIN3 (J6.8) every 1000 ms: zero 2.570 V, -0.0988 V/A, AVDD 3.30 V; hold >= 7.50 A within 2000 ms
+RIG,MAGNET,state=OFF,engaged=0,duty=0.0,pwm=15000Hz,logic_j3_6=0,sensor_v=0.0000,zero_v=2.5700,current_a=0.00,valid=0,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0988,release_i_high=0,over_current=0
+RIG,AUTO,ready=1,pick=0 mm,drop=18800 mm,max_height=1600 mm,travel=100 %,ramps=2.54 s (2 x T 1.27 s at L 0.40 m, hook at the top)
+I (378) light: status light: R GPA4 (J3.7) A GPA5 (J3.8) G GPA6 (J3.9) buzzer GPA-1 (J3.10) off, HIGH = on
+I (379) main: OLED support disabled (OLED_ENABLED=0 in main.c) - skipping init
+W (382) spi_common: GPIO 14 is conflict with others and be overwritten
+I (384) ads1220: attempt 1: before reset: 00 00 00 00
+I (391) main: ADS1220 responding with sane register defaults
+I (393) loadcell: load cell on J6 (AIN0-AIN1, gain 128, 20 SPS, 50 Hz reject), datasheet scale 4.6520e-05 kg/code, taring now - keep the hook unloaded
+I (397) main: SD card disabled (RIG_ENABLE_SDCARD=0) - CS GPIO2 held HIGH
+I (398) main: SPWM disabled (RIG_ENABLE_SPWM=0) - J7.6-J7.8 idle
+I (400) main: AHT20: 29.99 degC, 45.60 %RH
+W (403) spi_common: GPIO 17 is conflict with others and be overwritten
+I (516) rf_link: probe OK: SPI read-back good, SETUP_AW=0x03, nRF24L01+
+RIG,BOOT,profile=ICD,mode=APP,ch=77,rate=2M,pa=LOW(-12dBm),arc=5,ard_us=500,crc=16,aw=5,payload=dyn32+ackpl32,listen=REII2,ce_paths=J3.3(MCP GPA0),ce_j7_10=-1,ce_j3_3=1,cfg_errors=0
+RIG,REGS,CONFIG=0F,EN_AA=03,EN_RXADDR=02,SETUP_AW=03,SETUP_RETR=15,RF_CH=77,RF_SETUP=0B,STATUS=0E,FIFO=01,RX_PW_P1=32,DYNPD=03,FEATURE=06
+RIG,ADDR,RX_ADDR_P1=0x3249494552('REII2'),TX_ADDR=0x3149494552,RX_ADDR_P0=0x3149494552
+I (533) rf_link: link up: PRX on 'REII2' ch77/2M dyn32+ACK-payload telemetry (ICD), listening
+I (535) main_task: Returned from app_main()
+RIG,LOAD_TARE,done
+RIG,LOAD,src=ADS1220,running=1,valid=0,saturated=0,raw=0,filtered=0,mv_per_v=0.0000,kg=0.00,load_x10=0,tare=83,kg_per_code=4.6520e-05,calibrated=0,samples=0,errors=0
+RIG,DRIVE,SENSOR,J6.7 reads 0.000 V (outside 0.30-3.20 V) - VFD current sensor unplugged / unpowered? current shown as 0, no overcurrent trip
+RIG,MAGNET,SENSOR,J6.8 reads 0.000 V (outside 0.30-3.20 V) - sensor unplugged / unpowered?
+I (5486) main: AHT20: 30.02 degC, 45.56 %RH
+RIG,HB,up=5,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+RIG,TLM,source=REAL,load_src=CELL,load_kg=-0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=71,filtered=74,mv_per_v=0.0001,kg=-0.00,load_x10=0,tare=83,kg_per_code=4.6520e-05,calibrated=0,samples=45,errors=0
+RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=52192,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.00,vfd_v=0.000,i_zero=1.7528,v_per_a=-0.05582,i_valid=0,estop=0
+RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+RIG,MAGNET,state=OFF,engaged=0,duty=0.0,pwm=15000Hz,logic_j3_6=0,sensor_v=0.0005,zero_v=2.5700,current_a=0.00,valid=0,sensor_fault=1,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0988,release_i_high=0,over_current=0
+RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=0,G=0,B=0,mode=AUTO
+RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+RIG,HB,up=10,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+RIG,TLM,source=REAL,load_src=CELL,load_kg=0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=85,filtered=83,mv_per_v=0.0001,kg=0.00,load_x10=0,tare=83,kg_per_code=4.6520e-05,calibrated=0,samples=103,errors=0
+RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=102179,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.00,vfd_v=0.000,i_zero=1.7528,v_per_a=-0.05582,i_valid=0,estop=0
+RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+RIG,MAGNET,state=OFF,engaged=0,duty=0.0,pwm=15000Hz,logic_j3_6=0,sensor_v=0.0005,zero_v=2.5700,current_a=0.00,valid=0,sensor_fault=1,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0988,release_i_high=0,over_current=0
+RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=1,G=0,B=0,mode=AUTO
+RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+I (10571) main: AHT20: 29.99 degC, 45.54 %RH
+RIG,HB,up=15,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+RIG,TLM,source=REAL,load_src=CELL,load_kg=-0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=73,filtered=76,mv_per_v=0.0001,kg=-0.00,load_x10=0,tare=83,kg_per_code=4.6520e-05,calibrated=0,samples=162,errors=0
+RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=152184,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.00,vfd_v=0.000,i_zero=1.7528,v_per_a=-0.05582,i_valid=0,estop=0
+RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+RIG,MAGNET,state=OFF,engaged=0,duty=0.0,pwm=15000Hz,logic_j3_6=0,sensor_v=0.0005,zero_v=2.5700,current_a=0.00,valid=0,sensor_fault=1,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0988,release_i_high=0,over_current=0
+RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=0,G=0,B=0,mode=AUTO
+RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+I (15656) main: AHT20: 30.01 degC, 45.61 %RH

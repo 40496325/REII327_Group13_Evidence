@@ -1,0 +1,13 @@
+11:42:51.061 [warn] Link port_error: cannot open COM9: could not open port 'COM9': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+11:43:01.065 [info] Link connecting: checking ground station on COM9
+11:43:07.391 [warn] Link check_failed: no ECHO reply - is the Increment 4 ground-station firmware flashed?
+11:43:09.394 [info] Link connecting: checking ground station on COM9
+11:43:15.718 [warn] Link check_failed: no ECHO reply - is the Increment 4 ground-station firmware flashed?
+11:43:17.720 [warn] Link port_error: cannot open COM9: could not open port 'COM9': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+11:43:21.725 [info] Link connecting: checking ground station on COM9
+11:43:22.350 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+11:43:22.351 [info] Link running
+11:46:43.887 [fault] Fault raised: Wireless timeout (error code 8)
+11:48:50.504 [info] Fault reset sent
+11:48:50.588 [info] Fault cleared: Wireless timeout
+11:49:06.227 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

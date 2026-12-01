@@ -1,0 +1,93 @@
+10:07:58.338 [info] Listening to the crane console on COM12
+10:07:58.344 [info] Link connecting: checking ground station on COM9
+10:07:58.976 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+10:07:58.978 [info] Link running
+10:07:59.072 [info] Crane set over USB to channel 77, power LOW
+10:07:59.105 [fault] Fault raised: Wireless timeout (error code 8)
+10:07:59.169 [info] Fault cleared: Wireless timeout
+10:08:04.994 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:08:04.995 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:08:07.803 [info] Link running: ACKs are coming back
+10:08:07.804 [fault] Fault raised: Wireless timeout (error code 8)
+10:08:07.865 [info] Fault cleared: Wireless timeout
+10:08:25.550 [info] Soft stop released
+10:08:53.023 [fault] Fault raised: Wireless timeout (error code 8)
+10:09:53.933 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:11:03.858 [info] Fault reset sent
+10:11:03.984 [info] Fault cleared: Wireless timeout
+10:11:04.049 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:11:05.394 [info] Soft stop released
+10:13:05.711 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:14:54.984 [info] Fault reset sent
+10:14:55.175 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:14:56.763 [info] Soft stop released
+10:15:04.807 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:15:14.515 [info] Fault reset sent
+10:15:14.722 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:15:15.050 [info] Soft stop released
+10:15:21.045 [fault] Fault raised: Wireless timeout (error code 8)
+10:15:39.726 [info] Fault reset sent
+10:15:41.123 [info] Fault cleared: Wireless timeout
+10:15:50.873 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:15:57.302 [info] Fault reset sent
+10:15:57.551 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:15:58.660 [info] Soft stop released
+10:16:05.070 [fault] Fault raised: Wireless timeout (error code 8)
+10:16:32.657 [info] Fault reset sent
+10:16:32.839 [info] Fault cleared: Wireless timeout
+10:16:42.673 [fault] Fault raised: Wireless timeout (error code 8)
+10:16:48.759 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:16:58.433 [info] Fault reset sent
+10:16:58.565 [info] Fault cleared: Wireless timeout
+10:16:58.618 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:17:00.222 [info] Soft stop released
+10:22:25.839 [fault] Fault raised: Wireless timeout (error code 8)
+10:23:04.205 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+10:23:04.244 [info] Dashboard page is back - controls re-enabled
+10:24:02.364 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+10:24:02.379 [info] Dashboard page is back - controls re-enabled
+10:26:11.274 [info] Fault reset sent
+10:26:12.790 [info] Fault cleared: Wireless timeout
+10:26:17.952 [fault] Fault raised: Wireless timeout (error code 8)
+10:26:18.019 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:26:45.131 [info] Soft stop released
+10:26:49.966 [info] Fault reset sent
+10:26:50.082 [info] Fault cleared: Wireless timeout
+10:26:50.138 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:28:39.364 [fault] Fault raised: Wireless timeout (error code 8)
+10:28:39.365 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:29:28.681 [info] Fault reset sent
+10:29:28.821 [info] Fault cleared: Wireless timeout
+10:29:28.879 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:29:29.019 [info] Soft stop released
+10:29:37.388 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:33:04.178 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+10:33:04.963 [info] Dashboard page is back - controls re-enabled
+10:36:28.324 [fault] Fault raised: Wireless timeout (error code 8)
+10:37:50.250 [info] Fault reset sent
+10:37:50.397 [info] Fault cleared: Wireless timeout
+10:37:50.728 [info] Soft stop released
+10:37:55.988 [info] Fault reset sent
+10:37:56.213 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:38:01.591 [fault] Fault raised: Wireless timeout (error code 8)
+10:38:08.285 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:38:22.502 [info] Soft stop released
+10:38:28.159 [info] Soft stop sent - speeds zeroed (the red E-stop button is the real safety stop)
+10:38:29.714 [info] Soft stop released
+10:38:31.743 [info] Fault reset sent
+10:38:31.906 [info] Fault cleared: Wireless timeout
+10:38:31.964 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:38:39.808 [fault] Fault raised: Wireless timeout (error code 8)
+10:39:15.853 [info] Fault reset sent
+10:39:15.991 [info] Fault cleared: Wireless timeout
+10:39:17.925 [fault] Fault raised: Wireless timeout (error code 8)
+10:39:22.929 [info] Fault reset sent
+10:39:23.082 [info] Fault cleared: Wireless timeout
+10:39:32.698 [fault] Fault raised: Wireless timeout (error code 8)
+10:39:41.109 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+10:39:41.118 [info] Dashboard page is back - controls re-enabled
+10:39:41.153 [info] Fault reset sent
+10:39:41.209 [info] Fault reset sent
+10:39:41.294 [info] Fault cleared: Wireless timeout
+10:39:43.610 [fault] Fault raised: Wireless timeout (error code 8)
+10:39:48.815 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.

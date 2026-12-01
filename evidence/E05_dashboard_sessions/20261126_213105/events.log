@@ -1,0 +1,20 @@
+21:31:05.758 [info] Listening to the crane console on COM12
+21:31:05.761 [warn] Crane: link lost (no frame for 500 ms) - safe hold; motion stays blocked until a zero-speed command
+21:31:05.763 [info] Link connecting: checking ground station on COM9
+21:31:06.391 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+21:31:06.392 [info] Link running
+21:31:06.520 [info] Crane set over USB to channel 77, power LOW
+21:31:06.584 [fault] Fault raised: Wireless timeout (error code 8)
+21:31:14.408 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+21:31:14.423 [crane] Crane applied seq=137,flags=01,trolley=0,hoist=0,magnet=0,segment=0
+21:31:21.984 [info] Fault reset sent
+21:31:22.072 [crane] Crane applied seq=15,flags=03,trolley=0,hoist=0,magnet=0,segment=0
+21:31:22.138 [info] Fault cleared: Wireless timeout
+21:31:22.340 [crane] Crane applied seq=20,flags=01,trolley=0,hoist=0,magnet=0,segment=0
+21:31:22.888 [info] Soft stop released
+21:31:22.973 [crane] Crane applied seq=31,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+21:31:30.486 [info] Fault reset sent
+21:31:30.573 [crane] Crane applied seq=165,flags=02,trolley=0,hoist=0,magnet=0,segment=0
+21:31:30.688 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+21:31:30.857 [crane] Crane applied seq=170,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+21:31:53.867 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

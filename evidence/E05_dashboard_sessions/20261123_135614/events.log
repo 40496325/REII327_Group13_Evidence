@@ -1,0 +1,81 @@
+13:56:14.400 [info] Listening to the crane console on COM12
+13:56:14.404 [info] Link connecting: checking ground station on COM9
+13:56:14.404 [warn] Crane rebooted - setting it to channel 77, power LOW
+13:56:15.032 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+13:56:15.032 [info] Link running
+13:56:15.160 [info] Crane set over USB to channel 77, power LOW
+13:56:15.225 [fault] Fault raised: Wireless timeout (error code 8)
+13:56:15.288 [info] Fault cleared: Wireless timeout
+13:56:24.250 [info] VFD current zero sent - no current may flow (drive off)
+13:56:24.259 [info] Crane current sensor: DRIVE IZERO 0 A = 1.2680 V noise 0.68 mV RMS = 0.020 A (saved; optional: cur_zero_v = 1.2680f in main.c)
+13:57:31.339 [info] VFD current calibration with 0.271 A RMS sent - uses the last 2 s of RMS readings
+13:57:31.351 [info] Crane current sensor: DRIVE ICAL AC 13.34 mV RMS at 0.27 A, zero 1.2679 V, noise 0.68 mV -> 0.04922 V/A (saved; optional: cur_v_per_a = 0.04922f in main.c)
+13:57:42.006 [info] VFD current calibration with 0.290 A RMS sent - uses the last 2 s of RMS readings
+13:57:42.021 [info] Crane current sensor: DRIVE ICAL AC 14.20 mV RMS at 0.29 A, zero 1.2680 V, noise 0.68 mV -> 0.04896 V/A (saved; optional: cur_v_per_a = 0.04896f in main.c)
+13:57:48.918 [info] VFD current calibration with 0.334 A RMS sent - uses the last 2 s of RMS readings
+13:57:48.931 [info] Crane current sensor: DRIVE ICAL AC 16.59 mV RMS at 0.33 A, zero 1.2680 V, noise 0.68 mV -> 0.04966 V/A (saved; optional: cur_v_per_a = 0.04966f in main.c)
+13:57:56.251 [info] VFD current calibration with 0.397 A RMS sent - uses the last 2 s of RMS readings
+13:57:56.264 [info] Crane current sensor: DRIVE ICAL AC 19.60 mV RMS at 0.40 A, zero 1.2678 V, noise 0.68 mV -> 0.04936 V/A (saved; optional: cur_v_per_a = 0.04936f in main.c)
+13:58:02.548 [info] VFD current calibration with 0.452 A RMS sent - uses the last 2 s of RMS readings
+13:58:02.564 [info] Crane current sensor: DRIVE ICAL AC 22.49 mV RMS at 0.45 A, zero 1.2679 V, noise 0.68 mV -> 0.04975 V/A (saved; optional: cur_v_per_a = 0.04975f in main.c)
+13:58:09.446 [info] VFD current calibration with 0.518 A RMS sent - uses the last 2 s of RMS readings
+13:58:09.460 [info] Crane current sensor: DRIVE ICAL AC 25.60 mV RMS at 0.52 A, zero 1.2679 V, noise 0.68 mV -> 0.04941 V/A (saved; optional: cur_v_per_a = 0.04941f in main.c)
+13:58:14.344 [info] VFD current calibration with 0.565 A RMS sent - uses the last 2 s of RMS readings
+13:58:14.357 [info] Crane current sensor: DRIVE ICAL AC 27.99 mV RMS at 0.56 A, zero 1.2679 V, noise 0.68 mV -> 0.04953 V/A (saved; optional: cur_v_per_a = 0.04953f in main.c)
+13:58:22.159 [info] VFD current calibration with 0.630 A RMS sent - uses the last 2 s of RMS readings
+13:58:22.173 [info] Crane current sensor: DRIVE ICAL AC 31.12 mV RMS at 0.63 A, zero 1.2679 V, noise 0.68 mV -> 0.04939 V/A (saved; optional: cur_v_per_a = 0.04939f in main.c)
+13:58:30.675 [info] VFD current calibration with 0.722 A RMS sent - uses the last 2 s of RMS readings
+13:58:30.684 [info] Crane current sensor: DRIVE ICAL AC 35.64 mV RMS at 0.72 A, zero 1.2678 V, noise 0.68 mV -> 0.04937 V/A (saved; optional: cur_v_per_a = 0.04937f in main.c)
+13:59:39.096 [info] VFD current calibration with 0.829 A RMS sent - uses the last 2 s of RMS readings
+13:59:39.110 [info] Crane current sensor: DRIVE ICAL AC 41.05 mV RMS at 0.83 A, zero 1.2678 V, noise 0.68 mV -> 0.04952 V/A (saved; optional: cur_v_per_a = 0.04952f in main.c)
+13:59:45.542 [info] VFD current calibration with 0.868 A RMS sent - uses the last 2 s of RMS readings
+13:59:45.551 [info] Crane current sensor: DRIVE ICAL AC 42.93 mV RMS at 0.87 A, zero 1.2678 V, noise 0.68 mV -> 0.04946 V/A (saved; optional: cur_v_per_a = 0.04946f in main.c)
+13:59:51.101 [info] VFD current calibration with 0.920 A RMS sent - uses the last 2 s of RMS readings
+13:59:51.115 [info] Crane current sensor: DRIVE ICAL AC 45.61 mV RMS at 0.92 A, zero 1.2679 V, noise 0.68 mV -> 0.04957 V/A (saved; optional: cur_v_per_a = 0.04957f in main.c)
+14:00:02.619 [info] VFD current calibration with 0.999 A RMS sent - uses the last 2 s of RMS readings
+14:00:02.631 [info] Crane current sensor: DRIVE ICAL AC 49.44 mV RMS at 1.00 A, zero 1.2679 V, noise 0.68 mV -> 0.04949 V/A (saved; optional: cur_v_per_a = 0.04949f in main.c)
+14:00:10.998 [info] VFD current calibration with 1.044 A RMS sent - uses the last 2 s of RMS readings
+14:00:11.011 [info] Crane current sensor: DRIVE ICAL AC 51.75 mV RMS at 1.04 A, zero 1.2678 V, noise 0.68 mV -> 0.04957 V/A (saved; optional: cur_v_per_a = 0.04957f in main.c)
+14:00:22.033 [info] VFD current calibration with 1.198 A RMS sent - uses the last 2 s of RMS readings
+14:00:22.047 [info] Crane current sensor: DRIVE ICAL AC 59.41 mV RMS at 1.20 A, zero 1.2679 V, noise 0.68 mV -> 0.04959 V/A (saved; optional: cur_v_per_a = 0.04959f in main.c)
+14:00:29.012 [info] VFD current calibration with 1.256 A RMS sent - uses the last 2 s of RMS readings
+14:00:29.026 [info] Crane current sensor: DRIVE ICAL AC 62.26 mV RMS at 1.26 A, zero 1.2679 V, noise 0.68 mV -> 0.04957 V/A (saved; optional: cur_v_per_a = 0.04957f in main.c)
+14:00:33.937 [info] VFD current calibration with 1.310 A RMS sent - uses the last 2 s of RMS readings
+14:00:33.950 [info] Crane current sensor: DRIVE ICAL AC 65.01 mV RMS at 1.31 A, zero 1.2679 V, noise 0.68 mV -> 0.04962 V/A (saved; optional: cur_v_per_a = 0.04962f in main.c)
+14:00:40.844 [info] VFD current calibration with 1.409 A RMS sent - uses the last 2 s of RMS readings
+14:00:40.859 [info] Crane current sensor: DRIVE ICAL AC 69.83 mV RMS at 1.41 A, zero 1.2679 V, noise 0.68 mV -> 0.04956 V/A (saved; optional: cur_v_per_a = 0.04956f in main.c)
+14:01:21.395 [info] VFD current calibration with 1.621 A RMS sent - uses the last 2 s of RMS readings
+14:01:21.464 [info] Crane current sensor: DRIVE ICAL AC 80.57 mV RMS at 1.62 A, zero 1.2680 V, noise 0.68 mV -> 0.04970 V/A (saved; optional: cur_v_per_a = 0.04970f in main.c)
+14:01:28.205 [info] VFD current calibration with 1.724 A RMS sent - uses the last 2 s of RMS readings
+14:01:28.217 [info] Crane current sensor: DRIVE ICAL AC 85.32 mV RMS at 1.72 A, zero 1.2681 V, noise 0.68 mV -> 0.04949 V/A (saved; optional: cur_v_per_a = 0.04949f in main.c)
+14:01:37.962 [info] VFD current calibration with 1.834 A RMS sent - uses the last 2 s of RMS readings
+14:01:37.976 [info] Crane current sensor: DRIVE ICAL AC 90.91 mV RMS at 1.83 A, zero 1.2679 V, noise 0.68 mV -> 0.04957 V/A (saved; optional: cur_v_per_a = 0.04957f in main.c)
+14:01:42.844 [info] VFD current calibration with 1.955 A RMS sent - uses the last 2 s of RMS readings
+14:01:42.859 [info] Crane current sensor: DRIVE ICAL AC 97.05 mV RMS at 1.96 A, zero 1.2681 V, noise 0.68 mV -> 0.04964 V/A (saved; optional: cur_v_per_a = 0.04964f in main.c)
+14:01:48.298 [info] VFD current calibration with 2.036 A RMS sent - uses the last 2 s of RMS readings
+14:01:48.311 [info] Crane current sensor: DRIVE ICAL AC 101.17 mV RMS at 2.04 A, zero 1.2685 V, noise 0.68 mV -> 0.04969 V/A (saved; optional: cur_v_per_a = 0.04969f in main.c)
+14:01:54.033 [info] VFD current calibration with 2.127 A RMS sent - uses the last 2 s of RMS readings
+14:01:54.057 [info] Crane current sensor: DRIVE ICAL AC 105.79 mV RMS at 2.13 A, zero 1.2685 V, noise 0.68 mV -> 0.04974 V/A (saved; optional: cur_v_per_a = 0.04974f in main.c)
+14:02:04.156 [info] VFD current calibration with 2.209 A RMS sent - uses the last 2 s of RMS readings
+14:02:04.163 [info] Crane current sensor: DRIVE ICAL AC 109.51 mV RMS at 2.21 A, zero 1.2685 V, noise 0.68 mV -> 0.04958 V/A (saved; optional: cur_v_per_a = 0.04958f in main.c)
+14:02:11.659 [info] VFD current calibration with 2.306 A RMS sent - uses the last 2 s of RMS readings
+14:02:11.672 [info] Crane current sensor: DRIVE ICAL AC 114.31 mV RMS at 2.31 A, zero 1.2683 V, noise 0.68 mV -> 0.04957 V/A (saved; optional: cur_v_per_a = 0.04957f in main.c)
+14:02:19.200 [info] VFD current calibration with 2.421 A RMS sent - uses the last 2 s of RMS readings
+14:02:19.214 [info] Crane current sensor: DRIVE ICAL AC 120.06 mV RMS at 2.42 A, zero 1.2681 V, noise 0.68 mV -> 0.04959 V/A (saved; optional: cur_v_per_a = 0.04959f in main.c)
+14:02:27.346 [info] VFD current calibration with 2.515 A RMS sent - uses the last 2 s of RMS readings
+14:02:27.361 [info] Crane current sensor: DRIVE ICAL AC 124.90 mV RMS at 2.52 A, zero 1.2679 V, noise 0.68 mV -> 0.04966 V/A (saved; optional: cur_v_per_a = 0.04966f in main.c)
+14:02:35.280 [info] VFD current calibration with 2.614 A RMS sent - uses the last 2 s of RMS readings
+14:02:35.293 [info] Crane current sensor: DRIVE ICAL AC 129.97 mV RMS at 2.61 A, zero 1.2679 V, noise 0.68 mV -> 0.04972 V/A (saved; optional: cur_v_per_a = 0.04972f in main.c)
+14:02:41.582 [info] VFD current calibration with 2.712 A RMS sent - uses the last 2 s of RMS readings
+14:02:41.595 [info] Crane current sensor: DRIVE ICAL AC 134.44 mV RMS at 2.71 A, zero 1.2682 V, noise 0.68 mV -> 0.04957 V/A (saved; optional: cur_v_per_a = 0.04957f in main.c)
+14:02:49.091 [info] VFD current calibration with 2.821 A RMS sent - uses the last 2 s of RMS readings
+14:02:49.105 [info] Crane current sensor: DRIVE ICAL AC 140.02 mV RMS at 2.82 A, zero 1.2677 V, noise 0.68 mV -> 0.04963 V/A (saved; optional: cur_v_per_a = 0.04963f in main.c)
+14:02:53.661 [info] VFD current calibration with 2.933 A RMS sent - uses the last 2 s of RMS readings
+14:02:53.674 [info] Crane current sensor: DRIVE ICAL AC 145.94 mV RMS at 2.93 A, zero 1.2680 V, noise 0.68 mV -> 0.04976 V/A (saved; optional: cur_v_per_a = 0.04976f in main.c)
+14:02:57.168 [fault] Fault raised: VFD overcurrent (error code 1)
+14:02:59.570 [info] VFD current calibration with 3.033 A RMS sent - uses the last 2 s of RMS readings
+14:02:59.584 [info] Crane current sensor: DRIVE ICAL AC 150.61 mV RMS at 3.03 A, zero 1.2685 V, noise 0.68 mV -> 0.04966 V/A (saved; optional: cur_v_per_a = 0.04966f in main.c)
+14:03:05.088 [info] VFD current calibration with 3.125 A RMS sent - uses the last 2 s of RMS readings
+14:03:05.102 [info] Crane current sensor: DRIVE ICAL AC 155.12 mV RMS at 3.12 A, zero 1.2685 V, noise 0.68 mV -> 0.04964 V/A (saved; optional: cur_v_per_a = 0.04964f in main.c)
+14:03:10.407 [info] VFD current calibration with 3.212 A RMS sent - uses the last 2 s of RMS readings
+14:03:10.420 [info] Crane current sensor: DRIVE ICAL AC 159.46 mV RMS at 3.21 A, zero 1.2685 V, noise 0.68 mV -> 0.04965 V/A (saved; optional: cur_v_per_a = 0.04965f in main.c)

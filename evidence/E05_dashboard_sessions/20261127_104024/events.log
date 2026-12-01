@@ -1,0 +1,71 @@
+10:40:24.567 [warn] Crane console COM12 not available (could not open port 'COM12': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)) - continuing without it
+10:40:24.571 [info] Link connecting: checking ground station on COM9
+10:40:25.207 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+10:40:25.207 [info] Link running
+10:40:25.271 [fault] Fault raised: Wireless timeout (error code 8)
+10:40:25.272 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:40:38.262 [info] Fault reset sent
+10:40:38.411 [info] Fault cleared: Wireless timeout
+10:40:38.463 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:40:40.984 [info] Soft stop released
+10:43:10.957 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:44:23.363 [fault] Fault raised: Wireless timeout (error code 8)
+10:48:31.043 [info] Fault reset sent
+10:48:31.166 [info] Fault cleared: Wireless timeout
+10:48:40.369 [info] Soft stop released
+10:48:50.699 [info] Fault reset sent
+10:48:50.894 [fault] Fault raised: Wireless timeout (error code 8)
+10:48:50.948 [info] Fault cleared: Wireless timeout
+10:48:50.975 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:48:55.463 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:49:19.201 [fault] Fault raised: Wireless timeout (error code 8)
+10:49:59.426 [info] Fault reset sent
+10:49:59.528 [info] Fault cleared: Wireless timeout
+10:50:15.600 [info] Fault reset sent
+10:50:15.728 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:50:16.460 [info] Soft stop released
+10:50:20.327 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:50:37.791 [info] Fault reset sent
+10:50:37.927 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:50:38.878 [info] Soft stop released
+10:50:43.272 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:50:58.745 [info] Soft stop released
+10:51:01.389 [info] Fault reset sent
+10:51:01.528 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:51:05.687 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:51:10.056 [info] Fault reset sent
+10:51:11.892 [info] Fault reset sent
+10:51:12.047 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:51:12.797 [info] Soft stop released
+10:51:21.974 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:51:47.331 [info] Fault reset sent
+10:51:47.504 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:51:47.910 [info] Soft stop released
+10:51:52.287 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:52:11.432 [info] Fault reset sent
+10:52:13.622 [info] Fault reset sent
+10:52:13.790 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:52:14.160 [info] Soft stop released
+10:52:16.654 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:52:27.396 [info] Fault reset sent
+10:52:27.537 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:52:27.832 [info] Soft stop released
+10:52:30.087 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:52:39.162 [info] Fault reset sent
+10:52:40.726 [info] Fault reset sent
+10:52:40.847 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:52:41.239 [info] Soft stop released
+10:52:44.746 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:53:02.213 [info] Fault reset sent
+10:53:02.386 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:53:02.777 [info] Soft stop released
+10:53:05.528 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:53:15.931 [info] Fault reset sent
+10:53:16.088 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:53:16.234 [info] Soft stop released
+10:53:18.727 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:54:16.547 [fault] Fault raised: Wireless timeout (error code 8)
+10:55:12.951 [info] Fault reset sent
+10:55:13.064 [info] Fault cleared: Wireless timeout
+10:55:13.355 [info] Soft stop released
+10:55:16.863 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

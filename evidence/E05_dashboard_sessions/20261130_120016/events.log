@@ -1,0 +1,20 @@
+12:00:16.161 [info] Link connecting: checking ground station on COM9
+12:00:16.787 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+12:00:16.787 [info] Link running
+12:00:16.852 [fault] Fault raised: Wireless timeout (error code 8)
+12:00:59.484 [fault] Fault raised: VFD overcurrent (error code 1)
+12:01:16.073 [info] Fault reset sent
+12:01:16.245 [info] Fault cleared: Wireless timeout
+12:01:16.309 [info] Fault cleared: VFD overcurrent
+12:03:14.973 [warn] Link lost: 20 commands in a row without an ACK - check the crane
+12:03:14.973 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+12:03:17.611 [info] Link running: ACKs are coming back
+12:03:17.613 [fault] Fault raised: Wireless timeout (error code 8)
+12:03:17.671 [info] Fault cleared: Wireless timeout
+12:03:23.318 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+12:03:27.190 [warn] Link lost: 20 commands in a row without an ACK - check the crane
+12:03:37.431 [info] Link running: ACKs are coming back
+12:03:37.431 [fault] Fault raised: Wireless timeout (error code 8)
+12:03:37.494 [info] Fault cleared: Wireless timeout
+12:04:12.033 [fault] Fault raised: Wireless timeout (error code 8)
+12:04:12.093 [info] Fault cleared: Wireless timeout

@@ -1,0 +1,96 @@
+10:22:34.355 [warn] Link port_error: cannot open COM9: could not open port 'COM9': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+10:22:42.361 [info] Link connecting: checking ground station on COM9
+10:22:42.961 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+10:22:42.962 [info] Link running
+10:22:43.027 [fault] Fault raised: Wireless timeout (error code 8)
+10:22:43.078 [info] Fault cleared: Wireless timeout
+10:22:47.624 [fault] Fault raised: Wireless timeout (error code 8)
+10:23:53.933 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:23:53.933 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:23:53.998 [info] Link running: ACKs are coming back
+10:25:14.801 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+10:25:17.988 [info] Dashboard page is back - controls re-enabled
+10:27:32.233 [info] Soft stop released
+10:27:34.774 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:27:34.774 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:27:35.006 [info] Link running: ACKs are coming back
+10:27:36.041 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:27:37.283 [info] Link running: ACKs are coming back
+10:27:59.903 [info] Soft stop released
+10:28:02.066 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:28:02.066 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:28:02.210 [info] Link running: ACKs are coming back
+10:28:03.028 [info] Soft stop released
+10:28:11.659 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:28:11.659 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:28:13.272 [info] Link running: ACKs are coming back
+10:28:13.649 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:28:14.184 [info] Link running: ACKs are coming back
+10:28:19.719 [info] Soft stop released
+10:28:20.733 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:28:20.733 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:28:20.851 [info] Link running: ACKs are coming back
+10:28:21.816 [info] Soft stop released
+10:28:25.663 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:28:25.663 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:28:25.944 [info] Link running: ACKs are coming back
+10:28:26.633 [fault] Fault raised: Magnet fault (error code 5)
+10:28:27.692 [info] Soft stop released
+10:28:35.410 [info] Fault cleared: Magnet fault
+10:28:36.490 [fault] Fault raised: Magnet fault (error code 5)
+10:28:44.450 [info] Fault cleared: Magnet fault
+10:28:48.530 [fault] Fault raised: Magnet fault (error code 5)
+10:29:09.409 [info] Fault cleared: Magnet fault
+10:29:28.170 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:29:28.170 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:29:28.290 [info] Link running: ACKs are coming back
+10:29:28.890 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:29:29.210 [info] Link running: ACKs are coming back
+10:29:29.293 [fault] Fault raised: Magnet fault (error code 5)
+10:29:30.101 [info] Soft stop released
+10:29:30.650 [info] Fault cleared: Magnet fault
+10:29:35.410 [fault] Fault raised: Magnet fault (error code 5)
+10:30:25.505 [info] Fault reset sent
+10:30:25.610 [info] Fault cleared: Wireless timeout
+10:30:28.767 [info] Fault reset sent
+10:30:29.411 [info] Fault reset sent
+10:30:29.652 [info] Fault reset sent
+10:30:29.883 [info] Fault reset sent
+10:30:35.442 [info] Fault cleared: Magnet fault
+10:30:39.442 [fault] Fault raised: Magnet fault (error code 5)
+10:30:44.209 [info] Fault cleared: Magnet fault
+10:30:58.442 [fault] Fault raised: Magnet fault (error code 5)
+10:30:59.163 [info] Fault cleared: Magnet fault
+10:31:20.562 [fault] E-STOP pressed on the crane - drive and trolley stopped, soft stop latched here. Twist the E-stop out, press Reset faults, then Release soft stop.
+10:32:53.246 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:32:53.308 [info] Link running: ACKs are coming back
+10:33:06.124 [fault] Fault raised: Wireless timeout (error code 8)
+10:33:06.764 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:33:06.813 [info] Link running: ACKs are coming back
+10:33:07.564 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:33:09.203 [info] Link running: ACKs are coming back
+10:33:10.724 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:33:11.128 [info] Link running: ACKs are coming back
+10:33:21.229 [info] Fault reset sent
+10:33:21.320 [info] Fault cleared: Wireless timeout
+10:33:21.360 [info] E-stop cleared on the crane (Reset accepted) - press Release soft stop to drive again
+10:33:38.400 [fault] Fault raised: Magnet fault (error code 5)
+10:33:39.520 [info] Fault cleared: Magnet fault
+10:33:40.640 [fault] Fault raised: Magnet fault (error code 5)
+10:33:43.852 [info] Fault cleared: Magnet fault
+10:34:16.920 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:34:17.090 [info] Link running: ACKs are coming back
+10:34:31.508 [info] Soft stop released
+10:34:42.110 [fault] Fault raised: Magnet fault (error code 5)
+10:35:16.924 [fault] Fault raised: Wireless timeout (error code 5)
+10:35:24.644 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:35:24.644 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:35:24.692 [info] Link running: ACKs are coming back
+10:35:31.124 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:35:31.164 [info] Link running: ACKs are coming back
+10:35:35.135 [info] Fault cleared: Magnet fault
+10:36:19.027 [fault] Fault raised: Magnet fault (error code 5)
+10:36:21.507 [info] Fault cleared: Magnet fault
+10:36:55.467 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:36:55.627 [info] Link running: ACKs are coming back
+10:37:03.037 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

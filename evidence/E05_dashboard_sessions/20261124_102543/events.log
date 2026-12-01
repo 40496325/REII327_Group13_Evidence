@@ -1,0 +1,25 @@
+10:25:43.372 [info] Listening to the crane console on COM12
+10:25:43.386 [info] Link connecting: checking ground station on COM9
+10:25:44.012 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+10:25:44.016 [info] Link running
+10:25:44.123 [info] Crane set over USB to channel 77, power LOW
+10:25:44.139 [fault] Fault raised: Wireless timeout (error code 8)
+10:25:44.202 [info] Fault cleared: Wireless timeout
+10:25:45.886 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+10:25:47.017 [fault] Fault raised: Wireless timeout (error code 8)
+10:25:55.048 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+10:25:55.080 [info] Dashboard page is back - controls re-enabled
+10:25:58.673 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+10:25:59.759 [info] Dashboard page is back - controls re-enabled
+10:26:01.923 [info] Load cell tare sent to the crane - keep the hook unloaded for about 2 s
+10:26:03.010 [info] Crane load cell: load tare done
+10:27:24.534 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+10:28:06.771 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+10:28:16.971 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+10:28:42.331 [warn] Crane: AIN2 burst read failed (ESP_ERR_TIMEOUT)
+10:30:00.696 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+10:30:37.274 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+10:38:25.000 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+10:39:23.956 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+10:41:33.827 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:42:55.665 [warn] Link port_error: COM9 disconnected: WriteFile failed (PermissionError(13, 'The device does not recognize the command.', None, 22))

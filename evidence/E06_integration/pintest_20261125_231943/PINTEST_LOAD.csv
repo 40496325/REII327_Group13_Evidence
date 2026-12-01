@@ -1,0 +1,3 @@
+time,src,running,valid,saturated,raw,filtered,mv_per_v,kg,load_x10,tare,kg_per_code,calibrated,samples,errors
+2026-11-25T23:25:03.904,ADS1220,1,1,0,18582,18554,0.0173,0.00,0,18527,4.6520e-05,0,3141,0
+2026-11-25T23:25:44.168,ADS1220,1,1,0,18617,18572,0.0173,0.00,0,18527,4.6520e-05,0,3416,0

@@ -1,0 +1,3 @@
+time,state,dir,duty,pwm,in,pos_mm,vel_mm_s,counts,zeroed,limits,rail_limit,enc_fault,enc,estop
+2026-11-25T23:25:03.853,IDLE,-,0.0,5000Hz,COAST,0,0,0,0,WAIT_ZERO,0,0,ok,0
+2026-11-25T23:25:44.103,IDLE,-,0.0,5000Hz,COAST,0,0,0,0,WAIT_ZERO,0,0,ok,0

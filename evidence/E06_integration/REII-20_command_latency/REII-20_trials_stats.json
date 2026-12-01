@@ -1,0 +1,18 @@
+{
+  "file": "REII-20_trials.csv",
+  "title": "Dashboard magnet command to MAG_PWM change",
+  "n": 30,
+  "mean_ms": 13.977,
+  "stdev_ms": 1.358,
+  "min_ms": 12.0,
+  "max_ms": 17.2,
+  "limit_ms": 50.0,
+  "all_below_limit": true,
+  "t": -145.275,
+  "df": 29,
+  "p_one_sided": 2.2845091457221685e-43,
+  "alpha": 0.05,
+  "h0_rejected_mean_below_limit": true,
+  "confidence_pct": 95.0,
+  "enough_trials": true
+}

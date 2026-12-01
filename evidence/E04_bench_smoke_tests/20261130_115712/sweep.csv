@@ -1,0 +1,5 @@
+run_id,profile,pa,n,acked,per_pct,rig_received,ack_lost,never_arrived,rtt_min_ms,rtt_avg_ms,rtt_max_ms,retries_total,retries_max,tlm_valid,result
+20261130_115712,ICD,MIN,200,150,25.0,,,,0.779,1.296,4.772,345,5,150,FAIL
+20261130_115712,ICD,LOW,200,199,0.5,,,,0.778,0.833,3.197,14,5,199,PASS
+20261130_115712,ICD,HIGH,200,199,0.5,,,,0.779,0.838,3.197,16,5,199,PASS
+20261130_115712,ICD,MAX,200,200,0.0,,,,0.779,0.905,3.189,28,3,200,PASS

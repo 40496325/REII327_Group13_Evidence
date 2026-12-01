@@ -1,0 +1,1229 @@
+13:30:03.676 [info] Listening to the crane console on COM12
+13:30:03.679 [info] Link connecting: checking ground station on COM9
+13:30:04.313 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+13:30:04.314 [info] Link running
+13:30:04.442 [info] Crane set over USB to channel 77, power MAX
+13:30:04.506 [fault] Fault raised: Wireless timeout (error code 8)
+13:30:04.506 [crane] Crane applied seq=0,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:04.570 [info] Fault cleared: Wireless timeout
+13:30:06.201 [crane] Crane applied seq=28,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:06.317 [crane] Crane applied seq=30,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:06.428 [crane] Crane applied seq=32,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:06.483 [crane] Crane applied seq=33,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:06.596 [crane] Crane applied seq=35,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:06.713 [crane] Crane applied seq=37,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:06.778 [crane] Crane applied seq=38,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:06.884 [crane] Crane applied seq=40,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:06.987 [crane] Crane applied seq=42,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:07.079 [crane] Crane applied seq=44,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:07.133 [crane] Crane applied seq=45,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:07.262 [crane] Crane applied seq=47,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:07.370 [crane] Crane applied seq=49,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:07.484 [crane] Crane applied seq=51,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:07.548 [crane] Crane applied seq=52,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:07.669 [crane] Crane applied seq=54,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:07.777 [crane] Crane applied seq=56,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:07.891 [crane] Crane applied seq=58,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:07.952 [crane] Crane applied seq=59,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:07.984 [info] Load cell tare sent to the crane - keep the hook unloaded for about 2 s
+13:30:08.083 [crane] Crane applied seq=61,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:08.146 [crane] Crane applied seq=62,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:08.167 [info] Load cell tare sent to the crane - keep the hook unloaded for about 2 s
+13:30:08.267 [crane] Crane applied seq=64,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:08.345 [info] Load cell tare sent to the crane - keep the hook unloaded for about 2 s
+13:30:08.377 [crane] Crane applied seq=66,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:08.493 [crane] Crane applied seq=68,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:08.557 [crane] Crane applied seq=69,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:08.564 [info] Load cell tare sent to the crane - keep the hook unloaded for about 2 s
+13:30:08.686 [crane] Crane applied seq=71,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:08.742 [crane] Crane applied seq=72,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:08.913 [crane] Crane applied seq=75,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:08.968 [crane] Crane applied seq=76,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:09.034 [info] Crane load cell: load tare done
+13:30:09.092 [crane] Crane applied seq=78,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:09.148 [crane] Crane applied seq=79,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:09.268 [crane] Crane applied seq=81,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:09.384 [crane] Crane applied seq=83,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:09.492 [crane] Crane applied seq=85,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:09.550 [crane] Crane applied seq=86,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:09.672 [crane] Crane applied seq=88,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:09.734 [crane] Crane applied seq=89,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:09.924 [crane] Crane applied seq=92,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:09.981 [crane] Crane applied seq=93,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:10.100 [crane] Crane applied seq=95,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:10.165 [crane] Crane applied seq=96,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:10.282 [crane] Crane applied seq=98,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:10.339 [crane] Crane applied seq=99,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:10.400 [info] Crane load cell: load tare done
+13:30:10.456 [crane] Crane applied seq=101,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:10.574 [crane] Crane applied seq=103,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:10.685 [crane] Crane applied seq=105,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:10.750 [crane] Crane applied seq=106,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:10.867 [crane] Crane applied seq=108,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:10.988 [crane] Crane applied seq=110,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:11.099 [crane] Crane applied seq=112,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:11.155 [crane] Crane applied seq=113,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:11.279 [crane] Crane applied seq=115,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:11.399 [crane] Crane applied seq=117,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:11.517 [info] Load cell tare sent to the crane - keep the hook unloaded for about 2 s
+13:30:11.533 [crane] Crane applied seq=119,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:11.589 [crane] Crane applied seq=120,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:11.699 [crane] Crane applied seq=122,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:11.721 [info] Load cell tare sent to the crane - keep the hook unloaded for about 2 s
+13:30:11.827 [crane] Crane applied seq=124,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:11.940 [crane] Crane applied seq=126,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:11.990 [crane] Crane applied seq=127,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:12.068 [crane] Crane applied seq=129,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:12.187 [crane] Crane applied seq=131,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:12.239 [crane] Crane applied seq=132,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:12.348 [crane] Crane applied seq=134,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:12.465 [crane] Crane applied seq=136,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:12.518 [crane] Crane applied seq=137,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:12.707 [crane] Crane applied seq=140,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:12.772 [crane] Crane applied seq=141,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:12.772 [info] Crane load cell: load tare done
+13:30:12.888 [crane] Crane applied seq=143,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:12.944 [crane] Crane applied seq=144,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:13.064 [crane] Crane applied seq=146,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:13.122 [crane] Crane applied seq=147,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:13.305 [crane] Crane applied seq=150,flags=00,trolley=0,hoist=0,magnet=1,segment=0
+13:30:13.356 [crane] Crane applied seq=151,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+13:30:14.797 [warn] Link lost: 20 commands in a row without an ACK - check the crane
+13:30:14.797 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+13:30:17.459 [info] Link running: ACKs are coming back
+13:30:17.460 [fault] Fault raised: Wireless timeout (error code 8)
+13:30:17.524 [info] Fault cleared: Wireless timeout
+13:30:20.338 [info] Soft stop released
+13:30:22.569 [info] Fault reset sent
+13:30:41.272 [fault] Fault raised: Magnet fault (error code 5)
+13:30:41.331 [info] Fault cleared: Magnet fault
+13:30:41.453 [fault] Fault raised: Magnet fault (error code 5)
+13:30:41.526 [info] Fault cleared: Magnet fault
+13:30:41.645 [fault] Fault raised: Magnet fault (error code 5)
+13:30:41.709 [info] Fault cleared: Magnet fault
+13:30:41.829 [fault] Fault raised: Magnet fault (error code 5)
+13:30:41.890 [info] Fault cleared: Magnet fault
+13:30:42.062 [fault] Fault raised: Magnet fault (error code 5)
+13:30:42.124 [info] Fault cleared: Magnet fault
+13:30:42.245 [fault] Fault raised: Magnet fault (error code 5)
+13:30:42.310 [info] Fault cleared: Magnet fault
+13:30:42.686 [fault] Fault raised: Magnet fault (error code 5)
+13:30:42.738 [info] Fault cleared: Magnet fault
+13:30:42.866 [fault] Fault raised: Magnet fault (error code 5)
+13:30:42.921 [info] Fault cleared: Magnet fault
+13:30:43.038 [fault] Fault raised: Magnet fault (error code 5)
+13:30:43.089 [info] Fault cleared: Magnet fault
+13:30:43.205 [fault] Fault raised: Magnet fault (error code 5)
+13:30:43.255 [info] Fault cleared: Magnet fault
+13:30:43.437 [fault] Fault raised: Magnet fault (error code 5)
+13:30:43.488 [info] Fault cleared: Magnet fault
+13:30:43.603 [fault] Fault raised: Magnet fault (error code 5)
+13:30:43.718 [info] Fault cleared: Magnet fault
+13:30:43.835 [fault] Fault raised: Magnet fault (error code 5)
+13:30:43.887 [info] Fault cleared: Magnet fault
+13:30:44.002 [fault] Fault raised: Magnet fault (error code 5)
+13:30:44.120 [info] Fault cleared: Magnet fault
+13:30:44.221 [fault] Fault raised: Magnet fault (error code 5)
+13:30:44.285 [info] Fault cleared: Magnet fault
+13:30:44.436 [fault] Fault raised: Magnet fault (error code 5)
+13:30:44.498 [info] Fault cleared: Magnet fault
+13:30:44.604 [fault] Fault raised: Magnet fault (error code 5)
+13:30:44.719 [info] Fault cleared: Magnet fault
+13:30:44.851 [fault] Fault raised: Magnet fault (error code 5)
+13:30:44.901 [info] Fault cleared: Magnet fault
+13:30:45.004 [fault] Fault raised: Magnet fault (error code 5)
+13:30:45.071 [info] Fault cleared: Magnet fault
+13:30:45.237 [fault] Fault raised: Magnet fault (error code 5)
+13:30:45.301 [info] Fault cleared: Magnet fault
+13:30:45.417 [fault] Fault raised: Magnet fault (error code 5)
+13:30:45.468 [info] Fault cleared: Magnet fault
+13:30:45.637 [fault] Fault raised: Magnet fault (error code 5)
+13:30:45.702 [info] Fault cleared: Magnet fault
+13:30:45.805 [fault] Fault raised: Magnet fault (error code 5)
+13:30:45.868 [info] Fault cleared: Magnet fault
+13:30:46.050 [fault] Fault raised: Magnet fault (error code 5)
+13:30:46.109 [info] Fault cleared: Magnet fault
+13:30:46.219 [fault] Fault raised: Magnet fault (error code 5)
+13:30:46.285 [info] Fault cleared: Magnet fault
+13:30:46.454 [fault] Fault raised: Magnet fault (error code 5)
+13:30:46.518 [info] Fault cleared: Magnet fault
+13:30:46.627 [fault] Fault raised: Magnet fault (error code 5)
+13:30:46.686 [info] Fault cleared: Magnet fault
+13:30:46.802 [fault] Fault raised: Magnet fault (error code 5)
+13:30:46.903 [info] Fault cleared: Magnet fault
+13:30:47.005 [fault] Fault raised: Magnet fault (error code 5)
+13:30:47.067 [info] Fault cleared: Magnet fault
+13:30:47.227 [fault] Fault raised: Magnet fault (error code 5)
+13:30:47.290 [info] Fault cleared: Magnet fault
+13:30:47.633 [fault] Fault raised: Magnet fault (error code 5)
+13:30:47.698 [info] Fault cleared: Magnet fault
+13:30:47.817 [fault] Fault raised: Magnet fault (error code 5)
+13:30:47.933 [info] Fault cleared: Magnet fault
+13:30:48.038 [fault] Fault raised: Magnet fault (error code 5)
+13:30:48.098 [info] Fault cleared: Magnet fault
+13:30:48.214 [fault] Fault raised: Magnet fault (error code 5)
+13:30:48.334 [info] Fault cleared: Magnet fault
+13:30:48.435 [fault] Fault raised: Magnet fault (error code 5)
+13:30:48.500 [info] Fault cleared: Magnet fault
+13:30:48.560 [fault] Fault raised: Magnet fault (error code 5)
+13:31:02.550 [info] Fault cleared: Magnet fault
+13:31:03.536 [fault] Fault raised: Magnet fault (error code 5)
+13:31:04.620 [info] Fault cleared: Magnet fault
+13:31:06.684 [fault] Fault raised: Magnet fault (error code 5)
+13:31:37.788 [fault] Fault raised: VFD overcurrent (error code 1)
+13:31:47.145 [info] Fault reset sent
+13:31:47.365 [info] Fault cleared: VFD overcurrent
+13:32:30.565 [info] Fault cleared: Magnet fault
+13:32:31.661 [fault] Fault raised: Magnet fault (error code 5)
+13:33:31.051 [info] Fault cleared: Magnet fault
+13:33:36.154 [fault] Fault raised: Magnet fault (error code 5)
+13:33:42.264 [info] Fault reset sent
+13:33:43.548 [info] Fault reset sent
+13:33:50.426 [info] Fault cleared: Magnet fault
+13:33:51.491 [fault] Fault raised: Magnet fault (error code 5)
+13:33:52.540 [info] Fault cleared: Magnet fault
+13:33:57.104 [fault] Fault raised: VFD overcurrent (error code 1)
+13:33:57.852 [fault] Fault raised: Magnet fault (error code 1)
+13:34:13.518 [info] Fault reset sent
+13:34:13.718 [info] Fault cleared: VFD overcurrent
+13:34:19.339 [info] Fault cleared: Magnet fault
+13:34:20.416 [fault] Fault raised: Magnet fault (error code 5)
+13:34:33.654 [info] Fault cleared: Magnet fault
+13:34:34.754 [fault] Fault raised: Magnet fault (error code 5)
+13:34:35.802 [info] Fault cleared: Magnet fault
+13:34:36.802 [fault] Fault raised: Magnet fault (error code 5)
+13:34:37.817 [info] Fault cleared: Magnet fault
+13:34:39.931 [fault] Fault raised: Magnet fault (error code 5)
+13:34:43.436 [info] Zero position sent
+13:34:48.292 [info] Fault cleared: Magnet fault
+13:34:51.106 [fault] Fault raised: VFD overcurrent (error code 1)
+13:34:52.371 [fault] Fault raised: Magnet fault (error code 1)
+13:34:55.357 [info] Fault reset sent
+13:34:55.565 [info] Fault cleared: VFD overcurrent
+13:35:52.984 [fault] Fault raised: VFD overcurrent (error code 1)
+13:36:30.187 [info] Fault reset sent
+13:36:30.386 [info] Fault cleared: VFD overcurrent
+13:36:32.483 [info] Fault cleared: Magnet fault
+13:36:35.648 [fault] Fault raised: Magnet fault (error code 5)
+13:37:24.655 [info] Fault cleared: Magnet fault
+13:37:26.770 [fault] Fault raised: Magnet fault (error code 5)
+13:37:27.802 [info] Fault cleared: Magnet fault
+13:37:31.048 [fault] Fault raised: Magnet fault (error code 5)
+13:37:34.352 [info] Zero position sent
+13:37:42.339 [info] Fault cleared: Magnet fault
+13:37:49.521 [fault] Fault raised: Magnet fault (error code 5)
+13:37:50.639 [info] Fault cleared: Magnet fault
+13:37:54.593 [fault] Fault raised: VFD overcurrent (error code 1)
+13:38:16.194 [fault] Fault raised: Magnet fault (error code 1)
+13:38:24.380 [info] Fault cleared: Magnet fault
+13:38:45.825 [warn] Could not write to the crane console: WriteFile failed (PermissionError(13, 'The device does not recognize the command.', None, 22))
+13:38:55.910 [fault] Fault raised: Magnet fault (error code 1)
+13:39:20.466 [info] Fault reset sent
+13:39:20.638 [info] Fault cleared: VFD overcurrent
+13:39:22.412 [info] Fault cleared: Magnet fault
+13:39:22.636 [fault] Fault raised: Magnet fault (error code 5)
+13:39:22.701 [info] Fault cleared: Magnet fault
+13:39:22.817 [fault] Fault raised: Magnet fault (error code 5)
+13:39:22.868 [info] Fault cleared: Magnet fault
+13:39:23.034 [fault] Fault raised: Magnet fault (error code 5)
+13:39:23.101 [info] Fault cleared: Magnet fault
+13:39:23.203 [fault] Fault raised: Magnet fault (error code 5)
+13:39:23.318 [info] Fault cleared: Magnet fault
+13:39:23.433 [fault] Fault raised: Magnet fault (error code 5)
+13:39:23.502 [info] Fault cleared: Magnet fault
+13:39:23.668 [fault] Fault raised: Magnet fault (error code 5)
+13:39:23.732 [info] Fault cleared: Magnet fault
+13:39:23.833 [fault] Fault raised: Magnet fault (error code 5)
+13:39:23.884 [info] Fault cleared: Magnet fault
+13:39:24.001 [fault] Fault raised: Magnet fault (error code 5)
+13:39:24.116 [info] Fault cleared: Magnet fault
+13:39:24.233 [fault] Fault raised: Magnet fault (error code 5)
+13:39:24.284 [info] Fault cleared: Magnet fault
+13:39:24.401 [fault] Fault raised: Magnet fault (error code 5)
+13:39:24.518 [info] Fault cleared: Magnet fault
+13:39:24.633 [fault] Fault raised: Magnet fault (error code 5)
+13:39:24.683 [info] Fault cleared: Magnet fault
+13:39:24.784 [fault] Fault raised: Magnet fault (error code 5)
+13:39:24.917 [info] Fault cleared: Magnet fault
+13:39:25.034 [fault] Fault raised: Magnet fault (error code 5)
+13:39:25.092 [info] Fault cleared: Magnet fault
+13:39:25.214 [fault] Fault raised: Magnet fault (error code 5)
+13:39:25.316 [info] Fault cleared: Magnet fault
+13:39:25.431 [fault] Fault raised: Magnet fault (error code 5)
+13:39:25.484 [info] Fault cleared: Magnet fault
+13:39:25.600 [fault] Fault raised: Magnet fault (error code 5)
+13:39:25.733 [info] Fault cleared: Magnet fault
+13:39:25.848 [fault] Fault raised: Magnet fault (error code 5)
+13:39:25.900 [info] Fault cleared: Magnet fault
+13:39:26.016 [fault] Fault raised: Magnet fault (error code 5)
+13:39:26.066 [info] Fault cleared: Magnet fault
+13:39:26.234 [fault] Fault raised: Magnet fault (error code 5)
+13:39:26.284 [info] Fault cleared: Magnet fault
+13:39:26.399 [fault] Fault raised: Magnet fault (error code 5)
+13:39:26.506 [info] Fault cleared: Magnet fault
+13:39:26.616 [fault] Fault raised: Magnet fault (error code 5)
+13:39:26.680 [info] Fault cleared: Magnet fault
+13:39:26.848 [fault] Fault raised: Magnet fault (error code 5)
+13:39:26.916 [info] Fault cleared: Magnet fault
+13:39:27.047 [fault] Fault raised: Magnet fault (error code 5)
+13:39:27.097 [info] Fault cleared: Magnet fault
+13:39:27.215 [fault] Fault raised: Magnet fault (error code 5)
+13:39:27.332 [info] Fault cleared: Magnet fault
+13:39:27.382 [fault] Fault raised: Magnet fault (error code 5)
+13:39:40.283 [info] Fault cleared: Magnet fault
+13:39:40.454 [fault] Fault raised: Magnet fault (error code 5)
+13:39:40.508 [info] Fault cleared: Magnet fault
+13:39:40.620 [fault] Fault raised: Magnet fault (error code 5)
+13:39:40.677 [info] Fault cleared: Magnet fault
+13:39:40.851 [fault] Fault raised: Magnet fault (error code 5)
+13:39:40.915 [info] Fault cleared: Magnet fault
+13:39:41.020 [fault] Fault raised: Magnet fault (error code 5)
+13:39:41.083 [info] Fault cleared: Magnet fault
+13:39:41.185 [fault] Fault raised: Magnet fault (error code 5)
+13:39:41.304 [info] Fault cleared: Magnet fault
+13:39:41.425 [fault] Fault raised: Magnet fault (error code 5)
+13:39:41.493 [info] Fault cleared: Magnet fault
+13:39:41.669 [fault] Fault raised: Magnet fault (error code 5)
+13:39:41.719 [info] Fault cleared: Magnet fault
+13:39:41.835 [fault] Fault raised: Magnet fault (error code 5)
+13:39:41.886 [info] Fault cleared: Magnet fault
+13:39:42.016 [fault] Fault raised: Magnet fault (error code 5)
+13:39:42.285 [info] Fault cleared: Magnet fault
+13:39:42.398 [fault] Fault raised: Magnet fault (error code 5)
+13:39:42.449 [info] Fault cleared: Magnet fault
+13:39:42.634 [fault] Fault raised: Magnet fault (error code 5)
+13:39:42.686 [info] Fault cleared: Magnet fault
+13:39:42.800 [fault] Fault raised: Magnet fault (error code 5)
+13:39:42.930 [info] Fault cleared: Magnet fault
+13:39:43.035 [fault] Fault raised: Magnet fault (error code 5)
+13:39:43.099 [info] Fault cleared: Magnet fault
+13:39:43.218 [fault] Fault raised: Magnet fault (error code 5)
+13:39:43.285 [info] Fault cleared: Magnet fault
+13:39:43.401 [fault] Fault raised: Magnet fault (error code 5)
+13:39:43.509 [info] Fault cleared: Magnet fault
+13:39:43.622 [fault] Fault raised: Magnet fault (error code 5)
+13:39:43.685 [info] Fault cleared: Magnet fault
+13:39:43.851 [fault] Fault raised: Magnet fault (error code 5)
+13:39:43.915 [info] Fault cleared: Magnet fault
+13:39:44.042 [fault] Fault raised: Magnet fault (error code 5)
+13:39:44.100 [info] Fault cleared: Magnet fault
+13:39:44.216 [fault] Fault raised: Magnet fault (error code 5)
+13:39:44.284 [info] Fault cleared: Magnet fault
+13:39:44.464 [fault] Fault raised: Magnet fault (error code 5)
+13:39:44.516 [info] Fault cleared: Magnet fault
+13:39:44.628 [fault] Fault raised: Magnet fault (error code 5)
+13:39:44.683 [info] Fault cleared: Magnet fault
+13:39:44.854 [fault] Fault raised: Magnet fault (error code 5)
+13:39:44.917 [info] Fault cleared: Magnet fault
+13:39:45.032 [fault] Fault raised: Magnet fault (error code 5)
+13:39:45.082 [info] Fault cleared: Magnet fault
+13:39:45.200 [fault] Fault raised: Magnet fault (error code 5)
+13:39:45.315 [info] Fault cleared: Magnet fault
+13:39:45.416 [fault] Fault raised: Magnet fault (error code 5)
+13:39:45.481 [info] Fault cleared: Magnet fault
+13:39:45.643 [fault] Fault raised: Magnet fault (error code 5)
+13:39:45.699 [info] Fault cleared: Magnet fault
+13:39:45.814 [fault] Fault raised: Magnet fault (error code 5)
+13:39:45.932 [info] Fault cleared: Magnet fault
+13:39:46.047 [fault] Fault raised: Magnet fault (error code 5)
+13:39:46.097 [info] Fault cleared: Magnet fault
+13:39:46.215 [fault] Fault raised: Magnet fault (error code 5)
+13:39:46.547 [info] Fault cleared: Magnet fault
+13:39:46.648 [fault] Fault raised: Magnet fault (error code 5)
+13:39:46.711 [info] Fault cleared: Magnet fault
+13:39:46.814 [fault] Fault raised: Magnet fault (error code 5)
+13:39:46.869 [info] Fault cleared: Magnet fault
+13:39:47.047 [fault] Fault raised: Magnet fault (error code 5)
+13:39:47.098 [info] Fault cleared: Magnet fault
+13:39:47.213 [fault] Fault raised: Magnet fault (error code 5)
+13:39:47.264 [info] Fault cleared: Magnet fault
+13:39:47.449 [fault] Fault raised: Magnet fault (error code 5)
+13:39:47.513 [info] Fault cleared: Magnet fault
+13:39:47.628 [fault] Fault raised: Magnet fault (error code 5)
+13:39:47.678 [info] Fault cleared: Magnet fault
+13:39:47.794 [fault] Fault raised: Magnet fault (error code 5)
+13:39:47.897 [info] Fault cleared: Magnet fault
+13:39:48.005 [fault] Fault raised: Magnet fault (error code 5)
+13:39:48.064 [info] Fault cleared: Magnet fault
+13:39:48.247 [fault] Fault raised: Magnet fault (error code 5)
+13:39:48.312 [info] Fault cleared: Magnet fault
+13:39:48.419 [fault] Fault raised: Magnet fault (error code 5)
+13:39:48.479 [info] Fault cleared: Magnet fault
+13:39:48.644 [fault] Fault raised: Magnet fault (error code 5)
+13:39:48.695 [info] Fault cleared: Magnet fault
+13:39:48.796 [fault] Fault raised: Magnet fault (error code 5)
+13:39:48.863 [info] Fault cleared: Magnet fault
+13:39:49.030 [fault] Fault raised: Magnet fault (error code 5)
+13:39:49.094 [info] Fault cleared: Magnet fault
+13:39:49.196 [fault] Fault raised: Magnet fault (error code 5)
+13:39:49.321 [info] Fault cleared: Magnet fault
+13:39:49.440 [fault] Fault raised: Magnet fault (error code 5)
+13:39:49.494 [info] Fault cleared: Magnet fault
+13:39:49.610 [fault] Fault raised: Magnet fault (error code 5)
+13:39:49.711 [info] Fault cleared: Magnet fault
+13:39:49.829 [fault] Fault raised: Magnet fault (error code 5)
+13:39:49.895 [info] Fault cleared: Magnet fault
+13:39:50.011 [fault] Fault raised: Magnet fault (error code 5)
+13:39:50.132 [info] Fault cleared: Magnet fault
+13:39:50.245 [fault] Fault raised: Magnet fault (error code 5)
+13:39:50.310 [info] Fault cleared: Magnet fault
+13:39:50.412 [fault] Fault raised: Magnet fault (error code 5)
+13:39:50.478 [info] Fault cleared: Magnet fault
+13:39:50.645 [fault] Fault raised: Magnet fault (error code 5)
+13:39:50.710 [info] Fault cleared: Magnet fault
+13:39:50.839 [fault] Fault raised: Magnet fault (error code 5)
+13:39:50.894 [info] Fault cleared: Magnet fault
+13:39:51.061 [fault] Fault raised: Magnet fault (error code 5)
+13:39:51.124 [info] Fault cleared: Magnet fault
+13:39:51.229 [fault] Fault raised: Magnet fault (error code 5)
+13:39:51.294 [info] Fault cleared: Magnet fault
+13:39:51.462 [fault] Fault raised: Magnet fault (error code 5)
+13:39:51.525 [info] Fault cleared: Magnet fault
+13:39:51.627 [fault] Fault raised: Magnet fault (error code 5)
+13:39:51.690 [info] Fault cleared: Magnet fault
+13:39:51.862 [fault] Fault raised: Magnet fault (error code 5)
+13:39:51.926 [info] Fault cleared: Magnet fault
+13:39:52.059 [fault] Fault raised: Magnet fault (error code 5)
+13:39:52.110 [info] Fault cleared: Magnet fault
+13:39:52.226 [fault] Fault raised: Magnet fault (error code 5)
+13:39:52.277 [info] Fault cleared: Magnet fault
+13:39:52.443 [fault] Fault raised: Magnet fault (error code 5)
+13:39:52.510 [info] Fault cleared: Magnet fault
+13:39:52.861 [fault] Fault raised: Magnet fault (error code 5)
+13:39:52.927 [info] Fault cleared: Magnet fault
+13:39:53.043 [fault] Fault raised: Magnet fault (error code 5)
+13:39:53.093 [info] Fault cleared: Magnet fault
+13:39:53.208 [fault] Fault raised: Magnet fault (error code 5)
+13:39:53.259 [info] Fault cleared: Magnet fault
+13:39:53.441 [fault] Fault raised: Magnet fault (error code 5)
+13:39:53.492 [info] Fault cleared: Magnet fault
+13:39:54.058 [fault] Fault raised: Magnet fault (error code 5)
+13:39:54.109 [info] Fault cleared: Magnet fault
+13:39:54.224 [fault] Fault raised: Magnet fault (error code 5)
+13:39:54.275 [info] Fault cleared: Magnet fault
+13:39:54.458 [fault] Fault raised: Magnet fault (error code 5)
+13:39:54.508 [info] Fault cleared: Magnet fault
+13:39:54.624 [fault] Fault raised: Magnet fault (error code 5)
+13:39:54.675 [info] Fault cleared: Magnet fault
+13:39:54.856 [fault] Fault raised: Magnet fault (error code 5)
+13:39:54.919 [info] Fault cleared: Magnet fault
+13:39:55.024 [fault] Fault raised: Magnet fault (error code 5)
+13:39:55.087 [info] Fault cleared: Magnet fault
+13:39:55.191 [fault] Fault raised: Magnet fault (error code 5)
+13:39:55.321 [info] Fault cleared: Magnet fault
+13:39:55.424 [fault] Fault raised: Magnet fault (error code 5)
+13:39:55.489 [info] Fault cleared: Magnet fault
+13:39:55.590 [fault] Fault raised: Magnet fault (error code 5)
+13:39:55.710 [info] Fault cleared: Magnet fault
+13:39:55.835 [fault] Fault raised: Magnet fault (error code 5)
+13:39:55.888 [info] Fault cleared: Magnet fault
+13:39:56.018 [fault] Fault raised: Magnet fault (error code 5)
+13:39:56.123 [info] Fault cleared: Magnet fault
+13:39:56.242 [fault] Fault raised: Magnet fault (error code 5)
+13:39:56.305 [info] Fault cleared: Magnet fault
+13:39:56.430 [fault] Fault raised: Magnet fault (error code 5)
+13:39:56.489 [info] Fault cleared: Magnet fault
+13:39:56.605 [fault] Fault raised: Magnet fault (error code 5)
+13:39:56.707 [info] Fault cleared: Magnet fault
+13:39:56.827 [fault] Fault raised: Magnet fault (error code 5)
+13:39:56.890 [info] Fault cleared: Magnet fault
+13:39:57.073 [fault] Fault raised: Magnet fault (error code 5)
+13:39:57.138 [info] Fault cleared: Magnet fault
+13:39:57.239 [fault] Fault raised: Magnet fault (error code 5)
+13:39:57.290 [info] Fault cleared: Magnet fault
+13:39:57.405 [fault] Fault raised: Magnet fault (error code 5)
+13:39:57.520 [info] Fault cleared: Magnet fault
+13:39:57.622 [fault] Fault raised: Magnet fault (error code 5)
+13:39:57.690 [info] Fault cleared: Magnet fault
+13:39:57.871 [fault] Fault raised: Magnet fault (error code 5)
+13:39:57.936 [info] Fault cleared: Magnet fault
+13:39:58.070 [fault] Fault raised: Magnet fault (error code 5)
+13:39:58.120 [info] Fault cleared: Magnet fault
+13:39:58.254 [fault] Fault raised: Magnet fault (error code 5)
+13:39:58.305 [info] Fault cleared: Magnet fault
+13:39:58.421 [fault] Fault raised: Magnet fault (error code 5)
+13:39:58.472 [info] Fault cleared: Magnet fault
+13:39:58.637 [fault] Fault raised: Magnet fault (error code 5)
+13:39:58.705 [info] Fault cleared: Magnet fault
+13:39:58.821 [fault] Fault raised: Magnet fault (error code 5)
+13:39:58.886 [info] Fault cleared: Magnet fault
+13:39:59.061 [fault] Fault raised: Magnet fault (error code 5)
+13:39:59.120 [info] Fault cleared: Magnet fault
+13:39:59.236 [fault] Fault raised: Magnet fault (error code 5)
+13:39:59.287 [info] Fault cleared: Magnet fault
+13:39:59.467 [fault] Fault raised: Magnet fault (error code 5)
+13:39:59.520 [info] Fault cleared: Magnet fault
+13:39:59.637 [fault] Fault raised: Magnet fault (error code 5)
+13:39:59.702 [info] Fault cleared: Magnet fault
+13:39:59.820 [fault] Fault raised: Magnet fault (error code 5)
+13:40:00.358 [info] Fault cleared: Magnet fault
+13:40:00.652 [fault] Fault raised: Magnet fault (error code 5)
+13:40:00.711 [info] Fault cleared: Magnet fault
+13:40:00.836 [fault] Fault raised: Magnet fault (error code 5)
+13:40:00.886 [info] Fault cleared: Magnet fault
+13:40:01.018 [fault] Fault raised: Magnet fault (error code 5)
+13:40:01.133 [info] Fault cleared: Magnet fault
+13:40:01.253 [fault] Fault raised: Magnet fault (error code 5)
+13:40:01.303 [info] Fault cleared: Magnet fault
+13:40:01.433 [fault] Fault raised: Magnet fault (error code 5)
+13:40:01.484 [info] Fault cleared: Magnet fault
+13:40:01.609 [fault] Fault raised: Magnet fault (error code 5)
+13:40:01.719 [info] Fault cleared: Magnet fault
+13:40:01.834 [fault] Fault raised: Magnet fault (error code 5)
+13:40:01.894 [info] Fault cleared: Magnet fault
+13:40:02.010 [fault] Fault raised: Magnet fault (error code 5)
+13:40:02.133 [info] Fault cleared: Magnet fault
+13:40:02.235 [fault] Fault raised: Magnet fault (error code 5)
+13:40:02.296 [info] Fault cleared: Magnet fault
+13:40:02.401 [fault] Fault raised: Magnet fault (error code 5)
+13:40:02.467 [info] Fault cleared: Magnet fault
+13:40:02.651 [fault] Fault raised: Magnet fault (error code 5)
+13:40:03.546 [info] Fault cleared: Magnet fault
+13:40:04.015 [fault] Fault raised: Magnet fault (error code 5)
+13:40:04.123 [info] Fault cleared: Magnet fault
+13:40:04.245 [fault] Fault raised: Magnet fault (error code 5)
+13:40:04.299 [info] Fault cleared: Magnet fault
+13:40:04.415 [fault] Fault raised: Magnet fault (error code 5)
+13:40:04.544 [info] Fault cleared: Magnet fault
+13:40:04.650 [fault] Fault raised: Magnet fault (error code 5)
+13:40:04.715 [info] Fault cleared: Magnet fault
+13:40:04.827 [fault] Fault raised: Magnet fault (error code 5)
+13:40:04.882 [info] Fault cleared: Magnet fault
+13:40:05.064 [fault] Fault raised: Magnet fault (error code 5)
+13:40:05.116 [info] Fault cleared: Magnet fault
+13:40:05.230 [fault] Fault raised: Magnet fault (error code 5)
+13:40:05.299 [info] Fault cleared: Magnet fault
+13:40:05.499 [fault] Fault raised: Magnet fault (error code 5)
+13:40:05.562 [info] Fault cleared: Magnet fault
+13:40:05.680 [fault] Fault raised: Magnet fault (error code 5)
+13:40:05.732 [info] Fault cleared: Magnet fault
+13:40:05.862 [fault] Fault raised: Magnet fault (error code 5)
+13:40:05.913 [info] Fault cleared: Magnet fault
+13:40:06.031 [fault] Fault raised: Magnet fault (error code 5)
+13:40:06.084 [info] Fault cleared: Magnet fault
+13:40:06.196 [fault] Fault raised: Magnet fault (error code 5)
+13:40:06.298 [info] Fault cleared: Magnet fault
+13:40:06.415 [fault] Fault raised: Magnet fault (error code 5)
+13:40:06.532 [info] Fault cleared: Magnet fault
+13:40:06.657 [fault] Fault raised: Magnet fault (error code 5)
+13:40:06.715 [info] Fault cleared: Magnet fault
+13:40:06.831 [fault] Fault raised: Magnet fault (error code 5)
+13:40:06.896 [info] Fault cleared: Magnet fault
+13:40:07.058 [fault] Fault raised: Magnet fault (error code 5)
+13:40:07.112 [info] Fault cleared: Magnet fault
+13:40:07.231 [fault] Fault raised: Magnet fault (error code 5)
+13:40:07.296 [info] Fault cleared: Magnet fault
+13:40:07.413 [fault] Fault raised: Magnet fault (error code 5)
+13:40:07.464 [info] Fault cleared: Magnet fault
+13:40:07.663 [fault] Fault raised: Magnet fault (error code 5)
+13:40:07.730 [info] Fault cleared: Magnet fault
+13:40:07.847 [fault] Fault raised: Magnet fault (error code 5)
+13:40:07.909 [info] Fault cleared: Magnet fault
+13:40:08.013 [fault] Fault raised: Magnet fault (error code 5)
+13:40:08.079 [info] Fault cleared: Magnet fault
+13:40:08.262 [fault] Fault raised: Magnet fault (error code 5)
+13:40:08.313 [info] Fault cleared: Magnet fault
+13:40:08.441 [fault] Fault raised: Magnet fault (error code 5)
+13:40:08.502 [info] Fault cleared: Magnet fault
+13:40:08.862 [fault] Fault raised: Magnet fault (error code 5)
+13:40:08.912 [info] Fault cleared: Magnet fault
+13:40:09.027 [fault] Fault raised: Magnet fault (error code 5)
+13:40:09.079 [info] Fault cleared: Magnet fault
+13:40:09.244 [fault] Fault raised: Magnet fault (error code 5)
+13:40:09.295 [info] Fault cleared: Magnet fault
+13:40:10.228 [fault] Fault raised: Magnet fault (error code 5)
+13:40:10.279 [info] Fault cleared: Magnet fault
+13:40:10.394 [fault] Fault raised: Magnet fault (error code 5)
+13:40:10.509 [info] Fault cleared: Magnet fault
+13:40:10.636 [fault] Fault raised: Magnet fault (error code 5)
+13:40:10.694 [info] Fault cleared: Magnet fault
+13:40:10.861 [fault] Fault raised: Magnet fault (error code 5)
+13:40:10.918 [info] Fault cleared: Magnet fault
+13:40:11.027 [fault] Fault raised: Magnet fault (error code 5)
+13:40:11.094 [info] Fault cleared: Magnet fault
+13:40:11.210 [fault] Fault raised: Magnet fault (error code 5)
+13:40:11.323 [info] Fault cleared: Magnet fault
+13:40:11.427 [fault] Fault raised: Magnet fault (error code 5)
+13:40:11.494 [info] Fault cleared: Magnet fault
+13:40:11.660 [fault] Fault raised: Magnet fault (error code 5)
+13:40:11.725 [info] Fault cleared: Magnet fault
+13:40:11.852 [fault] Fault raised: Magnet fault (error code 5)
+13:40:11.909 [info] Fault cleared: Magnet fault
+13:40:12.025 [fault] Fault raised: Magnet fault (error code 5)
+13:40:12.309 [info] Fault cleared: Magnet fault
+13:40:12.425 [fault] Fault raised: Magnet fault (error code 5)
+13:40:12.476 [info] Fault cleared: Magnet fault
+13:40:12.646 [fault] Fault raised: Magnet fault (error code 5)
+13:40:12.709 [info] Fault cleared: Magnet fault
+13:40:12.826 [fault] Fault raised: Magnet fault (error code 5)
+13:40:12.891 [info] Fault cleared: Magnet fault
+13:40:13.066 [fault] Fault raised: Magnet fault (error code 5)
+13:40:13.124 [info] Fault cleared: Magnet fault
+13:40:13.240 [fault] Fault raised: Magnet fault (error code 5)
+13:40:13.291 [info] Fault cleared: Magnet fault
+13:40:13.392 [fault] Fault raised: Magnet fault (error code 5)
+13:40:13.857 [info] Fault cleared: Magnet fault
+13:40:14.037 [fault] Fault raised: Magnet fault (error code 5)
+13:40:14.088 [info] Fault cleared: Magnet fault
+13:40:14.206 [fault] Fault raised: Magnet fault (error code 5)
+13:40:14.257 [info] Fault cleared: Magnet fault
+13:40:14.424 [fault] Fault raised: Magnet fault (error code 5)
+13:40:14.478 [info] Fault cleared: Magnet fault
+13:40:14.657 [fault] Fault raised: Magnet fault (error code 5)
+13:40:14.707 [info] Fault cleared: Magnet fault
+13:40:14.823 [fault] Fault raised: Magnet fault (error code 5)
+13:40:14.874 [info] Fault cleared: Magnet fault
+13:40:15.055 [fault] Fault raised: Magnet fault (error code 5)
+13:40:15.107 [info] Fault cleared: Magnet fault
+13:40:15.241 [fault] Fault raised: Magnet fault (error code 5)
+13:40:15.292 [info] Fault cleared: Magnet fault
+13:40:15.408 [fault] Fault raised: Magnet fault (error code 5)
+13:40:15.538 [info] Fault cleared: Magnet fault
+13:40:15.657 [fault] Fault raised: Magnet fault (error code 5)
+13:40:15.714 [info] Fault cleared: Magnet fault
+13:40:15.830 [fault] Fault raised: Magnet fault (error code 5)
+13:40:15.888 [info] Fault cleared: Magnet fault
+13:40:16.072 [fault] Fault raised: Magnet fault (error code 5)
+13:40:16.123 [info] Fault cleared: Magnet fault
+13:40:16.373 [fault] Fault raised: Magnet fault (error code 5)
+13:40:16.473 [info] Fault cleared: Magnet fault
+13:40:16.654 [fault] Fault raised: Magnet fault (error code 5)
+13:40:16.705 [info] Fault cleared: Magnet fault
+13:40:16.831 [fault] Fault raised: Magnet fault (error code 5)
+13:40:16.888 [info] Fault cleared: Magnet fault
+13:40:17.005 [fault] Fault raised: Magnet fault (error code 5)
+13:40:17.135 [info] Fault cleared: Magnet fault
+13:40:17.238 [fault] Fault raised: Magnet fault (error code 5)
+13:40:17.293 [info] Fault cleared: Magnet fault
+13:40:17.412 [fault] Fault raised: Magnet fault (error code 5)
+13:40:17.472 [info] Fault cleared: Magnet fault
+13:40:17.654 [fault] Fault raised: Magnet fault (error code 5)
+13:40:17.850 [info] Fault cleared: Magnet fault
+13:40:18.020 [fault] Fault raised: Magnet fault (error code 5)
+13:40:18.070 [info] Fault cleared: Magnet fault
+13:40:18.244 [fault] Fault raised: Magnet fault (error code 5)
+13:40:18.304 [info] Fault cleared: Magnet fault
+13:40:18.405 [fault] Fault raised: Magnet fault (error code 5)
+13:40:18.467 [info] Fault cleared: Magnet fault
+13:40:18.620 [fault] Fault raised: Magnet fault (error code 5)
+13:40:18.685 [info] Fault cleared: Magnet fault
+13:40:18.869 [fault] Fault raised: Magnet fault (error code 5)
+13:40:19.155 [info] Fault cleared: Magnet fault
+13:40:19.469 [fault] Fault raised: Magnet fault (error code 5)
+13:40:19.520 [info] Fault cleared: Magnet fault
+13:40:19.634 [fault] Fault raised: Magnet fault (error code 5)
+13:40:19.685 [info] Fault cleared: Magnet fault
+13:40:19.866 [fault] Fault raised: Magnet fault (error code 5)
+13:40:19.918 [info] Fault cleared: Magnet fault
+13:40:20.036 [fault] Fault raised: Magnet fault (error code 5)
+13:40:20.086 [info] Fault cleared: Magnet fault
+13:40:20.219 [fault] Fault raised: Magnet fault (error code 5)
+13:40:20.336 [info] Fault cleared: Magnet fault
+13:40:20.386 [fault] Fault raised: Magnet fault (error code 5)
+13:40:20.517 [info] Fault cleared: Magnet fault
+13:40:20.636 [fault] Fault raised: Magnet fault (error code 5)
+13:40:20.699 [info] Fault cleared: Magnet fault
+13:40:20.801 [fault] Fault raised: Magnet fault (error code 5)
+13:40:20.866 [info] Fault cleared: Magnet fault
+13:40:21.051 [fault] Fault raised: Magnet fault (error code 5)
+13:40:21.102 [info] Fault cleared: Magnet fault
+13:40:21.217 [fault] Fault raised: Magnet fault (error code 5)
+13:40:21.268 [info] Fault cleared: Magnet fault
+13:40:21.437 [fault] Fault raised: Magnet fault (error code 5)
+13:40:21.500 [info] Fault cleared: Magnet fault
+13:40:21.601 [fault] Fault raised: Magnet fault (error code 5)
+13:40:22.533 [info] Fault cleared: Magnet fault
+13:40:22.584 [fault] Fault raised: Magnet fault (error code 5)
+13:40:22.649 [info] Fault cleared: Magnet fault
+13:40:22.817 [fault] Fault raised: Magnet fault (error code 5)
+13:40:22.885 [info] Fault cleared: Magnet fault
+13:40:23.049 [fault] Fault raised: Magnet fault (error code 5)
+13:40:23.166 [info] Fault cleared: Magnet fault
+13:40:23.269 [info] Fault reset sent
+13:40:23.398 [fault] Fault raised: Magnet fault (error code 5)
+13:40:23.500 [info] Fault cleared: Magnet fault
+13:40:23.622 [fault] Fault raised: Magnet fault (error code 5)
+13:40:23.748 [info] Fault cleared: Magnet fault
+13:40:23.849 [fault] Fault raised: Magnet fault (error code 5)
+13:40:23.910 [info] Fault cleared: Magnet fault
+13:40:24.016 [fault] Fault raised: Magnet fault (error code 5)
+13:40:24.081 [info] Fault cleared: Magnet fault
+13:40:24.235 [fault] Fault raised: Magnet fault (error code 5)
+13:40:24.298 [info] Fault cleared: Magnet fault
+13:40:24.464 [fault] Fault raised: Magnet fault (error code 5)
+13:40:24.515 [info] Fault cleared: Magnet fault
+13:40:24.582 [fault] Fault raised: Magnet fault (error code 5)
+13:40:24.697 [info] Fault cleared: Magnet fault
+13:40:24.813 [fault] Fault raised: Magnet fault (error code 5)
+13:40:24.928 [info] Fault cleared: Magnet fault
+13:40:25.042 [fault] Fault raised: Magnet fault (error code 5)
+13:40:25.095 [info] Fault cleared: Magnet fault
+13:40:25.281 [fault] Fault raised: Magnet fault (error code 5)
+13:40:25.331 [info] Fault cleared: Magnet fault
+13:40:25.453 [fault] Fault raised: Magnet fault (error code 5)
+13:40:25.514 [info] Fault cleared: Magnet fault
+13:40:25.629 [fault] Fault raised: Magnet fault (error code 5)
+13:40:25.698 [info] Fault cleared: Magnet fault
+13:40:25.879 [fault] Fault raised: Magnet fault (error code 5)
+13:40:25.929 [info] Fault cleared: Magnet fault
+13:40:26.040 [fault] Fault raised: Magnet fault (error code 5)
+13:40:26.097 [info] Fault cleared: Magnet fault
+13:40:26.213 [fault] Fault raised: Magnet fault (error code 5)
+13:40:26.330 [info] Fault cleared: Magnet fault
+13:40:26.445 [fault] Fault raised: Magnet fault (error code 5)
+13:40:26.511 [info] Fault cleared: Magnet fault
+13:40:26.630 [fault] Fault raised: Magnet fault (error code 5)
+13:40:26.681 [info] Fault cleared: Magnet fault
+13:40:26.796 [fault] Fault raised: Magnet fault (error code 5)
+13:40:26.913 [info] Fault cleared: Magnet fault
+13:40:27.029 [fault] Fault raised: Magnet fault (error code 5)
+13:40:27.080 [info] Fault cleared: Magnet fault
+13:40:27.213 [fault] Fault raised: Magnet fault (error code 5)
+13:40:27.328 [info] Fault cleared: Magnet fault
+13:40:27.430 [fault] Fault raised: Magnet fault (error code 5)
+13:40:27.495 [info] Fault cleared: Magnet fault
+13:40:27.662 [fault] Fault raised: Magnet fault (error code 5)
+13:40:27.729 [info] Fault cleared: Magnet fault
+13:40:27.845 [fault] Fault raised: Magnet fault (error code 5)
+13:40:27.896 [info] Fault cleared: Magnet fault
+13:40:28.246 [fault] Fault raised: Magnet fault (error code 5)
+13:40:28.310 [info] Fault cleared: Magnet fault
+13:40:28.427 [fault] Fault raised: Magnet fault (error code 5)
+13:40:28.495 [info] Fault cleared: Magnet fault
+13:40:28.677 [fault] Fault raised: Magnet fault (error code 5)
+13:40:28.727 [info] Fault cleared: Magnet fault
+13:40:28.827 [fault] Fault raised: Magnet fault (error code 5)
+13:40:28.878 [info] Fault cleared: Magnet fault
+13:40:29.062 [fault] Fault raised: Magnet fault (error code 5)
+13:40:29.127 [info] Fault cleared: Magnet fault
+13:40:29.245 [fault] Fault raised: Magnet fault (error code 5)
+13:40:29.311 [info] Fault cleared: Magnet fault
+13:40:29.427 [fault] Fault raised: Magnet fault (error code 5)
+13:40:29.491 [info] Fault cleared: Magnet fault
+13:40:29.661 [fault] Fault raised: Magnet fault (error code 5)
+13:40:29.714 [info] Fault cleared: Magnet fault
+13:40:29.828 [fault] Fault raised: Magnet fault (error code 5)
+13:40:29.892 [info] Fault cleared: Magnet fault
+13:40:29.994 [fault] Fault raised: Magnet fault (error code 5)
+13:40:30.117 [info] Fault cleared: Magnet fault
+13:40:30.227 [fault] Fault raised: Magnet fault (error code 5)
+13:40:30.292 [info] Fault cleared: Magnet fault
+13:40:30.461 [fault] Fault raised: Magnet fault (error code 5)
+13:40:30.524 [info] Fault cleared: Magnet fault
+13:40:30.627 [fault] Fault raised: Magnet fault (error code 5)
+13:40:30.677 [info] Fault cleared: Magnet fault
+13:40:30.843 [fault] Fault raised: Magnet fault (error code 5)
+13:40:30.908 [info] Fault cleared: Magnet fault
+13:40:31.033 [fault] Fault raised: Magnet fault (error code 5)
+13:40:31.092 [info] Fault cleared: Magnet fault
+13:40:31.209 [fault] Fault raised: Magnet fault (error code 5)
+13:40:31.327 [info] Fault cleared: Magnet fault
+13:40:31.458 [fault] Fault raised: Magnet fault (error code 5)
+13:40:31.522 [info] Fault cleared: Magnet fault
+13:40:31.626 [fault] Fault raised: Magnet fault (error code 5)
+13:40:31.676 [info] Fault cleared: Magnet fault
+13:40:31.791 [fault] Fault raised: Magnet fault (error code 5)
+13:40:31.893 [info] Fault cleared: Magnet fault
+13:40:32.009 [fault] Fault raised: Magnet fault (error code 5)
+13:40:32.123 [info] Fault cleared: Magnet fault
+13:40:32.244 [fault] Fault raised: Magnet fault (error code 5)
+13:40:32.308 [info] Fault cleared: Magnet fault
+13:40:32.424 [fault] Fault raised: Magnet fault (error code 5)
+13:40:32.492 [info] Fault cleared: Magnet fault
+13:40:32.658 [fault] Fault raised: Magnet fault (error code 5)
+13:40:32.725 [info] Fault cleared: Magnet fault
+13:40:32.838 [fault] Fault raised: Magnet fault (error code 5)
+13:40:32.890 [info] Fault cleared: Magnet fault
+13:40:33.007 [fault] Fault raised: Magnet fault (error code 5)
+13:40:33.124 [info] Fault cleared: Magnet fault
+13:40:33.240 [fault] Fault raised: Magnet fault (error code 5)
+13:40:33.309 [info] Fault cleared: Magnet fault
+13:40:33.425 [fault] Fault raised: Magnet fault (error code 5)
+13:40:33.490 [info] Fault cleared: Magnet fault
+13:40:33.673 [fault] Fault raised: Magnet fault (error code 5)
+13:40:33.724 [info] Fault cleared: Magnet fault
+13:40:33.840 [fault] Fault raised: Magnet fault (error code 5)
+13:40:33.907 [info] Fault cleared: Magnet fault
+13:40:34.008 [fault] Fault raised: Magnet fault (error code 5)
+13:40:34.059 [info] Fault cleared: Magnet fault
+13:40:34.240 [fault] Fault raised: Magnet fault (error code 5)
+13:40:34.295 [info] Fault cleared: Magnet fault
+13:40:34.406 [fault] Fault raised: Magnet fault (error code 5)
+13:40:34.524 [info] Fault cleared: Magnet fault
+13:40:34.639 [fault] Fault raised: Magnet fault (error code 5)
+13:40:34.704 [info] Fault cleared: Magnet fault
+13:40:34.805 [fault] Fault raised: Magnet fault (error code 5)
+13:40:34.856 [info] Fault cleared: Magnet fault
+13:40:35.023 [fault] Fault raised: Magnet fault (error code 5)
+13:40:35.074 [info] Fault cleared: Magnet fault
+13:40:35.255 [fault] Fault raised: Magnet fault (error code 5)
+13:40:35.367 [info] Fault cleared: Magnet fault
+13:40:35.654 [fault] Fault raised: Magnet fault (error code 5)
+13:40:35.714 [info] Fault cleared: Magnet fault
+13:40:35.820 [fault] Fault raised: Magnet fault (error code 5)
+13:40:35.885 [info] Fault cleared: Magnet fault
+13:40:36.056 [fault] Fault raised: Magnet fault (error code 5)
+13:40:36.121 [info] Fault cleared: Magnet fault
+13:40:36.237 [fault] Fault raised: Magnet fault (error code 5)
+13:40:36.287 [info] Fault cleared: Magnet fault
+13:40:36.405 [fault] Fault raised: Magnet fault (error code 5)
+13:40:36.522 [info] Fault cleared: Magnet fault
+13:40:36.637 [fault] Fault raised: Magnet fault (error code 5)
+13:40:36.688 [info] Fault cleared: Magnet fault
+13:40:36.820 [fault] Fault raised: Magnet fault (error code 5)
+13:40:36.921 [info] Fault cleared: Magnet fault
+13:40:37.051 [fault] Fault raised: Magnet fault (error code 5)
+13:40:37.104 [info] Fault cleared: Magnet fault
+13:40:37.221 [fault] Fault raised: Magnet fault (error code 5)
+13:40:37.286 [info] Fault cleared: Magnet fault
+13:40:37.438 [fault] Fault raised: Magnet fault (error code 5)
+13:40:37.502 [info] Fault cleared: Magnet fault
+13:40:37.604 [fault] Fault raised: Magnet fault (error code 5)
+13:40:37.670 [info] Fault cleared: Magnet fault
+13:40:37.838 [fault] Fault raised: Magnet fault (error code 5)
+13:40:37.901 [info] Fault cleared: Magnet fault
+13:40:38.012 [fault] Fault raised: Magnet fault (error code 5)
+13:40:38.071 [info] Fault cleared: Magnet fault
+13:40:38.237 [fault] Fault raised: Magnet fault (error code 5)
+13:40:38.302 [info] Fault cleared: Magnet fault
+13:40:38.416 [fault] Fault raised: Magnet fault (error code 5)
+13:40:38.469 [info] Fault cleared: Magnet fault
+13:40:38.651 [fault] Fault raised: Magnet fault (error code 5)
+13:40:38.702 [info] Fault cleared: Magnet fault
+13:40:38.817 [fault] Fault raised: Magnet fault (error code 5)
+13:40:38.869 [info] Fault cleared: Magnet fault
+13:40:39.052 [fault] Fault raised: Magnet fault (error code 5)
+13:40:39.118 [info] Fault cleared: Magnet fault
+13:40:39.232 [fault] Fault raised: Magnet fault (error code 5)
+13:40:39.285 [info] Fault cleared: Magnet fault
+13:40:40.201 [fault] Fault raised: Magnet fault (error code 5)
+13:40:40.264 [info] Fault cleared: Magnet fault
+13:40:40.432 [fault] Fault raised: Magnet fault (error code 5)
+13:40:40.485 [info] Fault cleared: Magnet fault
+13:40:40.665 [fault] Fault raised: Magnet fault (error code 5)
+13:40:40.773 [info] Fault cleared: Magnet fault
+13:40:41.051 [fault] Fault raised: Magnet fault (error code 5)
+13:40:41.118 [info] Fault cleared: Magnet fault
+13:40:41.234 [fault] Fault raised: Magnet fault (error code 5)
+13:40:41.297 [info] Fault cleared: Magnet fault
+13:40:41.399 [fault] Fault raised: Magnet fault (error code 5)
+13:40:41.500 [info] Fault cleared: Magnet fault
+13:40:41.624 [fault] Fault raised: Magnet fault (error code 5)
+13:40:41.686 [info] Fault cleared: Magnet fault
+13:40:41.862 [fault] Fault raised: Magnet fault (error code 5)
+13:40:41.916 [info] Fault cleared: Magnet fault
+13:40:42.033 [fault] Fault raised: Magnet fault (error code 5)
+13:40:42.365 [info] Fault cleared: Magnet fault
+13:40:42.615 [fault] Fault raised: Magnet fault (error code 5)
+13:40:42.665 [info] Fault cleared: Magnet fault
+13:40:42.831 [fault] Fault raised: Magnet fault (error code 5)
+13:40:42.881 [info] Fault cleared: Magnet fault
+13:40:43.066 [fault] Fault raised: Magnet fault (error code 5)
+13:40:43.117 [info] Fault cleared: Magnet fault
+13:40:43.231 [fault] Fault raised: Magnet fault (error code 5)
+13:40:43.282 [info] Fault cleared: Magnet fault
+13:40:43.399 [fault] Fault raised: Magnet fault (error code 5)
+13:40:43.515 [info] Fault cleared: Magnet fault
+13:40:43.632 [fault] Fault raised: Magnet fault (error code 5)
+13:40:43.697 [info] Fault cleared: Magnet fault
+13:40:43.798 [fault] Fault raised: Magnet fault (error code 5)
+13:40:43.930 [info] Fault cleared: Magnet fault
+13:40:44.034 [fault] Fault raised: Magnet fault (error code 5)
+13:40:44.098 [info] Fault cleared: Magnet fault
+13:40:44.217 [fault] Fault raised: Magnet fault (error code 5)
+13:40:44.331 [info] Fault cleared: Magnet fault
+13:40:44.448 [fault] Fault raised: Magnet fault (error code 5)
+13:40:44.498 [info] Fault cleared: Magnet fault
+13:40:44.629 [fault] Fault raised: Magnet fault (error code 5)
+13:40:44.743 [info] Fault cleared: Magnet fault
+13:40:44.796 [fault] Fault raised: Magnet fault (error code 5)
+13:40:44.910 [info] Fault cleared: Magnet fault
+13:40:45.015 [fault] Fault raised: Magnet fault (error code 5)
+13:40:45.081 [info] Fault cleared: Magnet fault
+13:40:45.236 [fault] Fault raised: Magnet fault (error code 5)
+13:40:45.297 [info] Fault cleared: Magnet fault
+13:40:45.411 [fault] Fault raised: Magnet fault (error code 5)
+13:40:45.513 [info] Fault cleared: Magnet fault
+13:40:45.641 [fault] Fault raised: Magnet fault (error code 5)
+13:40:45.697 [info] Fault cleared: Magnet fault
+13:40:45.812 [fault] Fault raised: Magnet fault (error code 5)
+13:40:45.939 [info] Fault cleared: Magnet fault
+13:40:46.046 [fault] Fault raised: Magnet fault (error code 5)
+13:40:46.097 [info] Fault cleared: Magnet fault
+13:40:46.212 [fault] Fault raised: Magnet fault (error code 5)
+13:40:46.444 [info] Fault cleared: Magnet fault
+13:40:46.597 [fault] Fault raised: Magnet fault (error code 5)
+13:40:46.712 [info] Fault cleared: Magnet fault
+13:40:46.829 [fault] Fault raised: Magnet fault (error code 5)
+13:40:46.879 [info] Fault cleared: Magnet fault
+13:40:47.059 [fault] Fault raised: Magnet fault (error code 5)
+13:40:47.112 [info] Fault cleared: Magnet fault
+13:40:47.227 [fault] Fault raised: Magnet fault (error code 5)
+13:40:47.281 [info] Fault cleared: Magnet fault
+13:40:47.462 [fault] Fault raised: Magnet fault (error code 5)
+13:40:47.928 [info] Fault cleared: Magnet fault
+13:40:48.228 [fault] Fault raised: Magnet fault (error code 5)
+13:40:48.289 [info] Fault cleared: Magnet fault
+13:40:48.627 [fault] Fault raised: Magnet fault (error code 5)
+13:40:48.679 [info] Fault cleared: Magnet fault
+13:40:48.859 [fault] Fault raised: Magnet fault (error code 5)
+13:40:48.910 [info] Fault cleared: Magnet fault
+13:40:49.028 [fault] Fault raised: Magnet fault (error code 5)
+13:40:49.089 [info] Fault cleared: Magnet fault
+13:40:49.410 [fault] Fault raised: Magnet fault (error code 5)
+13:40:49.474 [info] Fault cleared: Magnet fault
+13:40:49.641 [fault] Fault raised: Magnet fault (error code 5)
+13:40:49.692 [info] Fault cleared: Magnet fault
+13:40:49.808 [fault] Fault raised: Magnet fault (error code 5)
+13:40:49.910 [info] Fault cleared: Magnet fault
+13:40:50.044 [fault] Fault raised: Magnet fault (error code 5)
+13:40:50.094 [info] Fault cleared: Magnet fault
+13:40:50.210 [fault] Fault raised: Magnet fault (error code 5)
+13:40:50.326 [info] Fault cleared: Magnet fault
+13:40:50.441 [fault] Fault raised: Magnet fault (error code 5)
+13:40:50.506 [info] Fault cleared: Magnet fault
+13:40:50.609 [fault] Fault raised: Magnet fault (error code 5)
+13:40:50.660 [info] Fault cleared: Magnet fault
+13:40:50.826 [fault] Fault raised: Magnet fault (error code 5)
+13:40:50.889 [info] Fault cleared: Magnet fault
+13:40:51.074 [fault] Fault raised: Magnet fault (error code 5)
+13:40:51.140 [info] Fault cleared: Magnet fault
+13:40:51.259 [fault] Fault raised: Magnet fault (error code 5)
+13:40:51.314 [info] Fault cleared: Magnet fault
+13:40:51.425 [fault] Fault raised: Magnet fault (error code 5)
+13:40:51.490 [info] Fault cleared: Magnet fault
+13:40:51.605 [fault] Fault raised: Magnet fault (error code 5)
+13:40:51.721 [info] Fault cleared: Magnet fault
+13:40:51.825 [fault] Fault raised: Magnet fault (error code 5)
+13:40:51.891 [info] Fault cleared: Magnet fault
+13:40:52.057 [fault] Fault raised: Magnet fault (error code 5)
+13:40:52.108 [info] Fault cleared: Magnet fault
+13:40:52.213 [fault] Fault raised: Magnet fault (error code 5)
+13:40:52.275 [info] Fault cleared: Magnet fault
+13:40:52.441 [fault] Fault raised: Magnet fault (error code 5)
+13:40:52.506 [info] Fault cleared: Magnet fault
+13:40:52.620 [fault] Fault raised: Magnet fault (error code 5)
+13:40:52.673 [info] Fault cleared: Magnet fault
+13:40:52.874 [fault] Fault raised: Magnet fault (error code 5)
+13:40:52.925 [info] Fault cleared: Magnet fault
+13:40:53.049 [fault] Fault raised: Magnet fault (error code 5)
+13:40:53.106 [info] Fault cleared: Magnet fault
+13:40:53.219 [fault] Fault raised: Magnet fault (error code 5)
+13:40:53.273 [info] Fault cleared: Magnet fault
+13:40:53.440 [fault] Fault raised: Magnet fault (error code 5)
+13:40:53.506 [info] Fault cleared: Magnet fault
+13:40:53.624 [fault] Fault raised: Magnet fault (error code 5)
+13:40:53.690 [info] Fault cleared: Magnet fault
+13:40:53.888 [fault] Fault raised: Magnet fault (error code 5)
+13:40:53.950 [info] Fault cleared: Magnet fault
+13:40:54.071 [fault] Fault raised: Magnet fault (error code 5)
+13:40:54.123 [info] Fault cleared: Magnet fault
+13:40:54.238 [fault] Fault raised: Magnet fault (error code 5)
+13:40:54.288 [info] Fault cleared: Magnet fault
+13:40:54.637 [fault] Fault raised: Magnet fault (error code 5)
+13:40:54.688 [info] Fault cleared: Magnet fault
+13:40:54.806 [fault] Fault raised: Magnet fault (error code 5)
+13:40:54.922 [info] Fault cleared: Magnet fault
+13:40:55.038 [fault] Fault raised: Magnet fault (error code 5)
+13:40:55.106 [info] Fault cleared: Magnet fault
+13:40:55.221 [fault] Fault raised: Magnet fault (error code 5)
+13:40:55.322 [info] Fault cleared: Magnet fault
+13:40:55.438 [fault] Fault raised: Magnet fault (error code 5)
+13:40:55.488 [info] Fault cleared: Magnet fault
+13:40:55.604 [fault] Fault raised: Magnet fault (error code 5)
+13:40:55.655 [info] Fault cleared: Magnet fault
+13:40:55.953 [fault] Fault raised: Magnet fault (error code 5)
+13:40:56.064 [info] Fault cleared: Magnet fault
+13:40:56.404 [fault] Fault raised: Magnet fault (error code 5)
+13:40:56.520 [info] Fault cleared: Magnet fault
+13:40:56.638 [fault] Fault raised: Magnet fault (error code 5)
+13:40:56.688 [info] Fault cleared: Magnet fault
+13:40:56.808 [fault] Fault raised: Magnet fault (error code 5)
+13:40:56.920 [info] Fault cleared: Magnet fault
+13:40:57.052 [fault] Fault raised: Magnet fault (error code 5)
+13:40:57.204 [info] Fault cleared: Magnet fault
+13:40:57.438 [fault] Fault raised: Magnet fault (error code 5)
+13:40:57.491 [info] Fault cleared: Magnet fault
+13:40:57.605 [fault] Fault raised: Magnet fault (error code 5)
+13:40:57.720 [info] Fault cleared: Magnet fault
+13:40:57.853 [fault] Fault raised: Magnet fault (error code 5)
+13:40:57.914 [info] Fault cleared: Magnet fault
+13:40:58.019 [fault] Fault raised: Magnet fault (error code 5)
+13:40:58.085 [info] Fault cleared: Magnet fault
+13:40:58.251 [fault] Fault raised: Magnet fault (error code 5)
+13:40:58.301 [info] Fault cleared: Magnet fault
+13:40:59.001 [fault] Fault raised: Magnet fault (error code 5)
+13:40:59.068 [info] Fault cleared: Magnet fault
+13:40:59.235 [fault] Fault raised: Magnet fault (error code 5)
+13:40:59.300 [info] Fault cleared: Magnet fault
+13:40:59.418 [fault] Fault raised: Magnet fault (error code 5)
+13:40:59.485 [info] Fault cleared: Magnet fault
+13:40:59.668 [fault] Fault raised: Magnet fault (error code 5)
+13:40:59.718 [info] Fault cleared: Magnet fault
+13:40:59.837 [fault] Fault raised: Magnet fault (error code 5)
+13:41:00.051 [info] Fault cleared: Magnet fault
+13:41:00.185 [fault] Fault raised: Magnet fault (error code 5)
+13:41:00.300 [info] Fault cleared: Magnet fault
+13:41:00.416 [fault] Fault raised: Magnet fault (error code 5)
+13:41:00.466 [info] Fault cleared: Magnet fault
+13:41:00.644 [fault] Fault raised: Magnet fault (error code 5)
+13:41:00.700 [info] Fault cleared: Magnet fault
+13:41:00.817 [fault] Fault raised: Magnet fault (error code 5)
+13:41:00.927 [info] Fault cleared: Magnet fault
+13:41:01.034 [fault] Fault raised: Magnet fault (error code 5)
+13:41:01.099 [info] Fault cleared: Magnet fault
+13:41:01.451 [fault] Fault raised: Magnet fault (error code 5)
+13:41:01.516 [info] Fault cleared: Magnet fault
+13:41:01.632 [fault] Fault raised: Magnet fault (error code 5)
+13:41:01.683 [info] Fault cleared: Magnet fault
+13:41:01.798 [fault] Fault raised: Magnet fault (error code 5)
+13:41:01.916 [info] Fault cleared: Magnet fault
+13:41:02.017 [fault] Fault raised: Magnet fault (error code 5)
+13:41:02.082 [info] Fault cleared: Magnet fault
+13:41:02.248 [fault] Fault raised: Magnet fault (error code 5)
+13:41:02.315 [info] Fault cleared: Magnet fault
+13:41:02.431 [fault] Fault raised: Magnet fault (error code 5)
+13:41:02.483 [info] Fault cleared: Magnet fault
+13:41:02.682 [fault] Fault raised: Magnet fault (error code 5)
+13:41:02.732 [info] Fault cleared: Magnet fault
+13:41:02.833 [fault] Fault raised: Magnet fault (error code 5)
+13:41:02.896 [info] Fault cleared: Magnet fault
+13:41:03.013 [fault] Fault raised: Magnet fault (error code 5)
+13:41:03.132 [info] Fault cleared: Magnet fault
+13:41:03.248 [fault] Fault raised: Magnet fault (error code 5)
+13:41:03.299 [info] Fault cleared: Magnet fault
+13:41:03.414 [fault] Fault raised: Magnet fault (error code 5)
+13:41:03.465 [info] Fault cleared: Magnet fault
+13:41:03.646 [fault] Fault raised: Magnet fault (error code 5)
+13:41:03.704 [info] Fault cleared: Magnet fault
+13:41:03.815 [fault] Fault raised: Magnet fault (error code 5)
+13:41:03.877 [info] Fault cleared: Magnet fault
+13:41:04.048 [fault] Fault raised: Magnet fault (error code 5)
+13:41:04.102 [info] Fault cleared: Magnet fault
+13:41:04.214 [fault] Fault raised: Magnet fault (error code 5)
+13:41:04.279 [info] Fault cleared: Magnet fault
+13:41:04.447 [fault] Fault raised: Magnet fault (error code 5)
+13:41:04.503 [info] Fault cleared: Magnet fault
+13:41:04.614 [fault] Fault raised: Magnet fault (error code 5)
+13:41:04.679 [info] Fault cleared: Magnet fault
+13:41:04.861 [fault] Fault raised: Magnet fault (error code 5)
+13:41:04.914 [info] Fault cleared: Magnet fault
+13:41:05.030 [fault] Fault raised: Magnet fault (error code 5)
+13:41:05.093 [info] Fault cleared: Magnet fault
+13:41:05.198 [fault] Fault raised: Magnet fault (error code 5)
+13:41:05.315 [info] Fault cleared: Magnet fault
+13:41:05.430 [fault] Fault raised: Magnet fault (error code 5)
+13:41:05.495 [info] Fault cleared: Magnet fault
+13:41:05.596 [fault] Fault raised: Magnet fault (error code 5)
+13:41:05.726 [info] Fault cleared: Magnet fault
+13:41:05.829 [fault] Fault raised: Magnet fault (error code 5)
+13:41:05.894 [info] Fault cleared: Magnet fault
+13:41:06.004 [fault] Fault raised: Magnet fault (error code 5)
+13:41:06.118 [info] Fault cleared: Magnet fault
+13:41:06.246 [fault] Fault raised: Magnet fault (error code 5)
+13:41:06.310 [info] Fault cleared: Magnet fault
+13:41:06.444 [fault] Fault raised: Magnet fault (error code 5)
+13:41:06.494 [info] Fault cleared: Magnet fault
+13:41:06.611 [fault] Fault raised: Magnet fault (error code 5)
+13:41:06.736 [info] Fault cleared: Magnet fault
+13:41:06.857 [fault] Fault raised: Magnet fault (error code 5)
+13:41:06.911 [info] Fault cleared: Magnet fault
+13:41:07.041 [fault] Fault raised: Magnet fault (error code 5)
+13:41:07.094 [info] Fault cleared: Magnet fault
+13:41:07.209 [fault] Fault raised: Magnet fault (error code 5)
+13:41:07.321 [info] Fault cleared: Magnet fault
+13:41:07.426 [fault] Fault raised: Magnet fault (error code 5)
+13:41:07.478 [info] Fault cleared: Magnet fault
+13:41:07.648 [fault] Fault raised: Magnet fault (error code 5)
+13:41:07.710 [info] Fault cleared: Magnet fault
+13:41:07.826 [fault] Fault raised: Magnet fault (error code 5)
+13:41:07.894 [info] Fault cleared: Magnet fault
+13:41:08.061 [fault] Fault raised: Magnet fault (error code 5)
+13:41:08.126 [info] Fault cleared: Magnet fault
+13:41:08.257 [fault] Fault raised: Magnet fault (error code 5)
+13:41:08.310 [info] Fault cleared: Magnet fault
+13:41:08.427 [fault] Fault raised: Magnet fault (error code 5)
+13:41:08.477 [info] Fault cleared: Magnet fault
+13:41:08.645 [fault] Fault raised: Magnet fault (error code 5)
+13:41:08.709 [info] Fault cleared: Magnet fault
+13:41:09.042 [fault] Fault raised: Magnet fault (error code 5)
+13:41:09.093 [info] Fault cleared: Magnet fault
+13:41:09.209 [fault] Fault raised: Magnet fault (error code 5)
+13:41:09.259 [info] Fault cleared: Magnet fault
+13:41:09.443 [fault] Fault raised: Magnet fault (error code 5)
+13:41:09.494 [info] Fault cleared: Magnet fault
+13:41:09.610 [fault] Fault raised: Magnet fault (error code 5)
+13:41:09.726 [info] Fault cleared: Magnet fault
+13:41:09.840 [fault] Fault raised: Magnet fault (error code 5)
+13:41:09.899 [info] Fault cleared: Magnet fault
+13:41:10.020 [fault] Fault raised: Magnet fault (error code 5)
+13:41:10.143 [info] Fault cleared: Magnet fault
+13:41:10.258 [fault] Fault raised: Magnet fault (error code 5)
+13:41:10.323 [info] Fault cleared: Magnet fault
+13:41:10.424 [fault] Fault raised: Magnet fault (error code 5)
+13:41:10.475 [info] Fault cleared: Magnet fault
+13:41:10.656 [fault] Fault raised: Magnet fault (error code 5)
+13:41:10.707 [info] Fault cleared: Magnet fault
+13:41:10.823 [fault] Fault raised: Magnet fault (error code 5)
+13:41:10.875 [info] Fault cleared: Magnet fault
+13:41:11.042 [fault] Fault raised: Magnet fault (error code 5)
+13:41:11.101 [info] Fault cleared: Magnet fault
+13:41:11.208 [fault] Fault raised: Magnet fault (error code 5)
+13:41:11.273 [info] Fault cleared: Magnet fault
+13:41:11.441 [fault] Fault raised: Magnet fault (error code 5)
+13:41:11.492 [info] Fault cleared: Magnet fault
+13:41:11.599 [fault] Fault raised: Magnet fault (error code 5)
+13:41:11.707 [info] Fault cleared: Magnet fault
+13:41:11.826 [fault] Fault raised: Magnet fault (error code 5)
+13:41:11.879 [info] Fault cleared: Magnet fault
+13:41:12.057 [fault] Fault raised: Magnet fault (error code 5)
+13:41:12.487 [info] Fault cleared: Magnet fault
+13:41:12.591 [fault] Fault raised: Magnet fault (error code 5)
+13:41:12.656 [info] Fault cleared: Magnet fault
+13:41:12.823 [fault] Fault raised: Magnet fault (error code 5)
+13:41:12.888 [info] Fault cleared: Magnet fault
+13:41:13.002 [fault] Fault raised: Magnet fault (error code 5)
+13:41:13.106 [info] Fault cleared: Magnet fault
+13:41:13.228 [fault] Fault raised: Magnet fault (error code 5)
+13:41:13.288 [info] Fault cleared: Magnet fault
+13:41:13.405 [fault] Fault raised: Magnet fault (error code 5)
+13:41:13.931 [info] Fault cleared: Magnet fault
+13:41:13.990 [fault] Fault raised: Magnet fault (error code 5)
+13:41:14.104 [info] Fault cleared: Magnet fault
+13:41:14.218 [fault] Fault raised: Magnet fault (error code 5)
+13:41:14.270 [info] Fault cleared: Magnet fault
+13:41:14.422 [fault] Fault raised: Magnet fault (error code 5)
+13:41:14.489 [info] Fault cleared: Magnet fault
+13:41:14.655 [fault] Fault raised: Magnet fault (error code 5)
+13:41:14.720 [info] Fault cleared: Magnet fault
+13:41:14.832 [fault] Fault raised: Magnet fault (error code 5)
+13:41:14.888 [info] Fault cleared: Magnet fault
+13:41:15.004 [fault] Fault raised: Magnet fault (error code 5)
+13:41:15.120 [info] Fault cleared: Magnet fault
+13:41:15.234 [fault] Fault raised: Magnet fault (error code 5)
+13:41:15.288 [info] Fault cleared: Magnet fault
+13:41:15.469 [fault] Fault raised: Magnet fault (error code 5)
+13:41:15.520 [info] Fault cleared: Magnet fault
+13:41:15.636 [fault] Fault raised: Magnet fault (error code 5)
+13:41:15.686 [info] Fault cleared: Magnet fault
+13:41:15.854 [fault] Fault raised: Magnet fault (error code 5)
+13:41:15.920 [info] Fault cleared: Magnet fault
+13:41:16.036 [fault] Fault raised: Magnet fault (error code 5)
+13:41:16.088 [info] Fault cleared: Magnet fault
+13:41:16.251 [fault] Fault raised: Magnet fault (error code 5)
+13:41:16.585 [info] Fault cleared: Magnet fault
+13:41:16.819 [fault] Fault raised: Magnet fault (error code 5)
+13:41:16.870 [info] Fault cleared: Magnet fault
+13:41:17.036 [fault] Fault raised: Magnet fault (error code 5)
+13:41:17.100 [info] Fault cleared: Magnet fault
+13:41:17.219 [fault] Fault raised: Magnet fault (error code 5)
+13:41:17.269 [info] Fault cleared: Magnet fault
+13:41:17.453 [fault] Fault raised: Magnet fault (error code 5)
+13:41:17.503 [info] Fault cleared: Magnet fault
+13:41:17.619 [fault] Fault raised: Magnet fault (error code 5)
+13:41:17.736 [info] Fault cleared: Magnet fault
+13:41:17.852 [fault] Fault raised: Magnet fault (error code 5)
+13:41:17.902 [info] Fault cleared: Magnet fault
+13:41:18.019 [fault] Fault raised: Magnet fault (error code 5)
+13:41:18.083 [info] Fault cleared: Magnet fault
+13:41:18.250 [fault] Fault raised: Magnet fault (error code 5)
+13:41:18.300 [info] Fault cleared: Magnet fault
+13:41:18.402 [fault] Fault raised: Magnet fault (error code 5)
+13:41:18.467 [info] Fault cleared: Magnet fault
+13:41:18.634 [fault] Fault raised: Magnet fault (error code 5)
+13:41:18.685 [info] Fault cleared: Magnet fault
+13:41:18.805 [fault] Fault raised: Magnet fault (error code 5)
+13:41:18.918 [info] Fault cleared: Magnet fault
+13:41:19.051 [fault] Fault raised: Magnet fault (error code 5)
+13:41:19.107 [info] Fault cleared: Magnet fault
+13:41:19.218 [fault] Fault raised: Magnet fault (error code 5)
+13:41:19.284 [info] Fault cleared: Magnet fault
+13:41:19.467 [fault] Fault raised: Magnet fault (error code 5)
+13:41:19.517 [info] Fault cleared: Magnet fault
+13:41:19.633 [fault] Fault raised: Magnet fault (error code 5)
+13:41:19.698 [info] Fault cleared: Magnet fault
+13:41:19.807 [fault] Fault raised: Magnet fault (error code 5)
+13:41:19.922 [info] Fault cleared: Magnet fault
+13:41:20.045 [fault] Fault raised: Magnet fault (error code 5)
+13:41:20.097 [info] Fault cleared: Magnet fault
+13:41:20.199 [fault] Fault raised: Magnet fault (error code 5)
+13:41:20.650 [info] Fault cleared: Magnet fault
+13:41:20.816 [fault] Fault raised: Magnet fault (error code 5)
+13:41:20.884 [info] Fault cleared: Magnet fault
+13:41:20.999 [fault] Fault raised: Magnet fault (error code 5)
+13:41:21.114 [info] Fault cleared: Magnet fault
+13:41:21.281 [fault] Fault raised: Magnet fault (error code 5)
+13:41:21.331 [info] Fault cleared: Magnet fault
+13:41:21.383 [fault] Fault raised: Magnet fault (error code 5)
+13:41:21.499 [info] Fault cleared: Magnet fault
+13:41:21.660 [fault] Fault raised: Magnet fault (error code 5)
+13:41:21.715 [info] Fault cleared: Magnet fault
+13:41:21.831 [fault] Fault raised: Magnet fault (error code 5)
+13:41:21.899 [info] Fault cleared: Magnet fault
+13:41:22.065 [fault] Fault raised: Magnet fault (error code 5)
+13:41:22.130 [info] Fault cleared: Magnet fault
+13:41:22.258 [fault] Fault raised: Magnet fault (error code 5)
+13:41:22.314 [info] Fault cleared: Magnet fault
+13:41:22.429 [fault] Fault raised: Magnet fault (error code 5)
+13:41:22.480 [info] Fault cleared: Magnet fault
+13:41:22.658 [fault] Fault raised: Magnet fault (error code 5)
+13:41:22.714 [info] Fault cleared: Magnet fault
+13:41:22.830 [fault] Fault raised: Magnet fault (error code 5)
+13:41:22.881 [info] Fault cleared: Magnet fault
+13:41:23.015 [fault] Fault raised: Magnet fault (error code 5)
+13:41:23.131 [info] Fault cleared: Magnet fault
+13:41:23.246 [fault] Fault raised: Magnet fault (error code 5)
+13:41:23.297 [info] Fault cleared: Magnet fault
+13:41:23.415 [fault] Fault raised: Magnet fault (error code 5)
+13:41:23.529 [info] Fault cleared: Magnet fault
+13:41:23.644 [fault] Fault raised: Magnet fault (error code 5)
+13:41:23.714 [info] Fault cleared: Magnet fault
+13:41:23.830 [fault] Fault raised: Magnet fault (error code 5)
+13:41:23.880 [info] Fault cleared: Magnet fault
+13:41:23.997 [fault] Fault raised: Magnet fault (error code 5)
+13:41:24.113 [info] Fault cleared: Magnet fault
+13:41:24.230 [fault] Fault raised: Magnet fault (error code 5)
+13:41:24.288 [info] Fault cleared: Magnet fault
+13:41:24.762 [fault] Fault raised: Magnet fault (error code 5)
+13:41:26.164 [info] Fault cleared: Magnet fault
+13:41:26.164 [fault] Fault raised: Wireless timeout (error code 8)
+13:41:26.278 [fault] Fault raised: Magnet fault (error code 5)
+13:41:27.179 [info] Fault cleared: Magnet fault
+13:41:28.793 [fault] Fault raised: Magnet fault (error code 5)
+13:41:28.909 [info] Fault cleared: Magnet fault
+13:41:29.025 [fault] Fault raised: Magnet fault (error code 5)
+13:41:29.076 [info] Fault cleared: Magnet fault
+13:41:29.246 [fault] Fault raised: Magnet fault (error code 5)
+13:41:29.307 [info] Fault cleared: Magnet fault
+13:41:29.424 [fault] Fault raised: Magnet fault (error code 5)
+13:41:29.475 [info] Fault cleared: Magnet fault
+13:41:29.630 [fault] Fault raised: Magnet fault (error code 5)
+13:41:29.692 [info] Fault cleared: Magnet fault
+13:41:29.859 [fault] Fault raised: Magnet fault (error code 5)
+13:41:29.923 [info] Fault cleared: Magnet fault
+13:41:30.025 [fault] Fault raised: Magnet fault (error code 5)
+13:41:30.090 [info] Fault cleared: Magnet fault
+13:41:30.273 [fault] Fault raised: Magnet fault (error code 5)
+13:41:30.324 [info] Fault cleared: Magnet fault
+13:41:30.440 [fault] Fault raised: Magnet fault (error code 5)
+13:41:30.508 [info] Fault cleared: Magnet fault
+13:41:30.675 [fault] Fault raised: Magnet fault (error code 5)
+13:41:30.740 [info] Fault cleared: Magnet fault
+13:41:30.852 [fault] Fault raised: Magnet fault (error code 5)
+13:41:30.907 [info] Fault cleared: Magnet fault
+13:41:31.190 [fault] Fault raised: Magnet fault (error code 5)
+13:41:31.306 [info] Fault cleared: Magnet fault
+13:41:31.523 [fault] Fault raised: Magnet fault (error code 5)
+13:41:31.708 [info] Fault cleared: Magnet fault
+13:41:31.990 [fault] Fault raised: Magnet fault (error code 5)
+13:41:32.056 [info] Fault cleared: Magnet fault
+13:41:32.240 [fault] Fault raised: Magnet fault (error code 5)
+13:41:32.405 [info] Fault cleared: Magnet fault
+13:41:32.622 [fault] Fault raised: Magnet fault (error code 5)
+13:41:32.929 [info] Fault cleared: Magnet fault
+13:41:33.222 [fault] Fault raised: Magnet fault (error code 5)
+13:41:33.285 [info] Fault cleared: Magnet fault
+13:41:33.389 [fault] Fault raised: Magnet fault (error code 5)
+13:41:33.508 [info] Fault cleared: Magnet fault
+13:41:33.805 [fault] Fault raised: Magnet fault (error code 5)
+13:41:54.357 [info] Fault cleared: Magnet fault

@@ -1,0 +1,179 @@
+2026-11-27T11:04:34.127	NOTE	session start, test=startup, port=COM12
+2026-11-27T11:04:34.128	RX	(290) console: typed commands enabled on the console port - type HELP
+2026-11-27T11:04:34.128	RX	I (292) main: Scanning I2C bus (SDA=8, SCL=9)...
+2026-11-27T11:04:34.128	RX	I (297) main:   found device at 0x20
+2026-11-27T11:04:34.128	RX	I (302) main:   found device at 0x38
+2026-11-27T11:04:34.129	RX	I (306) main:   found device at 0x51
+2026-11-27T11:04:34.129	RX	I (312) main: I2C scan complete: 3 device(s) found
+2026-11-27T11:04:34.129	RX	I (315) main: MCP23017 at 0x20 responding with sane register defaults
+2026-11-27T11:04:34.129	RX	I (316) estop: E-stop on GPIO10 (J7.10), pressed = LOW, debounce 20 ms
+2026-11-27T11:04:34.129	RX	I (318) drive: VFD current calibration from NVS: zero 1.2685 V, 0.04965 V/A (main.c: 1.2680 V, 0.04965 V/A; DRIVE ICLEAR goes back to main.c)
+2026-11-27T11:04:34.322	RX	I (321) drive: VFD current noise floor from NVS: 0.68 mV RMS
+2026-11-27T11:04:34.322	RX	I (323) drive: hoist brake J4.8 (GPB5): LOW = APPLIED (engaged), HIGH = released - set to APPLIED at boot
+2026-11-27T11:04:34.322	RX	I (326) drive_spwm: ready: 10000 Hz carrier (4000 ticks @ 40 MHz), GPIO38/39/40 = A/B/C, opto inverting (pin inverted), idle IN=0, SINE duty 15-85 %, outputs IDLE
+2026-11-27T11:04:34.323	RX	I (329) drive: hoist drive ready: f 5-60 Hz, V/f m=0.70@50Hz (boost 0.15), ramp 25 Hz/s (stop 100 Hz/s), brake delay 50 ms, reverse dwell 500 ms, UP=A-B-C
+2026-11-27T11:04:34.323	RX	RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=53,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.00,vfd_v=0.000,i_zero=1.2685,v_per_a=0.04965,i_valid=0,estop=0,vfd_ac_mv=0.00,i_noise_mv=0.68,vfd_dc_a=0.00,i_n=0,i_win_ms=0,i_clip=0,i_mode=AC_RMS
+2026-11-27T11:04:34.323	RX	RIG,SWAY,ready,enabled=1,shaper=ZVD,accel_max=700 mm/s2 (peak 4.1 deg shaped),rope_top=400 mm (ASSUMED, main.c),L=400 mm,T=1.27 s,limit=5.0 deg
+2026-11-27T11:04:34.323	RX	I (342) trolley_io: side B: ENB PWM GPIO42 (J7.4) ok, encoder B GPIO4 (J7.11) ok -> two-sided speed control possible
+2026-11-27T11:04:34.324	RX	I (343) trolley_io: ENA PWM GPIO18 (J7.9) 5000 Hz ok, IN1/IN2 GPB1/GPB2 (J4.4/J4.5), IN3/IN4 = copy on GPB3/GPB4 (J4.6/J4.7), encoder GPIO21 (J7.12) ok, pull none (v5.4.5, divider 20 k to GND), filter 1000 ns
+2026-11-27T11:04:34.324	RX	I (346) trolley: two-sided SPEED CONTROL: dashboard 100 % = 400 mm/s, full-duty speed A 450 / B 450 mm/s, Kp 0.030 Ki 0.150 Ksync 0.00, skew limit 200 mm, breakaway 50 % +50 %/s, running floor 40 %, encoder trip only at 100 % duty
+2026-11-27T11:04:34.324	RX	I (350) trolley: trolley ready: wheel 60 mm, 1050 counts/turn -> 0.1795 mm/count, rail 20000 mm (limits on, margin 200 mm, slow zone 1000 mm at <= 30 %, armed after ZERO), slew 100 %/s (stop 250 %/s), reverse after >= 500 ms and 300 ms standstill
+2026-11-27T11:04:34.324	RX	RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+2026-11-27T11:04:34.324	RX	RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+2026-11-27T11:04:34.324	RX	I (358) magnet: magnet current calibration from NVS: zero 1.2301 V, -0.0499 V/A (main.c: 1.2668 V, -0.0499 V/A; MAGNET CALCLEAR goes back to main.c)
+2026-11-27T11:04:34.325	RX	I (361) magnet: MAG_LOGIC (J3.6) not used - the PWM duty alone switches the magnet (EEII 2, 24 Nov)
+2026-11-27T11:04:34.325	RX	I (363) magnet: magnet ready: PWM GPIO41 (J7.5) 15000 Hz ok, ON 99 % / release 10 % / boot 10 %, MAG_LOGIC GPA3 (J3.6) HIGH=on; current AIN3 (J6.8) every 1000 ms: zero 1.267 V, -0.0499 V/A, AVDD 3.30 V; hold >= 7.50 A within 2000 ms
+2026-11-27T11:04:34.325	RX	RIG,MAGNET,state=OFF,engaged=0,duty=10.0,pwm=15000Hz,logic_j3_6=0,sensor_v=0.0000,zero_v=1.2301,current_a=0.00,valid=0,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0499,release_i_high=0,over_current=0
+2026-11-27T11:04:34.325	RX	RIG,AUTO,ready=1,pick=0 mm,drop=18800 mm,max_height=1600 mm,travel=100 %,ramps=2.54 s (2 x T 1.27 s at L 0.40 m, hook at the top)
+2026-11-27T11:04:34.325	RX	I (374) light: status light: R GPA4 (J3.7) A GPA5 (J3.8) G GPA6 (J3.9) buzzer GPA-1 (J3.10) off, HIGH = on
+2026-11-27T11:04:34.325	RX	I (375) main: OLED support disabled (OLED_ENABLED=0 in main.c) - skipping init
+2026-11-27T11:04:34.325	RX	W (378) spi_common: GPIO 14 is conflict with others and be overwritten
+2026-11-27T11:04:34.325	RX	I (380) ads1220: attempt 1: before reset: 00 00 00 00
+2026-11-27T11:04:34.326	RX	I (386) main: ADS1220 responding with sane register defaults
+2026-11-27T11:04:34.326	RX	I (388) loadcell: load cell on J6 (AIN0-AIN1, gain 128, 20 SPS, 50 Hz reject), datasheet scale 4.6520e-05 kg/code, taring now - keep the hook unloaded
+2026-11-27T11:04:34.326	RX	I (391) main: SD card disabled (RIG_ENABLE_SDCARD=0) - CS GPIO2 held HIGH
+2026-11-27T11:04:36.233	RX	I (392) main: SPWMRIG,HB,up=15,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+2026-11-27T11:04:36.241	RX	RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+2026-11-27T11:04:36.241	RX	RIG,TLM,source=REAL,load_src=CELL,load_kg=0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+2026-11-27T11:04:36.242	RX	RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=28836,filtered=28814,mv_per_v=0.0268,kg=0.00,load_x10=0,tare=28790,kg_per_code=4.6520e-05,calibrated=0,samples=107,errors=0
+2026-11-27T11:04:36.248	RX	RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=152628,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.01,vfd_v=1.251,i_zero=1.2685,v_per_a=0.04965,i_valid=1,estop=0,vfd_ac_mv=0.86,i_noise_mv=0.68,vfd_dc_a=-0.35,i_n=200,i_win_ms=200,i_clip=0,i_mode=AC_RMS
+2026-11-27T11:04:36.248	RX	RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+2026-11-27T11:04:36.257	RX	RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+2026-11-27T11:04:36.257	RX	RIG,MAGNET,state=OFF,engaged=0,duty=10.0,pwm=15000Hz,logic_j3_6=0,sensor_v=1.2548,zero_v=1.2301,current_a=-0.50,valid=1,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0499,release_i_high=0,over_current=0
+2026-11-27T11:04:36.257	RX	RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+2026-11-27T11:04:36.257	RX	RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=0,G=0,B=0,mode=AUTO
+2026-11-27T11:04:36.313	RX	RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+2026-11-27T11:04:36.313	RX	RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+2026-11-27T11:04:36.376	RX	I (15698) main: AHT20: 25.85 degC, 46.17 %RH
+2026-11-27T11:04:36.824	RX	RIG,MAGNET,WARN,0.51 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:04:41.236	RX	RIG,HB,up=20,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+2026-11-27T11:04:41.236	RX	RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+2026-11-27T11:04:41.244	RX	RIG,TLM,source=REAL,load_src=CELL,load_kg=0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+2026-11-27T11:04:41.244	RX	RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=28837,filtered=28798,mv_per_v=0.0268,kg=0.00,load_x10=0,tare=28790,kg_per_code=4.6520e-05,calibrated=0,samples=147,errors=0
+2026-11-27T11:04:41.252	RX	RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=202632,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.01,vfd_v=1.251,i_zero=1.2685,v_per_a=0.04965,i_valid=1,estop=0,vfd_ac_mv=0.97,i_noise_mv=0.68,vfd_dc_a=-0.35,i_n=200,i_win_ms=200,i_clip=0,i_mode=AC_RMS
+2026-11-27T11:04:41.252	RX	RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+2026-11-27T11:04:41.252	RX	RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+2026-11-27T11:04:41.260	RX	RIG,MAGNET,state=OFF,engaged=0,duty=10.0,pwm=15000Hz,logic_j3_6=0,sensor_v=1.2546,zero_v=1.2301,current_a=-0.49,valid=1,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0499,release_i_high=0,over_current=0
+2026-11-27T11:04:41.260	RX	RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+2026-11-27T11:04:41.260	RX	RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=1,G=0,B=0,mode=AUTO
+2026-11-27T11:04:41.260	RX	RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+2026-11-27T11:04:41.315	RX	RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+2026-11-27T11:04:41.441	RX	I (20783) main: AHT20: 25.83 degC, 45.97 %RH
+2026-11-27T11:04:41.954	RX	RIG,MAGNET,WARN,0.50 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:04:43.936	RX	RIG,MAGNET,WARN,0.51 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:04:45.981	RX	RIG,MAGNET,WARN,0.50 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:04:46.236	RX	RIG,HB,up=25,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+2026-11-27T11:04:46.236	RX	RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+2026-11-27T11:04:46.243	RX	RIG,TLM,source=REAL,load_src=CELL,load_kg=-0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+2026-11-27T11:04:46.243	RX	RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=28801,filtered=28767,mv_per_v=0.0268,kg=-0.00,load_x10=0,tare=28790,kg_per_code=4.6520e-05,calibrated=0,samples=187,errors=0
+2026-11-27T11:04:46.251	RX	RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=252630,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.01,vfd_v=1.251,i_zero=1.2685,v_per_a=0.04965,i_valid=1,estop=0,vfd_ac_mv=0.99,i_noise_mv=0.68,vfd_dc_a=-0.36,i_n=200,i_win_ms=200,i_clip=0,i_mode=AC_RMS
+2026-11-27T11:04:46.251	RX	RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+2026-11-27T11:04:46.251	RX	RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+2026-11-27T11:04:46.259	RX	RIG,MAGNET,state=OFF,engaged=0,duty=10.0,pwm=15000Hz,logic_j3_6=0,sensor_v=1.2550,zero_v=1.2301,current_a=-0.50,valid=1,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0499,release_i_high=1,over_current=0
+2026-11-27T11:04:46.259	RX	RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+2026-11-27T11:04:46.260	RX	RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=0,G=0,B=0,mode=AUTO
+2026-11-27T11:04:46.260	RX	RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+2026-11-27T11:04:46.315	RX	RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+2026-11-27T11:04:46.569	RX	I (25868) main: AHT20: 25.83 degC, 45.80 %RH
+2026-11-27T11:04:48.032	RX	RIG,MAGNET,WARN,0.50 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:04:51.236	RX	RIG,HB,up=30,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+2026-11-27T11:04:51.237	RX	RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+2026-11-27T11:04:51.245	RX	RIG,TLM,source=REAL,load_src=CELL,load_kg=-0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+2026-11-27T11:04:51.245	RX	RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=28737,filtered=28775,mv_per_v=0.0268,kg=-0.00,load_x10=0,tare=28790,kg_per_code=4.6520e-05,calibrated=0,samples=226,errors=0
+2026-11-27T11:04:51.253	RX	RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=302640,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.02,vfd_v=1.250,i_zero=1.2685,v_per_a=0.04965,i_valid=1,estop=0,vfd_ac_mv=1.05,i_noise_mv=0.68,vfd_dc_a=-0.36,i_n=200,i_win_ms=200,i_clip=0,i_mode=AC_RMS
+2026-11-27T11:04:51.253	RX	RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+2026-11-27T11:04:51.253	RX	RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+2026-11-27T11:04:51.261	RX	RIG,MAGNET,state=OFF,engaged=0,duty=10.0,pwm=15000Hz,logic_j3_6=0,sensor_v=1.2543,zero_v=1.2301,current_a=-0.48,valid=1,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0499,release_i_high=0,over_current=0
+2026-11-27T11:04:51.261	RX	RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+2026-11-27T11:04:51.261	RX	RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=1,G=0,B=0,mode=AUTO
+2026-11-27T11:04:51.261	RX	RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+2026-11-27T11:04:51.323	RX	RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+2026-11-27T11:04:51.640	RX	I (30953) main: AHT20: 25.84 degC, 45.58 %RH
+2026-11-27T11:04:52.145	RX	RIG,MAGNET,WARN,0.50 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:04:56.199	RX	RIG,MAGNET,WARN,0.50 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:04:56.236	RX	RIG,HB,up=35,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+2026-11-27T11:04:56.237	RX	RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+2026-11-27T11:04:56.245	RX	RIG,TLM,source=REAL,load_src=CELL,load_kg=0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+2026-11-27T11:04:56.245	RX	RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=28830,filtered=28805,mv_per_v=0.0268,kg=0.00,load_x10=0,tare=28790,kg_per_code=4.6520e-05,calibrated=0,samples=264,errors=0
+2026-11-27T11:04:56.253	RX	RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=352638,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.01,vfd_v=1.251,i_zero=1.2685,v_per_a=0.04965,i_valid=1,estop=0,vfd_ac_mv=0.92,i_noise_mv=0.68,vfd_dc_a=-0.35,i_n=200,i_win_ms=200,i_clip=0,i_mode=AC_RMS
+2026-11-27T11:04:56.253	RX	RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+2026-11-27T11:04:56.253	RX	RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+2026-11-27T11:04:56.261	RX	RIG,MAGNET,state=OFF,engaged=0,duty=10.0,pwm=15000Hz,logic_j3_6=0,sensor_v=1.2552,zero_v=1.2301,current_a=-0.50,valid=1,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0499,release_i_high=1,over_current=0
+2026-11-27T11:04:56.261	RX	RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+2026-11-27T11:04:56.261	RX	RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=0,G=0,B=0,mode=AUTO
+2026-11-27T11:04:56.262	RX	RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+2026-11-27T11:04:56.310	RX	RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+2026-11-27T11:04:56.752	RX	I (36039) main: AHT20: 25.88 degC, 45.46 %RH
+2026-11-27T11:05:01.236	RX	RIG,HB,up=40,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+2026-11-27T11:05:01.237	RX	RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+2026-11-27T11:05:01.244	RX	RIG,TLM,source=REAL,load_src=CELL,load_kg=-0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+2026-11-27T11:05:01.244	RX	RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=28767,filtered=28766,mv_per_v=0.0268,kg=-0.00,load_x10=0,tare=28790,kg_per_code=4.6520e-05,calibrated=0,samples=304,errors=0
+2026-11-27T11:05:01.252	RX	RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=402631,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.01,vfd_v=1.251,i_zero=1.2685,v_per_a=0.04965,i_valid=1,estop=0,vfd_ac_mv=0.99,i_noise_mv=0.68,vfd_dc_a=-0.36,i_n=201,i_win_ms=201,i_clip=0,i_mode=AC_RMS
+2026-11-27T11:05:01.252	RX	RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+2026-11-27T11:05:01.252	RX	RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+2026-11-27T11:05:01.261	RX	RIG,MAGNET,state=OFF,engaged=0,duty=10.0,pwm=15000Hz,logic_j3_6=0,sensor_v=1.2547,zero_v=1.2301,current_a=-0.49,valid=1,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0499,release_i_high=0,over_current=0
+2026-11-27T11:05:01.261	RX	RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+2026-11-27T11:05:01.261	RX	RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=1,G=0,B=0,mode=AUTO
+2026-11-27T11:05:01.261	RX	RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+2026-11-27T11:05:01.318	RX	RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+2026-11-27T11:05:01.825	RX	I (41125) main: AHT20: 25.89 degC, 45.37 %RH
+2026-11-27T11:05:02.080	RX	RIG,MAGNET,WARN,0.50 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:05:06.237	RX	RIG,HB,up=45,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+2026-11-27T11:05:06.237	RX	RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+2026-11-27T11:05:06.245	RX	RIG,TLM,source=REAL,load_src=CELL,load_kg=-0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+2026-11-27T11:05:06.245	RX	RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=28794,filtered=28784,mv_per_v=0.0268,kg=-0.00,load_x10=0,tare=28790,kg_per_code=4.6520e-05,calibrated=0,samples=339,errors=0
+2026-11-27T11:05:06.253	RX	RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=452637,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.01,vfd_v=1.251,i_zero=1.2685,v_per_a=0.04965,i_valid=1,estop=0,vfd_ac_mv=0.98,i_noise_mv=0.68,vfd_dc_a=-0.36,i_n=201,i_win_ms=201,i_clip=0,i_mode=AC_RMS
+2026-11-27T11:05:06.253	RX	RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+2026-11-27T11:05:06.253	RX	RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+2026-11-27T11:05:06.261	RX	RIG,MAGNET,state=OFF,engaged=0,duty=10.0,pwm=15000Hz,logic_j3_6=0,sensor_v=1.2548,zero_v=1.2301,current_a=-0.50,valid=1,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0499,release_i_high=0,over_current=0
+2026-11-27T11:05:06.261	RX	RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+2026-11-27T11:05:06.262	RX	RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=0,G=0,B=0,mode=AUTO
+2026-11-27T11:05:06.262	RX	RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+2026-11-27T11:05:06.323	RX	RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+2026-11-27T11:05:06.895	RX	I (46209) main: AHT20: 25.88 degC, 45.28 %RH
+2026-11-27T11:05:08.166	RX	RIG,MAGNET,WARN,0.50 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:05:11.237	RX	RIG,HB,up=50,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+2026-11-27T11:05:11.237	RX	RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+2026-11-27T11:05:11.245	RX	RIG,TLM,source=REAL,load_src=CELL,load_kg=-0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+2026-11-27T11:05:11.245	RX	RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=28796,filtered=28755,mv_per_v=0.0268,kg=-0.00,load_x10=0,tare=28790,kg_per_code=4.6520e-05,calibrated=0,samples=374,errors=0
+2026-11-27T11:05:11.253	RX	RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=502637,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.01,vfd_v=1.251,i_zero=1.2685,v_per_a=0.04965,i_valid=1,estop=0,vfd_ac_mv=0.98,i_noise_mv=0.68,vfd_dc_a=-0.36,i_n=201,i_win_ms=201,i_clip=0,i_mode=AC_RMS
+2026-11-27T11:05:11.253	RX	RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+2026-11-27T11:05:11.253	RX	RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+2026-11-27T11:05:11.261	RX	RIG,MAGNET,state=OFF,engaged=0,duty=10.0,pwm=15000Hz,logic_j3_6=0,sensor_v=1.2542,zero_v=1.2301,current_a=-0.48,valid=1,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0499,release_i_high=0,over_current=0
+2026-11-27T11:05:11.261	RX	RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+2026-11-27T11:05:11.262	RX	RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=1,G=0,B=0,mode=AUTO
+2026-11-27T11:05:11.262	RX	RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+2026-11-27T11:05:11.322	RX	RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+2026-11-27T11:05:11.964	RX	I (51296) main: AHT20: 25.89 degC, 45.23 %RH
+2026-11-27T11:05:14.334	RX	RIG,MAGNET,WARN,0.50 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:05:16.237	RX	RIG,HB,up=55,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+2026-11-27T11:05:16.237	RX	RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+2026-11-27T11:05:16.244	RX	RIG,TLM,source=REAL,load_src=CELL,load_kg=0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+2026-11-27T11:05:16.245	RX	RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=28825,filtered=28806,mv_per_v=0.0268,kg=0.00,load_x10=0,tare=28790,kg_per_code=4.6520e-05,calibrated=0,samples=409,errors=0
+2026-11-27T11:05:16.252	RX	RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=552630,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.01,vfd_v=1.251,i_zero=1.2685,v_per_a=0.04965,i_valid=1,estop=0,vfd_ac_mv=0.94,i_noise_mv=0.68,vfd_dc_a=-0.35,i_n=200,i_win_ms=200,i_clip=0,i_mode=AC_RMS
+2026-11-27T11:05:16.253	RX	RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+2026-11-27T11:05:16.253	RX	RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+2026-11-27T11:05:16.261	RX	RIG,MAGNET,state=OFF,engaged=0,duty=10.0,pwm=15000Hz,logic_j3_6=0,sensor_v=1.2547,zero_v=1.2301,current_a=-0.49,valid=1,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0499,release_i_high=0,over_current=0
+2026-11-27T11:05:16.261	RX	RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+2026-11-27T11:05:16.261	RX	RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=0,G=0,B=0,mode=AUTO
+2026-11-27T11:05:16.261	RX	RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+2026-11-27T11:05:16.317	RX	RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+2026-11-27T11:05:16.381	RX	RIG,MAGNET,WARN,0.50 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:05:17.083	RX	I (56382) main: AHT20: 25.88 degC, 45.13 %RH
+2026-11-27T11:05:20.405	RX	RIG,MAGNET,WARN,0.50 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:05:21.235	RX	RIG,HB,up=60,frames=0,pings=0,moves=0,bad=0,dups=0,period_frames=0,link=LOST,profile=ICD,mode=APP,ch=77,pa=LOW,status=0E,fifo=01,config=0F,ce_j7_10=-1,ce_j3_3=1,reinit=0,tlm=REAL
+2026-11-27T11:05:21.243	RX	RIG,TLM,SRC,trolley_pos=ENCODER,trolley_vel=ENCODER,hoist_pos=DRIVE_ESTIMATE,hoist_vel=DRIVE_ESTIMATE,load=LOADCELL,vfd_current=SENSOR_J6.7,magnet_current=SENSOR,magnet_status=MEASURED,faults=DRIVE_CURRENT+TROLLEY+MAGNET+LOADCELL+LINK+ESTOP
+2026-11-27T11:05:21.243	RX	RIG,TLM,source=REAL,load_src=CELL,load_kg=-0.00,load_x10=0,trolley_pos=0,hoist_pos=0,trolley_vel=0,hoist_vel=0,magnet=0,brake=1,vfd=0,overload=0,rail_limit=0,timeout_latched=0
+2026-11-27T11:05:21.243	RX	RIG,LOAD,src=ADS1220,running=1,valid=1,saturated=0,raw=28757,filtered=28771,mv_per_v=0.0268,kg=-0.00,load_x10=0,tare=28790,kg_per_code=4.6520e-05,calibrated=0,samples=442,errors=0
+2026-11-27T11:05:21.251	RX	RIG,DRIVE,state=IDLE,spwm=IDLE,carrier=10000Hz,f=0.0,m=0.00,dir=-,phases=,pin_duty=0.0,drv_en=0,brake=CLAMPED,faults=00,in_fault_j3_5=-1,in_oc_j3_8=-1,isr=602631,hoist_pos_est=0,limits=0,at_limit=0,vfd_i=0.01,vfd_v=1.250,i_zero=1.2685,v_per_a=0.04965,i_valid=1,estop=0,vfd_ac_mv=0.95,i_noise_mv=0.68,vfd_dc_a=-0.36,i_n=201,i_win_ms=201,i_clip=0,i_mode=AC_RMS
+2026-11-27T11:05:21.251	RX	RIG,TROLLEY,state=IDLE,dir=-,duty=0.0,pwm=5000Hz,in=COAST,pos_mm=0,vel_mm_s=0,counts=0,zeroed=0,limits=WAIT_ZERO,rail_limit=0,enc_fault=0,enc=ok,estop=0
+2026-11-27T11:05:21.251	RX	RIG,TROLLEY,SIDES,mode=SPEED_CTRL,v_ref=0,vel_a=0,vel_b=0,duty_a=0.0,duty_b=0.0,skew_mm=0.0,counts_b=0,enc_b=ok,trip=0
+2026-11-27T11:05:21.259	RX	RIG,MAGNET,state=OFF,engaged=0,duty=10.0,pwm=15000Hz,logic_j3_6=0,sensor_v=1.2551,zero_v=1.2301,current_a=-0.50,valid=1,sensor_fault=0,status=0,fault=0,threshold_a=7.50,v_per_a=-0.0499,release_i_high=1,over_current=0
+2026-11-27T11:05:21.259	RX	RIG,ESTOP,present=1,pressed=0,pin_level=1,presses=0
+2026-11-27T11:05:21.259	RX	RIG,LIGHT,present=1,showing=WAIT_LINK,R=0,A=1,G=0,B=0,mode=AUTO
+2026-11-27T11:05:21.314	RX	RIG,AUTO,enabled=1,state=IDLE,travel=-,trolley_cmd=0,hoist_cmd=0,magnet=0,mag_hold=0,carried_kg=0.00,sway_s=0.00,ramp_s=0.00,n=0,lead_mm=0,v_mm_s=0,pick=0,drop=18800,max_height=1600,reason=-
+2026-11-27T11:05:21.314	RX	RIG,SWAY,enabled=1,shaper=ZVD,L_mm=400,T_s=1.269,delay_s=1.27,rope_top_mm=400,rope_src=ASSUMED,L_tracks_hoist=0,accel_max=700,pred_peak_deg=4.1,limit_deg=5.0,in=0.0,lim=0.0,out=0.0,angle_deg=0.00,peak_deg=0.00,approach_cap=0
+2026-11-27T11:05:21.355	NOTE	the firmware version is correct but the reset button trigdidnt work
+2026-11-27T11:05:22.147	RX	I (61467) main: AHT20: 25.86 degC, 45.04 %RH
+2026-11-27T11:05:22.467	RX	RIG,MAGNET,WARN,0.50 A flowing with the magnet RELEASED (10 % duty) - the load may not let go; consider release_duty_pct = 0 in main.c
+2026-11-27T11:05:24.500	NOTE	session end

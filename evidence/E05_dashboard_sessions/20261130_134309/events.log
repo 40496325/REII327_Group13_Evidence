@@ -1,0 +1,113 @@
+13:43:09.794 [info] Link connecting: checking ground station on COM9
+13:43:10.428 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+13:43:10.428 [info] Link running
+13:43:10.493 [fault] Fault raised: Wireless timeout (error code 8)
+13:43:14.416 [fault] Fault raised: Magnet fault (error code 5)
+13:44:08.270 [info] Fault cleared: Magnet fault
+13:44:12.001 [fault] Fault raised: Magnet fault (error code 5)
+13:44:15.648 [info] Fault cleared: Magnet fault
+13:45:04.305 [info] Fault reset sent
+13:45:04.421 [info] Fault cleared: Wireless timeout
+13:45:07.435 [fault] Fault raised: Magnet fault (error code 5)
+13:45:09.435 [info] Fault cleared: Magnet fault
+13:45:10.420 [fault] Fault raised: Magnet fault (error code 5)
+13:45:13.919 [info] Fault cleared: Magnet fault
+13:46:39.271 [fault] Fault raised: Wireless timeout (error code 8)
+13:50:26.186 [info] Fault reset sent
+13:50:26.325 [info] Fault cleared: Wireless timeout
+13:51:15.116 [fault] Fault raised: Magnet fault (error code 5)
+13:51:35.430 [info] Fault cleared: Magnet fault
+13:51:38.445 [fault] Fault raised: Magnet fault (error code 5)
+13:51:43.434 [info] Fault cleared: Magnet fault
+13:52:02.376 [fault] Fault raised: Magnet fault (error code 5)
+13:52:18.361 [info] Fault cleared: Magnet fault
+13:52:21.008 [fault] Fault raised: Magnet fault (error code 5)
+13:52:42.156 [info] Fault cleared: Magnet fault
+13:54:38.870 [fault] Fault raised: VFD overcurrent (error code 1)
+13:54:43.571 [info] Fault reset sent
+13:54:43.798 [info] Fault cleared: VFD overcurrent
+13:55:11.593 [fault] Fault raised: Wireless timeout (error code 8)
+13:56:13.606 [info] Fault reset sent
+13:56:13.737 [info] Fault cleared: Wireless timeout
+13:56:59.531 [info] Zero position sent
+14:00:16.425 [fault] Fault raised: Wireless timeout (error code 8)
+14:01:05.935 [fault] Fault raised: Rail limit (error code 4)
+14:01:06.101 [info] Fault cleared: Rail limit
+14:01:06.383 [fault] Fault raised: Rail limit (error code 4)
+14:01:06.434 [info] Fault cleared: Rail limit
+14:01:06.487 [fault] Fault raised: Rail limit (error code 4)
+14:01:06.551 [info] Fault cleared: Rail limit
+14:01:06.717 [fault] Fault raised: Rail limit (error code 4)
+14:01:06.767 [info] Fault cleared: Rail limit
+14:01:06.826 [fault] Fault raised: Rail limit (error code 4)
+14:01:06.883 [info] Fault cleared: Rail limit
+14:01:07.399 [fault] Fault raised: Rail limit (error code 4)
+14:01:07.519 [info] Fault cleared: Rail limit
+14:01:07.583 [fault] Fault raised: Rail limit (error code 4)
+14:01:07.647 [info] Fault cleared: Rail limit
+14:01:10.504 [info] Fault reset sent
+14:01:10.664 [info] Fault cleared: Wireless timeout
+14:01:15.176 [fault] Fault raised: Rail limit (error code 4)
+14:01:15.240 [info] Fault cleared: Rail limit
+14:01:15.426 [fault] Fault raised: Rail limit (error code 4)
+14:01:15.476 [info] Fault cleared: Rail limit
+14:01:15.642 [fault] Fault raised: Rail limit (error code 4)
+14:01:15.814 [info] Fault cleared: Rail limit
+14:01:16.421 [fault] Fault raised: Rail limit (error code 4)
+14:01:17.209 [info] Fault cleared: Rail limit
+14:01:17.337 [fault] Fault raised: Rail limit (error code 4)
+14:01:17.390 [info] Fault cleared: Rail limit
+14:01:17.507 [fault] Fault raised: Rail limit (error code 4)
+14:01:17.558 [info] Fault cleared: Rail limit
+14:01:17.621 [fault] Fault raised: Rail limit (error code 4)
+14:01:17.671 [info] Fault cleared: Rail limit
+14:01:17.957 [fault] Fault raised: Rail limit (error code 4)
+14:01:18.008 [info] Fault cleared: Rail limit
+14:01:18.073 [fault] Fault raised: Rail limit (error code 4)
+14:01:18.124 [info] Fault cleared: Rail limit
+14:01:18.191 [fault] Fault raised: Rail limit (error code 4)
+14:01:18.243 [info] Fault cleared: Rail limit
+14:01:18.705 [fault] Fault raised: Rail limit (error code 4)
+14:01:18.857 [info] Fault cleared: Rail limit
+14:01:18.972 [fault] Fault raised: Rail limit (error code 4)
+14:01:19.037 [info] Fault cleared: Rail limit
+14:01:19.091 [fault] Fault raised: Rail limit (error code 4)
+14:01:19.207 [info] Fault cleared: Rail limit
+14:01:19.905 [fault] Fault raised: Rail limit (error code 4)
+14:01:19.963 [info] Fault cleared: Rail limit
+14:01:20.021 [fault] Fault raised: Rail limit (error code 4)
+14:01:20.138 [info] Fault cleared: Rail limit
+14:01:23.053 [fault] Fault raised: Rail limit (error code 4)
+14:01:23.112 [info] Fault cleared: Rail limit
+14:01:23.169 [fault] Fault raised: Rail limit (error code 4)
+14:01:23.227 [info] Fault cleared: Rail limit
+14:01:23.285 [fault] Fault raised: Rail limit (error code 4)
+14:01:23.336 [info] Fault cleared: Rail limit
+14:01:23.519 [fault] Fault raised: Rail limit (error code 4)
+14:01:23.585 [info] Fault cleared: Rail limit
+14:01:23.819 [fault] Fault raised: Rail limit (error code 4)
+14:01:23.885 [info] Fault cleared: Rail limit
+14:01:24.469 [fault] Fault raised: Rail limit (error code 4)
+14:01:24.535 [info] Fault cleared: Rail limit
+14:01:24.601 [fault] Fault raised: Rail limit (error code 4)
+14:01:24.650 [info] Fault cleared: Rail limit
+14:02:07.759 [info] Fault reset sent
+14:03:16.444 [info] Zero position sent
+14:04:31.378 [info] Zero position sent
+14:06:07.262 [info] Zero position sent
+14:06:07.477 [info] Zero position sent
+14:06:39.493 [fault] Fault raised: Wireless timeout (error code 8)
+14:06:47.295 [info] Fault reset sent
+14:06:47.413 [info] Fault cleared: Wireless timeout
+14:07:07.160 [info] Fault reset sent
+14:07:27.294 [info] Fault reset sent
+14:07:34.375 [fault] Fault raised: Wireless timeout (error code 8)
+14:07:55.735 [info] Fault reset sent
+14:07:55.861 [info] Fault cleared: Wireless timeout
+14:07:58.212 [info] Fault reset sent
+14:07:58.468 [info] Fault reset sent
+14:07:58.651 [info] Fault reset sent
+14:08:00.679 [info] Fault reset sent
+14:09:53.830 [info] Fault reset sent
+14:10:35.640 [fault] Fault raised: Wireless timeout (error code 8)
+14:11:08.261 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

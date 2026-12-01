@@ -1,0 +1,25 @@
+12:07:29.746 [info] Link connecting: checking ground station on COM9
+12:07:30.383 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+12:07:30.383 [info] Link running
+12:07:30.447 [fault] Fault raised: Wireless timeout (error code 8)
+12:07:54.837 [fault] Fault raised: Encoder fault (error code 6)
+12:08:04.078 [info] Fault reset sent
+12:08:04.225 [info] Fault cleared: Wireless timeout
+12:08:04.290 [info] Fault cleared: Encoder fault
+12:08:11.483 [fault] Fault raised: VFD overcurrent (error code 1)
+12:08:14.748 [info] Fault reset sent
+12:08:14.947 [info] Fault cleared: VFD overcurrent
+12:08:32.300 [fault] Fault raised: Encoder fault (error code 6)
+12:08:42.071 [info] Fault reset sent
+12:08:42.307 [info] Fault cleared: Encoder fault
+12:08:49.467 [fault] Fault raised: Encoder fault (error code 6)
+12:08:52.219 [info] Fault reset sent
+12:08:52.431 [info] Fault cleared: Encoder fault
+12:08:54.830 [fault] Fault raised: Encoder fault (error code 6)
+12:09:03.578 [info] Fault reset sent
+12:09:03.804 [info] Fault cleared: Encoder fault
+12:09:52.476 [warn] Link lost: 20 commands in a row without an ACK - check the crane
+12:09:52.476 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+12:09:52.516 [info] Link running: ACKs are coming back
+12:09:55.636 [warn] Link lost: 20 commands in a row without an ACK - check the crane
+12:09:55.956 [info] Link running: ACKs are coming back

@@ -1,0 +1,13 @@
+09:32:31.095 [info] Listening to the crane console on COM12
+09:32:31.098 [warn] Crane: J6.7 reaches the ADC limit (0.002-0.008 V of 0-3.30 V) - current reads LOW. Check the 10k / 11k divider (0 A should be ~1.31 V, not 2.5 V)
+09:32:31.098 [info] Link connecting: checking ground station on COM9
+09:32:31.099 [warn] Crane: J6.7 reads 0.005 V (outside 0.30-3.20 V) - VFD current sensor unplugged / unpowered? current shown as 0, no overcurrent trip
+09:32:31.099 [warn] Crane: J6.8 reads 0.001 V (outside 0.30-3.20 V) - sensor unplugged / unpowered?
+09:32:31.739 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+09:32:31.739 [info] Link running
+09:32:31.867 [info] Crane set over USB to channel 77, power LOW
+09:32:31.931 [fault] Fault raised: Wireless timeout (error code 8)
+09:32:31.995 [info] Fault cleared: Wireless timeout
+09:32:41.872 [info] Radio power change to HIGH queued
+09:32:41.997 [info] Radio power HIGH (-6 dBm): ground station set, crane set over USB
+09:42:20.723 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

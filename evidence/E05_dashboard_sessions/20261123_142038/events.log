@@ -1,0 +1,12 @@
+14:20:38.954 [info] Listening to the crane console on COM12
+14:20:38.959 [info] Link connecting: checking ground station on COM9
+14:20:39.584 [info] Ground station ready: ch 77, 2Mbps, PA LOW, profile ICD
+14:20:39.584 [info] Link running
+14:20:39.712 [info] Crane set over USB to channel 77, power LOW
+14:20:39.776 [fault] Fault raised: Wireless timeout (error code 8)
+14:21:11.521 [info] Magnet current zero sent - magnet must be released
+14:21:11.595 [info] Crane current sensor: MAGNET ZERO 1.2669 V = 0 A (saved)
+14:21:13.414 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+14:21:24.686 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+14:21:44.518 [warn] Crane: link lost (no frame for 500 ms) - safe hold
+14:21:48.703 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

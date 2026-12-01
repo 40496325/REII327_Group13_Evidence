@@ -1,0 +1,11 @@
+17:03:44.495 [warn] Crane console COM12 not available (could not open port 'COM12': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)) - continuing without it
+17:03:44.498 [info] Link connecting: checking ground station on COM9
+17:03:45.139 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+17:03:45.139 [info] Link running
+17:03:45.204 [fault] Fault raised: Wireless timeout (error code 8)
+17:03:48.112 [warn] Link lost: 20 commands in a row without an ACK - check the crane
+17:03:48.112 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+17:03:50.647 [info] Link running: ACKs are coming back
+17:03:50.702 [info] Fault cleared: Wireless timeout
+17:04:03.934 [info] Soft stop released
+17:04:13.314 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

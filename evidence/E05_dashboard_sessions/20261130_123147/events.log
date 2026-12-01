@@ -1,0 +1,17 @@
+12:31:47.741 [info] Link connecting: checking ground station on COM9
+12:31:48.366 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+12:31:48.366 [info] Link running
+12:31:48.428 [fault] Fault raised: Wireless timeout (error code 8)
+12:31:48.492 [info] Fault cleared: Wireless timeout
+12:32:00.305 [fault] Fault raised: Encoder fault (error code 6)
+12:32:02.516 [info] Fault reset sent
+12:32:02.720 [info] Fault cleared: Encoder fault
+12:32:06.750 [fault] Fault raised: Encoder fault (error code 6)
+12:32:10.049 [info] Fault reset sent
+12:32:10.237 [info] Fault cleared: Encoder fault
+12:32:18.873 [fault] Fault raised: Encoder fault (error code 6)
+12:32:42.306 [info] Fault reset sent
+12:32:42.514 [info] Fault cleared: Encoder fault
+12:32:50.727 [fault] Fault raised: Encoder fault (error code 6)
+12:34:28.989 [warn] Link port_error: COM9 disconnected: Write timeout
+12:34:28.989 [fault] Ground station COM9 disconnected - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again

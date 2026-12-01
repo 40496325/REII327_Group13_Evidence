@@ -1,0 +1,31 @@
+12:06:10.822 [info] Listening to the crane console on COM12
+12:06:10.825 [info] Link connecting: checking ground station on COM9
+12:06:10.826 [warn] Crane: link lost (no frame for 1000 ms) - safe hold; motion stays blocked until a zero-speed command
+12:06:11.458 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+12:06:11.459 [info] Link running
+12:06:11.587 [info] Crane set over USB to channel 77, power MAX
+12:06:11.651 [crane] Crane applied seq=0,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+12:06:11.651 [fault] Fault raised: Wireless timeout (error code 8)
+12:06:19.665 [crane] Crane applied seq=133,flags=00,trolley=0,hoist=5,magnet=0,segment=1
+12:06:19.729 [crane] Crane applied seq=134,flags=00,trolley=0,hoist=15,magnet=0,segment=2
+12:06:19.794 [crane] Crane applied seq=135,flags=00,trolley=0,hoist=28,magnet=0,segment=3
+12:06:19.856 [crane] Crane applied seq=136,flags=00,trolley=0,hoist=41,magnet=0,segment=4
+12:06:19.921 [crane] Crane applied seq=137,flags=00,trolley=0,hoist=51,magnet=0,segment=5
+12:06:19.976 [crane] Crane applied seq=138,flags=00,trolley=0,hoist=53,magnet=0,segment=6
+12:06:20.031 [crane] Crane applied seq=139,flags=00,trolley=0,hoist=60,magnet=0,segment=0
+12:06:20.372 [crane] Crane applied seq=145,flags=00,trolley=0,hoist=53,magnet=0,segment=8
+12:06:20.435 [crane] Crane applied seq=146,flags=00,trolley=0,hoist=42,magnet=0,segment=9
+12:06:20.489 [crane] Crane applied seq=147,flags=00,trolley=0,hoist=29,magnet=0,segment=10
+12:06:20.547 [crane] Crane applied seq=148,flags=00,trolley=0,hoist=18,magnet=0,segment=11
+12:06:20.613 [crane] Crane applied seq=149,flags=00,trolley=0,hoist=9,magnet=0,segment=12
+12:06:20.678 [crane] Crane applied seq=150,flags=00,trolley=0,hoist=7,magnet=0,segment=13
+12:06:20.742 [crane] Crane applied seq=151,flags=00,trolley=0,hoist=0,magnet=0,segment=0
+12:06:40.807 [info] Magnet current zero sent - magnet must be released
+12:06:40.828 [info] Crane current sensor: MAGNET ZERO 2.5164 V = 0 A (saved)
+12:06:46.007 [warn] Link lost: 20 commands in a row without an ACK - check the crane
+12:06:46.007 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+12:06:48.161 [info] Link running: ACKs are coming back
+12:06:48.218 [info] Fault cleared: Wireless timeout
+12:07:15.339 [info] Soft stop released
+12:07:20.435 [warn] Could not write to the crane console: WriteFile failed (PermissionError(13, 'The device does not recognize the command.', None, 22))
+12:07:22.720 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

@@ -1,0 +1,18 @@
+{
+  "file": "REII-17_trials.csv",
+  "title": "E-stop to drive off",
+  "n": 30,
+  "mean_ms": 25.573,
+  "stdev_ms": 2.395,
+  "min_ms": 22.5,
+  "max_ms": 29.1,
+  "limit_ms": 1500.0,
+  "all_below_limit": true,
+  "t": -3372.395,
+  "df": 29,
+  "p_one_sided": 5.761149546489796e-83,
+  "alpha": 0.005,
+  "h0_rejected_mean_below_limit": true,
+  "confidence_pct": 99.5,
+  "enough_trials": true
+}

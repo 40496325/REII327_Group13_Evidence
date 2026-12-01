@@ -1,0 +1,96 @@
+10:06:06.733 [info] Link connecting: checking ground station on COM9
+10:06:07.377 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+10:06:07.378 [info] Link running
+10:06:07.440 [fault] Fault raised: Wireless timeout (error code 8)
+10:06:07.504 [info] Fault cleared: Wireless timeout
+10:06:53.443 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:06:53.443 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:06:53.512 [info] Link running: ACKs are coming back
+10:07:06.598 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:07:07.115 [info] Link running: ACKs are coming back
+10:07:07.116 [fault] Fault raised: Wireless timeout (error code 8)
+10:07:09.195 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:07:09.258 [info] Link running: ACKs are coming back
+10:07:11.145 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:07:11.270 [info] Link running: ACKs are coming back
+10:08:14.539 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:08:14.773 [info] Link running: ACKs are coming back
+10:10:15.918 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:10:16.201 [info] Link running: ACKs are coming back
+10:10:18.964 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:10:19.201 [info] Link running: ACKs are coming back
+10:10:25.926 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:10:26.092 [info] Link running: ACKs are coming back
+10:10:26.655 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:10:26.873 [info] Link running: ACKs are coming back
+10:10:29.138 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:10:29.189 [info] Link running: ACKs are coming back
+10:10:48.005 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:10:48.341 [info] Link running: ACKs are coming back
+10:12:14.529 [info] Soft stop released
+10:12:15.596 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:12:15.610 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:12:15.711 [info] Link running: ACKs are coming back
+10:12:20.574 [info] Soft stop released
+10:12:22.712 [info] Fault reset sent
+10:12:22.857 [info] Fault cleared: Wireless timeout
+10:13:05.520 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+10:13:07.784 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:13:07.784 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:13:08.066 [info] Link running: ACKs are coming back
+10:13:08.066 [fault] Fault raised: Wireless timeout (error code 8)
+10:13:19.822 [info] Dashboard page is back - controls re-enabled
+10:13:35.692 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+10:13:39.385 [info] Dashboard page is back - controls re-enabled
+10:15:10.847 [info] Fault reset sent
+10:15:10.988 [info] Fault cleared: Wireless timeout
+10:15:11.227 [info] Fault reset sent
+10:15:11.473 [info] Soft stop released
+10:15:15.615 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:15:15.616 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:15:15.685 [info] Link running: ACKs are coming back
+10:15:17.212 [info] Soft stop released
+10:15:24.043 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:15:24.044 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:15:24.109 [info] Link running: ACKs are coming back
+10:15:56.915 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:15:57.264 [info] Link running: ACKs are coming back
+10:16:20.208 [info] Soft stop released
+10:16:21.320 [info] Fault reset sent
+10:17:27.369 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:17:27.369 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:17:27.431 [info] Link running: ACKs are coming back
+10:17:46.402 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:17:46.518 [info] Link running: ACKs are coming back
+10:17:46.543 [info] Soft stop released
+10:17:48.317 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:17:48.317 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:17:48.717 [info] Link running: ACKs are coming back
+10:17:49.525 [info] Soft stop released
+10:17:49.764 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:17:49.764 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:17:50.161 [info] Link running: ACKs are coming back
+10:17:50.161 [fault] Fault raised: Wireless timeout (error code 8)
+10:17:51.343 [info] Soft stop released
+10:18:03.837 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:18:03.838 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:18:04.203 [info] Link running: ACKs are coming back
+10:18:09.305 [info] Soft stop released
+10:18:10.419 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:18:10.419 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:18:10.481 [info] Link running: ACKs are coming back
+10:18:13.503 [info] Zero position sent
+10:18:14.496 [info] Zero position sent
+10:18:17.067 [info] Zero position sent
+10:18:20.835 [info] Fault reset sent
+10:18:20.990 [info] Fault cleared: Wireless timeout
+10:18:23.653 [info] Soft stop released
+10:18:31.239 [info] Fault reset sent
+10:19:09.163 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:19:09.164 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+10:19:09.279 [info] Link running: ACKs are coming back
+10:19:09.279 [fault] Fault raised: Wireless timeout (error code 8)
+10:19:11.346 [warn] Link lost: 10 commands in a row without an ACK - check the crane
+10:19:11.447 [info] Link running: ACKs are coming back
+10:19:18.752 [info] Soft stop released
+10:19:34.451 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0

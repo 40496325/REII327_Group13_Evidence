@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REII crane console</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>REII crane console</h1>
+    <p class="sub">Group 13 gantry crane, wireless link on channel 77 at 2 Mbps (ICD IF10.0)</p>
+  </div>
+  <div class="linkbar" aria-live="polite">
+    <span id="linkState" class="chip chip-wait">Starting</span>
+    <dl class="linkstats">
+      <div><dt>Loss</dt><dd id="statPer">–</dd></div>
+      <div><dt>Round trip</dt><dd id="statRtt">–</dd></div>
+      <div><dt>Retries</dt><dd id="statArc">–</dd></div>
+      <div><dt>Commands</dt><dd id="statSent">–</dd></div>
+      <div><dt>Rate</dt><dd id="statRate" title="Measured command rate (ICD R2.1: 20-50 Hz)">–</dd></div>
+      <div><dt>Radio</dt><dd id="statPa">–</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="panel gantry-panel" aria-label="Crane position">
+    <div id="linkBanner" class="banner" hidden></div>
+    <div id="estopBanner" class="banner" hidden></div>
+    <svg id="gantry" viewBox="0 0 1000 380" role="img" aria-label="Side view of the gantry crane">
+      <defs>
+        <pattern id="hazard" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <rect width="24" height="24" class="hz-a"/>
+          <rect width="12" height="24" class="hz-b"/>
+        </pattern>
+      </defs>
+      <line class="floor" x1="10" y1="350" x2="990" y2="350"/>
+      <rect class="leg" x="34" y="44" width="22" height="306"/>
+      <rect class="leg" x="944" y="44" width="22" height="306"/>
+      <rect class="beam" x="24" y="30" width="952" height="26"/>
+      <rect id="stopL" class="endstop" x="56" y="56" width="8" height="18"/>
+      <rect id="stopR" class="endstop" x="936" y="56" width="8" height="18"/>
+      <g id="trolley">
+        <rect class="trolley" x="-44" y="56" width="88" height="34" rx="3"/>
+        <circle class="wheel" cx="-26" cy="56" r="7"/>
+        <circle class="wheel" cx="26" cy="56" r="7"/>
+        <path id="dirL" class="dir" d="M -56 73 l 10 -8 v 16 z"/>
+        <path id="dirR" class="dir" d="M 56 73 l -10 -8 v 16 z"/>
+        <line id="cable" class="cable" x1="0" y1="90" x2="0" y2="200"/>
+        <g id="hook">
+          <rect id="magnet" class="magnet" x="-34" y="0" width="68" height="22" rx="4"/>
+          <g id="loadBox" hidden>
+            <rect class="load" x="-46" y="24" width="92" height="30" rx="2"/>
+            <text id="loadText" class="load-text" x="0" y="44" text-anchor="middle">0 kg</text>
+          </g>
+        </g>
+      </g>
+      <text id="posLabel" class="axis-label" x="500" y="374" text-anchor="middle">–</text>
+    </svg>
+
+    <div class="readouts">
+      <div class="readout"><span class="r-label">Trolley position</span><span class="r-val"><b id="tPos">–</b> m</span></div>
+      <div class="readout"><span class="r-label">Trolley speed</span><span class="r-val"><b id="tVel">–</b> m/s</span></div>
+      <div class="readout"><span class="r-label">Hook height</span><span class="r-val"><b id="hPos">–</b> m</span></div>
+      <div class="readout"><span class="r-label">Hoist speed</span><span class="r-val"><b id="hVel">–</b> mm/s</span></div>
+      <div class="readout readout-load">
+        <span class="r-label">Load</span><span class="r-val"><b id="load">–</b> kg</span>
+        <div class="loadbar" aria-hidden="true"><i id="loadBar"></i><em title="35 kg overload limit"></em></div>
+        <small id="loadCheck" class="loadcheck"></small>
+        <div id="loadTools" class="loadtools" hidden>
+          <button type="button" data-action="load_tare" title="Re-zero with the hook unloaded">Tare</button>
+          <input id="calKg" type="number" min="0.05" max="50" step="0.001" placeholder="known kg" aria-label="Known mass in kg">
+          <button type="button" id="calBtn" title="Hang the known mass, then calibrate">Calibrate</button>
+        </div>
+      </div>
+      <div class="readout readout-load">
+        <span class="r-label">Hoist drive current</span><span class="r-val"><b id="vfdI">–</b> A</span>
+        <small id="vfdCheck" class="loadcheck"></small>
+        <div id="vfdTools" class="loadtools" hidden>
+          <button type="button" data-action="vfd_zero" title="Drive off for 2 s (no current), then press: sets the 0 A point and the noise floor">Zero</button>
+          <input id="vfdA" type="number" min="0.2" max="20" step="0.01" placeholder="known A" aria-label="Known VFD current in A">
+          <button type="button" id="vfdCalBtn" title="Motor running at a steady speed for 2 s, true-RMS clamp meter on the same phase lead: enter its A, then calibrate (or drive off + DC battery current)">Calibrate</button>
+        </div>
+      </div>
+      <div class="readout readout-load">
+        <span class="r-label">Magnet</span><span class="r-val"><b id="magI">–</b> A <small id="magS"></small></span>
+        <small id="magCheck" class="loadcheck"></small>
+        <div id="magTools" class="loadtools" hidden>
+          <button type="button" data-action="mag_zero" title="Magnet released, then press">Zero</button>
+          <input id="magA" type="number" min="0.1" max="20" step="0.01" placeholder="known A" aria-label="Known magnet current in A">
+          <button type="button" id="magCalBtn" title="A known current through the sensor - magnet on, or a bench supply with the magnet off (crane FW 5.4.2+): enter the meter current, then calibrate">Calibrate</button>
+        </div>
+      </div>
+      <div class="readout"><span class="r-label">Telemetry age</span><span class="r-val"><b id="tlmAge">–</b> s</span></div>
+      <div class="readout readout-load readout-sway" id="swayAngBox">
+        <span class="r-label">Anti-sway <span class="badge" title="No angle sensor: pendulum model on the crane, driven by the trolley speed set-point">estimated</span></span>
+        <span class="r-val"><b id="swayAng">–</b> <small>peak <span id="swayPeak">–</span></small></span>
+        <dl class="swaygrid">
+          <div><dt>Shaper</dt><dd id="swayShaper">–</dd></div>
+          <div><dt>Pendulum L</dt><dd><span id="swayLen">–</span> <small id="swayLenSrc" class="loadcheck"></small></dd></div>
+          <div><dt>Period T</dt><dd id="swayT">–</dd></div>
+        </dl>
+        <small id="swayNote" class="loadcheck"></small>
+        <div id="swayTools" class="loadtools" hidden>
+          <input id="swayTIn" type="number" min="0.3" max="5" step="0.001" placeholder="T, s (10 swings / 10)" aria-label="Measured sway period in s">
+          <button type="button" id="swayTBtn" title="Hook at the top, small swing, time 10 swings, enter the time / 10">Set period</button>
+          <input id="swayLenIn" type="number" min="50" max="5000" step="1" placeholder="rope at top, mm" aria-label="Rope length with the hook at the top in mm">
+          <button type="button" id="swayLenBtn" title="Trolley pivot to the load's centre with the hook at the top">Set length</button>
+          <select id="swayShaperSel" aria-label="Input shaper">
+            <option value="ZVD" selected>ZVD (default)</option><option value="ZV">ZV</option><option value="OFF">Off</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="side">
+  <aside class="panel controls" aria-label="Operator controls">
+    <button id="softStop" class="stop" type="button">Soft stop</button>
+    <p class="hint">Soft stop is a software command. The red E-stop on the crane cuts the power.</p>
+
+    <div class="axis">
+      <div class="axis-head"><label for="trolley">Trolley</label><output id="trolleyOut">0 %</output></div>
+      <input id="trolley" type="range" min="-100" max="100" step="1" value="0">
+      <div class="axis-ends"><span>Left</span><span class="axis-cmd">Sent to crane <b id="trolleyCmd">0</b> %</span><span>Right</span></div>
+    </div>
+    <div class="axis">
+      <div class="axis-head"><label for="hoist">Hoist</label><output id="hoistOut">0 %</output></div>
+      <input id="hoist" type="range" min="-100" max="100" step="1" value="0">
+      <div class="axis-ends"><span>Down</span><span class="axis-cmd">Sent to crane <b id="hoistCmd">0</b> %</span><span>Up</span></div>
+    </div>
+    <label class="check"><input id="holdToRun" type="checkbox" checked> Return to zero when released</label>
+
+    <div class="toggles">
+      <label class="switch"><input id="magnetOn" type="checkbox"><span>Energise magnet</span></label>
+      <label class="switch"><input id="holdBrake" type="checkbox"><span>Hold hoist brake</span></label>
+      <label class="switch"><input id="autoMode" type="checkbox"><span>Auto mode</span></label>
+      <label class="switch" title="Crane v5.5.7: the magnet is reported from the command only - no magnet fault (b4), no fault from the current sensor"><input id="magFaultOff" type="checkbox"><span>Ignore magnet faults</span></label>
+    </div>
+    <small id="magFaultState" class="loadcheck"></small>
+    <small id="autoState" class="loadcheck"></small>
+
+    <div class="buttons">
+      <button type="button" data-action="reset">Reset faults</button>
+      <button type="button" data-action="zero">Zero position</button>
+      <button type="button" data-action="ping">Ping crane</button>
+    </div>
+    <fieldset class="radioset">
+      <legend>Radio link</legend>
+      <label class="select"><span>Power</span>
+        <select id="pa" aria-describedby="radioState">
+          <option value="LOW" selected>Low (−12 dBm), bench</option>
+          <option value="HIGH">High (−6 dBm)</option>
+        </select>
+      </label>
+      <label class="select"><span>Channel</span>
+        <select id="channel" aria-describedby="radioState">
+          <option value="77" selected>77 · 2477 MHz, ICD default</option>
+        </select>
+      </label>
+      <small id="radioState" class="radiostate"></small>
+    </fieldset>
+    <p class="keys">Keys: ← → trolley (100 % while held), ↑ ↓ hoist (60 % while held), M magnet, B hold brake on / off, R reset faults, Space soft stop.</p>
+  </aside>
+  <section class="panel log" aria-label="Event log">
+    <h2>Event log</h2>
+    <ol id="events"></ol>
+  </section>
+  </div>
+
+  <section class="panel status" aria-label="Faults and status">
+    <h2>Faults <span id="errCode" class="errcode">code 0</span></h2>
+    <ul id="faults" class="lamps"></ul>
+    <h2>Crane status</h2>
+    <ul id="health" class="lamps"></ul>
+    <p id="rigInfo" class="logdir"></p>
+  </section>
+
+  <section class="panel frames" aria-label="Last radio frames">
+    <h2>Last frames on air</h2>
+    <div class="frame">
+      <div class="frame-head"><span>Command to crane (Table 33)</span><span id="downMeta"></span></div>
+      <div id="downStrip" class="strip"></div>
+      <div id="downFields" class="fields"></div>
+    </div>
+    <div class="frame">
+      <div class="frame-head"><span>Telemetry from crane, in the ACK (Table 34)</span><span id="upMeta"></span></div>
+      <div id="upStrip" class="strip"></div>
+      <div id="upFields" class="fields"></div>
+    </div>
+  </section>
+
+  <section class="panel history" aria-label="Last 30 seconds">
+    <h2>Last 30 seconds</h2>
+    <canvas id="chart" height="180"></canvas>
+    <div class="legend"><span class="lg lg-t">Trolley position</span><span class="lg lg-h">Hook height</span><span class="lg lg-l">Load</span><span class="lg lg-s">Sway (est., 0–10°)</span></div>
+    <p id="logDir" class="logdir"></p>
+  </section>
+
+</main>
+<div class="layout layout-perf">
+  <section class="panel perf" aria-label="Performance targets per work package">
+    <h2>Performance targets <small id="perfSince"></small>
+      <button type="button" id="perfReset" class="perf-reset" title="Forget the recorded runs on this PC and start again">Clear records</button></h2>
+    <p class="perf-intro">Targets from SysRS v1.0 4.3.4 (PT1–PT3), the general requirements and ICD Table 32, against the best (or, for limits, the worst) value recorded from live telemetry. Marks scale with how close the target is, so each ring is the mean of achieved / target, capped at 100 %.</p>
+    <div id="perfRings" class="perf-rings"></div>
+    <div id="perfCards" class="perf-cards"></div>
+    <div class="legend perf-legend"><span class="lg lg-ok">Target met</span><span class="lg lg-warn">≥ 60 % of target</span><span class="lg lg-bad">Below 60 %</span><span class="lg lg-mark">Target</span><span class="lg lg-part">Incomplete run</span></div>
+    <p class="logdir">Recorded in this browser at the page's 10 Hz update (times ±0.1 s) and kept across reloads until cleared. For the report, run tools/session_report.py on the session's telemetry.csv (20 Hz).</p>
+  </section>
+</div>
+<script src="/static/perf.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

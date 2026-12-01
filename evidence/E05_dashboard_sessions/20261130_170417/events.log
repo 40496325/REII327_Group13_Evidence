@@ -1,0 +1,19 @@
+17:04:17.247 [info] Listening to the crane console on COM12
+17:04:17.251 [info] Link connecting: checking ground station on COM9
+17:04:17.886 [info] Ground station ready: ch 77, 2Mbps, PA MAX, profile ICD
+17:04:17.887 [info] Link running
+17:04:18.014 [info] Crane set over USB to channel 77, power MAX
+17:04:18.079 [fault] Fault raised: Wireless timeout (error code 8)
+17:04:24.530 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
+17:04:26.709 [info] Dashboard page is back - controls re-enabled
+17:07:38.811 [warn] Crane: J6.8 reads 0.000 V (outside 0.30-3.20 V) - sensor unplugged / unpowered?
+17:07:39.836 [info] Crane: J6.8 back in range (1.132 V)
+17:07:40.842 [warn] Crane: J6.8 reads 0.000 V (outside 0.30-3.20 V) - sensor unplugged / unpowered?
+17:07:41.866 [info] Crane: J6.8 back in range (1.253 V)
+17:09:08.460 [warn] Link lost: 20 commands in a row without an ACK - check the crane
+17:09:08.461 [fault] Radio link lost - soft stop latched. When the link is back, check the crane, then press Release soft stop to drive again
+17:16:35.733 [info] Link running: ACKs are coming back
+17:16:35.785 [info] Fault cleared: Wireless timeout
+17:16:37.124 [info] Soft stop released
+17:16:44.692 [warn] Magnet fault check OFF - the crane reports the magnet from the command only (no fault b4)
+17:16:55.711 [warn] Deadman: no heartbeat from the dashboard page for 1 s - speeds ramped to 0
